@@ -1,0 +1,1221 @@
+customer_id,full_name,gender,age,city,state,country,email,phone,signup_date,preferred_device,loyalty_points,is_active
+CUST00001,Samar Brar,Male,19.0,Tinsukia,Punjab,India,kartikahuja@yahoo.com,03632553684,2026-01-03,Mobile,1679,True
+CUST00002,Kismat Kaur,,20.0,Tumkur,Kerala,India,,8417949029,2024-04-01,Tablet,9863,True
+CUST00003,Vihaan Mann,Female,63.0,Raurkela Industrial Township,Meghalaya,India,wableishaan@bala.com,01853279478,2025-02-16,Mobile,7359,False
+CUST00004,Tiya Bal,Male,28.0,Phagwara,Assam,India,bavaparinaaz@gmail.com,+915815462779,2024-10-06,Mobile,3527,False
+CUST00005,Bhamini Rajagopalan,Male,23.0,Erode,Karnataka,India,shamik49@gmail.com,9372428029,2023-07-07,Desktop,9891,False
+CUST00006,Krish Viswanathan,Male,64.0,Gaya,Gujarat,India,zararao@yahoo.com,0518844388,2025-12-04,Desktop,1291,False
+CUST00007,Vihaan Dhaliwal,Other,54.0,Raiganj,Odisha,India,darshitgokhale@gmail.com,,2026-03-27,Tablet,3733,False
+CUST00008,Vritika Saini,Male,32.0,Hajipur,Rajasthan,India,xbatta@bhandari.com,1618010876,2023-04-21,Desktop,5977,True
+CUST00009,Miraan Raval,Other,40.0,Meerut,Rajasthan,India,elakshikuruvilla@chadha.com,+914643053252,2023-05-24,Tablet,1169,True
+CUST00010,Romil Sani,Female,28.0,Kalyan-Dombivli,West Bengal,India,krama@yahoo.com,2694266156,2025-11-20,Tablet,9125,True
+CUST00011,Seher Ravel,Other,21.0,Morena,Mizoram,India,lakshay79@sahni.com,,2025-09-03,Desktop,6572,False
+CUST00012,Samarth Yogi,Male,31.0,Guntur,Andhra Pradesh,India,rrajagopalan@yadav.com,03890546965,2025-11-03,Tablet,5155,True
+CUST00013,Bhavin Mann,,43.0,Udaipur,Kerala,India,tejasdesai@sami.com,+910096282947,2023-11-09,Mobile,4339,True
+CUST00014,Armaan Bal,Female,,Anand,Tripura,India,rajagopaldevansh@yahoo.com,00283757494,2022-09-23,Tablet,7019,False
+CUST00015,Aaina Gaba,Other,32.0,Satna,Jharkhand,India,vidur99@yahoo.com,+918178846022,2022-05-25,Desktop,1489,True
+CUST00016,Eva Dora,Male,27.0,Noida,Karnataka,India,aradhya22@chauhan.net,9532429440,2024-06-25,Desktop,9771,True
+CUST00017,Bhamini Kala,,42.0,Pune,Jharkhand,India,bariashray@gmail.com,0099575368,2023-12-02,Desktop,9064,True
+CUST00018,Tanya Dalal,Male,61.0,Bhatpara,Nagaland,India,ramapurab@hotmail.com,03195985458,2024-04-07,Tablet,5573,True
+CUST00019,Emir Kapadia,Other,45.0,Adoni,Goa,India,bmadan@kurian-sura.com,,2026-01-16,Tablet,4315,True
+CUST00020,Armaan Sura,Male,58.0,Bhiwandi,Karnataka,India,sumer97@hotmail.com,0616588631,2023-06-26,Tablet,3258,True
+CUST00021,Ishita Doctor,Other,28.0,Bhiwandi,Telangana,India,mohanlalwable@yahoo.com,04525131105,2023-07-06,Tablet,9,False
+CUST00022,Vihaan Gokhale,,19.0,Rewa,Sikkim,India,ykohli@suri.org,5642476076,2023-03-16,Desktop,3923,True
+CUST00023,Aaina Venkataraman,Female,54.0,Ballia,Arunachal Pradesh,India,rauanika@yahoo.com,5697723344,2024-03-29,Desktop,1133,True
+CUST00024,Zoya Shenoy,Female,60.0,Navi Mumbai,Rajasthan,India,raunakaurora@kalita.org,6631240464,2025-06-06,Desktop,8645,False
+CUST00025,Jayant Tandon,Female,52.0,Munger,Goa,India,zeeshanchanda@chand.com,+919760419059,2023-12-14,Tablet,5107,False
+CUST00026,Anika Subramanian,Other,46.0,Khora ,Haryana,India,sehgalvritika@deo.org,+915959914915,2024-10-15,Mobile,3681,True
+CUST00027,Rasha Sahni,Other,19.0,Bhalswa Jahangir Pur,Jharkhand,India,divit76@hotmail.com,+914913260925,2023-07-05,Mobile,117,True
+CUST00028,Rania Tailor,Male,32.0,Ranchi,Himachal Pradesh,India,chowdhuryanahita@gmail.com,,2023-06-12,Desktop,1160,True
+CUST00029,Neelofar Kanda,Other,60.0,Sagar,Madhya Pradesh,India,dugarelakshi@hotmail.com,+914956317092,2025-11-28,Tablet,9355,False
+CUST00030,Shamik Ramachandran,Female,48.0,Tiruchirappalli,Uttarakhand,India,ugade@yahoo.com,00935590649,2024-03-08,Mobile,7062,False
+CUST00031,Lakshit Iyengar,,44.0,Belgaum,Himachal Pradesh,India,fmand@sarraf-chaudry.com,1764624415,2025-10-23,Tablet,1612,True
+CUST00032,Indrajit Shetty,,64.0,Vasai-Virar,Tripura,India,andraaarav@yahoo.com,+913321091859,2024-04-23,Mobile,3139,True
+CUST00033,Ira Lad,,26.0,Ramgarh,Manipur,India,mishakakar@gmail.com,9802043469,2025-01-10,Mobile,1235,False
+CUST00034,Lakshit Raman,Male,21.0,Giridih,Uttarakhand,India,goyalreyansh@yahoo.com,+915182923064,2023-06-09,Mobile,1528,True
+CUST00035,Pihu Chhabra,Female,44.0,Munger,Himachal Pradesh,India,hanand@mallick-sachdeva.net,0269536993,2023-06-16,Desktop,960,True
+CUST00036,Trisha Dixit,,18.0,Haridwar,Goa,India,gatikmandal@gmail.com,+910386190755,2023-08-02,Desktop,4673,False
+CUST00037,Trisha Sem,,27.0,Sambhal,Uttar Pradesh,India,ryogi@agarwal-kunda.com,0070315331,2025-08-26,Mobile,9489,True
+CUST00038,Faiyaz Sibal,Other,21.0,Ambattur,Himachal Pradesh,India,manidhanuk@hotmail.com,8071062102,2024-08-24,Tablet,2579,True
+CUST00039,Navya Dyal,Male,29.0,Kota,Tripura,India,mannanyuvaan@bali.biz,,2023-03-06,Mobile,6615,True
+CUST00040,Taimur Buch,Female,55.0,Bardhaman,Chhattisgarh,India,iyengarsuhana@gmail.com,00332274611,2025-05-14,Desktop,9562,False
+CUST00041,Piya Sarin,Other,31.0,Purnia,Jharkhand,India,iyengaryuvaan@hotmail.com,+917085549245,2024-03-16,Desktop,6484,True
+CUST00042,Chirag Gandhi,Other,47.0,Jhansi,Uttar Pradesh,India,pranay35@rajagopalan.org,+916099477351,2025-10-08,Mobile,152,False
+CUST00043,Ishita Swamy,Male,22.0,Mango,Andhra Pradesh,India,nchander@yahoo.com,8510106711,2024-06-24,Mobile,5718,True
+CUST00044,Tiya Sen,Female,41.0,Navi Mumbai,Andhra Pradesh,India,hanshbuch@hotmail.com,+919248803278,2025-02-18,Tablet,4956,True
+CUST00045,Vihaan Bera,Other,60.0,Jammu,Mizoram,India,jhanvi02@yahoo.com,+912170385503,2026-04-23,Desktop,1891,True
+CUST00046,Tara Wadhwa,Female,35.0,Chinsurah,Meghalaya,India,bgoda@dalal.net,4918487076,2022-11-04,Desktop,3335,False
+CUST00047,Nayantara Dhaliwal,,34.0,Karawal Nagar,Goa,India,preraktella@gala.com,+919908428464,2023-12-09,Mobile,6939,False
+CUST00048,Elakshi Lata,Male,18.0,Bhilai,Telangana,India,ahana-suri@hotmail.com,01260981916,2024-09-18,Desktop,2647,False
+CUST00049,Alisha Bhatnagar,,53.0,Panchkula,Tripura,India,,,2022-09-04,Tablet,2442,True
+CUST00050,Aaryahi Basak,Other,55.0,Delhi,Haryana,India,barora@gmail.com,08456329734,2025-09-14,Mobile,5050,False
+CUST00051,Nirvi Saha,Male,40.0,Hospet,Karnataka,India,taran90@mandal.com,6794807504,2022-07-21,Mobile,5794,False
+CUST00052,Vedika Mand,Female,33.0,Siliguri,Kerala,India,bhamini15@hotmail.com,+910697390822,2025-11-20,Mobile,6755,True
+CUST00053,Inaaya  Dugal,Female,,Parbhani,West Bengal,India,yashvi39@gmail.com,2695683985,2023-02-28,Desktop,4065,False
+CUST00054,Aradhya Contractor,Female,62.0,Tadipatri,Goa,India,rattanuthkarsh@srivastava.net,05338463948,2023-01-21,Desktop,3644,True
+CUST00055,Mishti Bajwa,,40.0,Baranagar,West Bengal,India,umangkhurana@dugar.com,+918777637531,2025-02-18,Mobile,3652,True
+CUST00056,Dharmajan Doshi,Female,43.0,Chandigarh,West Bengal,India,odash@yahoo.com,+911027242472,2026-03-24,Desktop,5753,False
+CUST00057,Prerak Tella,Other,19.0,Kochi,Jharkhand,India,rashatiwari@dash-sahota.info,+916270213091,2024-11-30,Mobile,9512,False
+CUST00058,Arnav Biswas,Male,24.0,Warangal,Andhra Pradesh,India,hedwin@gill-khanna.com,+915636128563,2023-11-19,Desktop,7149,True
+CUST00059,Aayush Cheema,,54.0,Davanagere,Assam,India,kiaande@yahoo.com,,2023-11-27,Desktop,27,True
+CUST00060,Tarini Balan,Other,45.0,Sikar,Uttar Pradesh,India,lavanya96@yahoo.com,4789678191,2024-06-03,Desktop,5143,True
+CUST00061,Ritvik Dubey,Other,50.0,Vadodara,Karnataka,India,chadhaazad@hotmail.com,+910035577221,2025-07-21,Desktop,4844,True
+CUST00062,Hrishita Sani,Female,44.0,Korba,Meghalaya,India,kohlimadhup@dugar-kale.info,08866576184,2025-02-26,Tablet,2851,False
+CUST00063,Lavanya Din,,53.0,Rajkot,West Bengal,India,tusharchatterjee@som.info,8528355085,2024-06-20,Mobile,7043,False
+CUST00064,Renee Joshi,,46.0,Kolkata,Karnataka,India,reyansh33@gmail.com,8111932366,2023-10-29,Desktop,2780,True
+CUST00065,Anvi Kade,Other,50.0,Tinsukia,Punjab,India,uthkarshbath@koshy.com,02820836295,2024-08-21,Mobile,3848,False
+CUST00066,Misha Bakshi,Female,30.0,Nagaon,Mizoram,India,xbrahmbhatt@yogi-sagar.biz,,2025-12-21,Desktop,1193,False
+CUST00067,Prerak Kamdar,,58.0,Pondicherry,Manipur,India,kabir99@mall-sampath.org,03337550083,2025-07-21,Desktop,8099,False
+CUST00068,Keya Deo,Female,27.0,Madhyamgram,Tamil Nadu,India,madhup37@gmail.com,,2026-01-04,Mobile,6965,True
+CUST00069,Ayesha Ramanathan,Female,62.0,Phagwara,Nagaland,India,advikkumer@gmail.com,,2022-11-10,Mobile,1988,False
+CUST00070,Jivin Chaudhuri,Female,47.0,Hindupur,Madhya Pradesh,India,jayeshgera@yahoo.com,07390735900,2023-08-31,Tablet,5198,False
+CUST00071,Riya Deshmukh,,53.0,Bhubaneswar,Mizoram,India,nirvicontractor@vyas.net,03711266229,2025-03-02,Desktop,7373,False
+CUST00072,Onkar Dutt,Female,58.0,Sonipat,Haryana,India,cherianpari@dhaliwal.com,3314889532,2025-02-05,Desktop,3919,False
+CUST00073,Vardaniya Singh,,22.0,Bharatpur,Assam,India,duttryan@chhabra.com,6532506823,2025-02-26,Desktop,5238,True
+CUST00074,Taimur Bhandari,Female,27.0,Etawah,Manipur,India,anay62@chaudhry.com,07380367652,2024-07-11,Tablet,3505,True
+CUST00075,Miraya Guha,,44.0,Alappuzha,Karnataka,India,balakrishnandarshit@wagle-balay.org,+919571399109,2025-12-03,Mobile,3388,False
+CUST00076,Ivan Johal,,55.0,Machilipatnam,Sikkim,India,madhupwagle@gmail.com,,2025-05-14,Tablet,6232,False
+CUST00077,Mishti Kaul,Male,40.0,Miryalaguda,Himachal Pradesh,India,pchahal@garde.com,2388380806,2026-04-23,Desktop,8818,True
+CUST00078,Nakul Kar,,32.0,Rohtak,Uttar Pradesh,India,kismatsani@gmail.com,+919386345593,2025-04-01,Desktop,5507,False
+CUST00079,Vivaan Kadakia,Female,47.0,Avadi,Tamil Nadu,India,kondaanay@yahoo.com,00216649832,2024-02-25,Tablet,441,False
+CUST00080,Nirvaan Thaman,Male,23.0,Siliguri,Nagaland,India,srao@sharaf.com,+910379560063,2023-06-17,Desktop,2977,True
+CUST00081,Ayesha Sawhney,Other,42.0,Morbi,Andhra Pradesh,India,ivan22@hotmail.com,8231371036,2024-08-14,Desktop,6211,False
+CUST00082,Prerak Swaminathan,,34.0,Ongole,Gujarat,India,rashatripathi@soman.com,+917334756550,2024-08-04,Tablet,8837,True
+CUST00083,Prisha Raju,Other,32.0,Howrah,Tamil Nadu,India,aaryahidyal@varty-balay.biz,07702506862,2025-01-05,Tablet,659,True
+CUST00084,Pari Sunder,Female,30.0,Bardhaman,Gujarat,India,sbobal@saha.com,+912986824388,2024-12-18,Mobile,2068,False
+CUST00085,Vanya Viswanathan,Male,54.0,Aurangabad,Odisha,India,veer33@yahoo.com,00495454082,2022-10-01,Desktop,6043,True
+CUST00086,Ivan Korpal,Male,28.0,Kozhikode,Gujarat,India,pari41@hotmail.com,1019495779,2024-08-27,Mobile,5111,False
+CUST00087,Kartik Magar,,63.0,Jalgaon,Nagaland,India,sarmaaniruddh@kata-khalsa.com,+919866863093,2024-07-06,Tablet,3978,True
+CUST00088,Bhavin Saran,Other,61.0,Jhansi,Arunachal Pradesh,India,reneewagle@khanna.com,+916049510629,2026-01-01,Tablet,672,False
+CUST00089,Damini Tandon,,60.0,Deoghar,Himachal Pradesh,India,bedirohan@yahoo.com,0643849662,2025-05-23,Desktop,207,False
+CUST00090,Samiha Varma,,24.0,Surat,Manipur,India,kchandra@venkataraman.net,+912514665446,2026-04-26,Desktop,2506,False
+CUST00091,Saanvi Dhar,Female,64.0,Pudukkottai,Mizoram,India,mishasarin@yahoo.com,09576901305,2022-08-08,Tablet,8817,False
+CUST00092,Trisha Bhakta,,45.0,Etawah,Bihar,India,zara44@hotmail.com,7753088861,2023-08-31,Desktop,4022,True
+CUST00093,Gatik Saraf,Other,46.0,Suryapet,Tamil Nadu,India,halderonkar@gmail.com,+915709821571,2023-12-26,Tablet,6209,False
+CUST00094,Manikya Deo,Male,49.0,Mahbubnagar,Andhra Pradesh,India,kismat60@zacharia.com,7353788775,2023-11-30,Mobile,5813,False
+CUST00095,Aayush Bath,Other,35.0,Anantapuram,Odisha,India,alia40@mann.biz,2069023135,2024-04-23,Desktop,9106,True
+CUST00096,Kavya Cherian,Female,23.0,Bharatpur,Andhra Pradesh,India,abram70@gmail.com,01632636768,2023-02-23,Tablet,3937,False
+CUST00097,Mannat Bala,,46.0,Ratlam,Telangana,India,tarahunar@gmail.com,09713028260,2025-09-25,Mobile,6625,True
+CUST00098,Yashvi Kuruvilla,Other,60.0,Aligarh,Punjab,India,vanyasampath@gmail.com,+912336931936,2026-05-02,Tablet,5632,False
+CUST00099,Kanav Sawhney,Other,40.0,Mau,Odisha,India,balvardaniya@yahoo.com,00910612848,2023-12-23,Desktop,3777,True
+CUST00100,Ahana  Bal,Female,38.0,Chennai,Nagaland,India,yakshitmaharaj@gmail.com,01702711430,2022-05-25,Tablet,3033,True
+CUST00101,Kanav Sane,Female,,Anantapur,Tamil Nadu,India,qaggarwal@yahoo.com,4444591775,2023-08-12,Tablet,9777,False
+CUST00102,Navya Verma,Male,30.0,Katihar,Bihar,India,balionkar@deshpande-shere.com,2904985396,2024-11-07,Desktop,231,True
+CUST00103,Prerak Kurian,Other,20.0,Nandyal,Haryana,India,chauhandishani@bhandari.com,8481386390,2025-09-20,Tablet,2068,False
+CUST00104,Jayan Chad,Male,18.0,Sambalpur,Odisha,India,himmat49@majumdar-jhaveri.com,06806688357,2023-01-28,Desktop,5582,True
+CUST00105,Bhamini Chana,Male,34.0,Adoni,Goa,India,jgoel@yahoo.com,04666022509,2024-10-10,Mobile,6565,False
+CUST00106,Shamik Wali,Male,54.0,Jabalpur,Karnataka,India,badamiriaan@soman.com,,2024-08-15,Mobile,9221,False
+CUST00107,Rasha Bandi,Male,33.0,Surendranagar Dudhrej,Gujarat,India,kvarty@hotmail.com,1350226617,2025-04-29,Tablet,9766,True
+CUST00108,Zeeshan Kakar,,46.0,Tenali,Madhya Pradesh,India,sahilkashyap@hotmail.com,5763833025,2026-03-02,Tablet,7025,False
+CUST00109,Hiran Sidhu,Male,57.0,Motihari,Madhya Pradesh,India,sana29@yahoo.com,4504874806,2022-05-23,Mobile,3457,False
+CUST00110,Dhanush Sekhon,Male,28.0,Erode,Karnataka,India,csood@ghose-rana.info,0372415416,2025-05-14,Mobile,43,False
+CUST00111,Vritika Deol,,62.0,Burhanpur,Mizoram,India,arnavviswanathan@yahoo.com,9208332903,2025-03-22,Mobile,4720,False
+CUST00112,Raunak Hans,,22.0,Proddatur,Maharashtra,India,trisha09@hotmail.com,0464977462,2024-08-30,Tablet,9663,True
+CUST00113,Reyansh Buch,,25.0,South Dumdum,Bihar,India,jayant15@kade-master.biz,7239967361,2025-03-21,Desktop,2330,True
+CUST00114,Hunar Mander,Male,28.0,Khammam,Arunachal Pradesh,India,shenoymadhup@hotmail.com,08286248783,2025-04-14,Tablet,4728,False
+CUST00115,Ivana Mani,Male,47.0,Karimnagar,Chhattisgarh,India,jhanvi87@yahoo.com,1989698931,2024-11-21,Desktop,8199,False
+CUST00116,Tiya Kalla,,23.0,Berhampore,Tripura,India,anahita84@biswas.net,3346383466,2025-10-28,Tablet,5280,False
+CUST00117,Renee Reddy,Male,23.0,Ongole,Rajasthan,India,pihu50@yahoo.com,+918305106966,2024-08-12,Tablet,9619,True
+CUST00118,Anika Sridhar,Other,54.0,Singrauli,Andhra Pradesh,India,,01539398052,2022-09-05,Desktop,8502,False
+CUST00119,Kanav Dixit,Other,29.0,Gurgaon,Rajasthan,India,ritvikchakraborty@sharaf.biz,04085506158,2023-02-06,Desktop,1494,False
+CUST00120,Ira Bora,Other,44.0,Rourkela,Gujarat,India,kantzaina@gandhi.com,+919860213245,2024-11-08,Mobile,5403,False
+CUST00121,Manikya Sarma,,36.0,Coimbatore,Sikkim,India,madhav60@hotmail.com,+916439796620,2023-05-30,Tablet,601,False
+CUST00122,Reyansh Arya,Male,38.0,Gudivada,Uttarakhand,India,cmaharaj@ray-shenoy.net,08425140828,2025-02-08,Desktop,8431,True
+CUST00123,Shaan Ahuja,,44.0,Allahabad,Nagaland,India,banikkartik@gmail.com,02862244025,2024-05-04,Tablet,8167,False
+CUST00124,Samiha Issac,Male,31.0,Mirzapur,Karnataka,India,tanejadivyansh@yahoo.com,+916344179272,2023-06-22,Desktop,7178,False
+CUST00125,Arnav Choudhury,Male,19.0,Silchar,Chhattisgarh,India,dixitsamiha@hotmail.com,09905916201,2024-11-02,Mobile,2594,False
+CUST00126,Yasmin Zachariah,Male,53.0,Thanjavur,Bihar,India,gardeemir@gmail.com,0444106819,2022-08-10,Mobile,7560,True
+CUST00127,Ranbir Kapur,Female,49.0,Ichalkaranji,Jharkhand,India,xbabu@hotmail.com,02557073675,2025-12-18,Tablet,4479,False
+CUST00128,Badal Ramesh,,48.0,Nagaon,Arunachal Pradesh,India,garabhavin@bhat-gala.net,+912668466067,2025-08-05,Desktop,3122,True
+CUST00129,Anika Kapadia,Male,35.0,Malegaon,Haryana,India,romil00@yahoo.com,0925058589,2024-10-02,Desktop,8318,False
+CUST00130,Aniruddh Sandal,Male,36.0,Kadapa,Telangana,India,kimaya75@hotmail.com,+912727012680,2022-06-23,Tablet,8022,True
+CUST00131,Dishani Chawla,,52.0,Guna,Himachal Pradesh,India,sagaranay@gara.com,+912948567526,2024-09-26,Tablet,6180,False
+CUST00132,Rhea Gade,Other,30.0,Suryapet,Uttar Pradesh,India,thakurindranil@khare.biz,7837161590,2024-03-05,Desktop,3826,False
+CUST00133,Aarav Reddy,Male,38.0,Jammu,Gujarat,India,siyer@gmail.com,+916505430701,2023-11-03,Desktop,6325,True
+CUST00134,Vedika Kuruvilla,,20.0,Narasaraopet,Assam,India,nishithgulati@hotmail.com,+911512442857,2026-01-04,Desktop,1644,False
+CUST00135,Aarush Sachdev,Male,51.0,Asansol,Sikkim,India,manimahika@gmail.com,,2024-11-11,Mobile,6717,True
+CUST00136,Ishaan Sachdev,Male,48.0,Patna,Tamil Nadu,India,vyasurvi@gmail.com,3678322095,2023-12-26,Tablet,6512,True
+CUST00137,Aayush Chahal,Other,61.0,Kumbakonam,Kerala,India,preraktoor@sridhar-dutt.com,0582635111,2025-05-18,Desktop,7994,True
+CUST00138,Uthkarsh Rajagopal,Male,33.0,Nanded,Haryana,India,onkardixit@mallick-anne.org,09496536352,2023-11-25,Mobile,1480,False
+CUST00139,Amani Rajagopalan,Male,58.0,Asansol,Assam,India,kulkarnivivaan@yahoo.com,+916974794542,2025-03-12,Mobile,4906,True
+CUST00140,Mannat Ramakrishnan,Male,38.0,Jaunpur,Chhattisgarh,India,saanvi02@ray.com,7054416122,2025-06-26,Desktop,7056,True
+CUST00141,Stuvan Dyal,Female,51.0,Madurai,Odisha,India,rjhaveri@mander.biz,9845280650,2025-07-03,Mobile,2785,True
+CUST00142,Ivana Varma,Male,57.0,Vellore,Maharashtra,India,aaryahi16@chhabra.com,+914208974947,2024-10-26,Mobile,8153,True
+CUST00143,Raghav Dani,Female,47.0,Nangloi Jat,Meghalaya,India,obadal@hotmail.com,+915604966582,2026-01-04,Tablet,153,False
+CUST00144,Hansh Din,Other,61.0,Deoghar,Rajasthan,India,comarlakshay@hotmail.com,,2023-02-27,Desktop,9626,False
+CUST00145,Inaaya  Kanda,,62.0,Saharanpur,Karnataka,India,wshroff@saran-som.org,+911321306881,2024-07-23,Mobile,6302,False
+CUST00146,Ryan Swamy,Male,33.0,Siliguri,Maharashtra,India,fateh30@gmail.com,06099439974,2025-12-17,Desktop,4837,True
+CUST00147,Sana Krishnamurthy,,35.0,Agra,Andhra Pradesh,India,,+916276148056,2022-08-21,Tablet,803,False
+CUST00148,Nirvi Chaudhary,Other,32.0,Ratlam,Nagaland,India,tailorshaan@hotmail.com,06888641638,2022-12-03,Tablet,3115,False
+CUST00149,Ehsaan Gaba,Female,58.0,Lucknow,Assam,India,anahidivan@hotmail.com,+916380972747,2024-12-15,Mobile,5061,False
+CUST00150,Heer Ray,Male,55.0,Phusro,Maharashtra,India,jayanramesh@chowdhury.com,05128663046,2023-02-26,Desktop,5352,False
+CUST00151,Shalv Dhar,Female,30.0,Pudukkottai,Andhra Pradesh,India,manikyaluthra@hotmail.com,+914919180770,2024-11-11,Desktop,8697,False
+CUST00152,Lakshay Sridhar,Female,34.0,Dewas,Kerala,India,sekhonchirag@gaba.com,06273605175,2025-10-16,Desktop,5549,True
+CUST00153,Vaibhav Iyengar,,22.0,Fatehpur,Chhattisgarh,India,esubramaniam@ram-bhargava.org,06643189322,2025-02-01,Tablet,6511,False
+CUST00154,Dharmajan Arya,Male,43.0,Jaunpur,Manipur,India,,2112739034,2024-07-06,Desktop,6038,False
+CUST00155,Shray Kota,,58.0,Amritsar,Rajasthan,India,subramaniamayesha@yahoo.com,00486163912,2025-08-30,Mobile,7724,True
+CUST00156,Yasmin Issac,Other,57.0,Morena,Manipur,India,butaladhanuk@hotmail.com,,2023-03-10,Desktop,4951,False
+CUST00157,Heer Choudhury,Male,26.0,Asansol,Rajasthan,India,,,2025-12-24,Desktop,1902,True
+CUST00158,Khushi Joshi,Female,52.0,Junagadh,Assam,India,hbatra@yahoo.com,01097541554,2026-04-03,Tablet,8850,False
+CUST00159,Nirvi Taneja,Female,44.0,Nangloi Jat,Punjab,India,miraanbala@yahoo.com,5630211005,2023-02-22,Tablet,6686,False
+CUST00160,Badal Wadhwa,Male,62.0,Nagpur,Gujarat,India,mahajankismat@gara.com,+913919861072,2025-03-08,Mobile,5942,True
+CUST00161,Saanvi Shanker,Other,52.0,Etawah,Telangana,India,stuvan39@sabharwal.com,+914195881589,2025-05-23,Mobile,6523,False
+CUST00162,Pihu Rama,Female,25.0,Patiala,Arunachal Pradesh,India,divitbutala@yadav.info,+919871551739,2024-12-12,Mobile,3475,True
+CUST00163,Mahika Sarin,Male,39.0,Agra,Arunachal Pradesh,India,ssem@gmail.com,5308122537,2022-07-03,Tablet,3362,True
+CUST00164,Aarav Bir,Female,55.0,Rajpur Sonarpur,Telangana,India,guptaalisha@talwar.net,+918316059756,2024-11-17,Desktop,2417,True
+CUST00165,Anaya Lad,Other,27.0,Gangtok,Mizoram,India,jayantvora@hotmail.com,+911094861067,2023-03-03,Mobile,1801,True
+CUST00166,Ryan Bava,Female,18.0,Faridabad,Sikkim,India,kanav19@yogi-sridhar.com,+910944972993,2025-05-02,Tablet,5304,True
+CUST00167,Saksham Kohli,Female,34.0,Satna,Meghalaya,India,kaladivij@krishnan-sinha.com,7341262081,2024-03-10,Tablet,1862,True
+CUST00168,Ryan Arora,,46.0,Gulbarga,West Bengal,India,jsarna@bansal-deshmukh.net,0711387788,2023-10-26,Mobile,7405,True
+CUST00169,Sana Sharma,Male,64.0,Bhatpara,Bihar,India,gbadal@ghose.info,+917496638622,2026-04-19,Tablet,4941,False
+CUST00170,Oorja Gokhale,Male,21.0,Nagercoil,Chhattisgarh,India,dharmajan10@bhavsar.info,02595015469,2023-01-02,Desktop,1768,False
+CUST00171,Neelofar Subramanian,,22.0,Rewa,Gujarat,India,heer68@raman.org,05081765279,2025-11-15,Mobile,1076,True
+CUST00172,Parinaaz Lata,Other,57.0,Miryalaguda,Andhra Pradesh,India,anahitashere@mall-mammen.com,07626441516,2024-01-22,Desktop,6240,False
+CUST00173,Samar Garg,,50.0,Dhanbad,Uttarakhand,India,bsandal@gmail.com,07569175930,2022-06-08,Tablet,1874,True
+CUST00174,Zara Gulati,,46.0,Unnao,Uttarakhand,India,sabharwalyashvi@yahoo.com,+910807622516,2026-03-30,Desktop,6532,False
+CUST00175,Rasha Mandal,Male,38.0,Karaikudi,Assam,India,ela16@gmail.com,6722034841,2025-12-24,Desktop,2500,False
+CUST00176,Aniruddh Balan,Male,23.0,Jaipur,Kerala,India,kavya82@brar.net,+911693754767,2026-03-09,Mobile,6105,True
+CUST00177,Uthkarsh Babu,Male,55.0,Sangli-Miraj & Kupwad,Goa,India,tandonkaira@hotmail.com,+919322999985,2022-06-01,Tablet,2002,False
+CUST00178,Nirvi Chokshi,Other,60.0,Karimnagar,Chhattisgarh,India,xyogi@dara-srivastava.info,00969830067,2026-01-02,Tablet,842,False
+CUST00179,Ivana Raju,Other,40.0,Hazaribagh,Nagaland,India,shettyraghav@hotmail.com,02892282623,2025-10-07,Mobile,7900,True
+CUST00180,Darshit Dixit,Male,40.0,Thoothukudi,Uttarakhand,India,inaaya-11@vaidya-sawhney.biz,07040894276,2026-02-02,Desktop,9406,True
+CUST00181,Aniruddh Kapoor,,53.0,Bardhaman,Karnataka,India,dhanukmajumdar@lad-banik.com,+919992337241,2026-04-03,Tablet,9121,True
+CUST00182,Dishani Deol,Other,19.0,Jalna,Himachal Pradesh,India,fsheth@yahoo.com,+911071057721,2023-03-21,Desktop,5567,False
+CUST00183,Vritika Sunder,Male,29.0,Rourkela,Meghalaya,India,shalvbawa@roy-rama.com,5081660770,2025-06-04,Desktop,1140,True
+CUST00184,Abram Balakrishnan,Male,23.0,Raichur,Kerala,India,riaanrana@gmail.com,6030052124,2024-04-21,Desktop,7432,False
+CUST00185,Anahi Venkatesh,Female,41.0,Dharmavaram,Maharashtra,India,aptealisha@desai.com,09549485695,2023-06-02,Tablet,9768,True
+CUST00186,Dharmajan Bhalla,Male,27.0,Bidar,Jharkhand,India,zeeshanswamy@gmail.com,9695948589,2025-12-16,Tablet,1336,False
+CUST00187,Fateh Kohli,,60.0,Ozhukarai,Tamil Nadu,India,shayak11@raja.com,+918998341729,2026-05-02,Desktop,4475,True
+CUST00188,Raunak Kannan,Male,40.0,Pimpri-Chinchwad,Assam,India,yuvraj-lad@krishnamurthy.info,+913456039019,2025-05-11,Tablet,9717,False
+CUST00189,Onkar Sem,Other,20.0,Burhanpur,Manipur,India,rvirk@gupta.com,8883448307,2023-01-04,Mobile,125,True
+CUST00190,Amira D’Alia,Other,31.0,Haldia,Goa,India,deyashvi@gmail.com,+912741799226,2023-09-07,Desktop,5375,True
+CUST00191,Farhan Baral,Male,49.0,Ramgarh,Arunachal Pradesh,India,alia56@gmail.com,4981625776,2025-12-16,Desktop,8725,True
+CUST00192,Charvi Garg,Other,22.0,Jammu,Bihar,India,ramarati@hotmail.com,5306740452,2025-07-12,Desktop,307,False
+CUST00193,Alia Hans,Male,38.0,Kulti,Bihar,India,rsandal@yahoo.com,+912903592377,2025-07-22,Tablet,6843,False
+CUST00194,Nakul Rau,Male,43.0,Raurkela Industrial Township,Goa,India,,1787447372,2024-05-06,Tablet,7538,False
+CUST00195,Divij Chawla,Male,45.0,Bongaigaon,Karnataka,India,vaibhav78@yahoo.com,+910361654363,2023-08-15,Tablet,6560,True
+CUST00196,Hridaan Raja,,37.0,Sambalpur,Bihar,India,himmat15@vig.info,8513229019,2023-05-23,Mobile,1251,True
+CUST00197,Aniruddh Lala,Female,40.0,Allahabad,Bihar,India,cvora@tailor-rajan.com,0724528162,2022-12-07,Tablet,2419,True
+CUST00198,Anay Swaminathan,Male,27.0,Avadi,Goa,India,darshitkaul@gmail.com,5694701683,2026-01-21,Mobile,1234,True
+CUST00199,Ishita Apte,,47.0,Lucknow,Rajasthan,India,tiya03@dar-sharaf.com,+913307382263,2022-10-10,Desktop,9248,False
+CUST00200,Emir Chakraborty,Other,27.0,Mehsana,Assam,India,samar40@uppal.com,+915835039809,2025-09-11,Tablet,4961,False
+CUST00201,Nishith Krishnan,Male,40.0,Muzaffarpur,Rajasthan,India,neelofar32@anand.org,+917599256413,2026-04-10,Desktop,616,True
+CUST00202,Priyansh Vora,Other,36.0,Malda,Goa,India,guptavanya@bedi-rege.com,8258877845,2024-08-19,Mobile,9733,False
+CUST00203,Saira Ganguly,,55.0,Khammam,Jharkhand,India,riyakadakia@sharaf.com,02084075021,2022-07-31,Mobile,7368,True
+CUST00204,Ayesha Dara,Other,56.0,Kollam,Sikkim,India,irabaral@kala-char.com,+914757147565,2024-06-25,Mobile,7381,True
+CUST00205,Jayant Bir,Other,63.0,Satara,Tripura,India,nirvitiwari@saxena-sawhney.com,1546778825,2025-01-18,Mobile,4059,False
+CUST00206,Mannat Sengupta,,51.0,Ichalkaranji,Mizoram,India,andrayashvi@sengupta.org,08697825315,2023-02-19,Desktop,4634,False
+CUST00207,Vedika Tiwari,,39.0,Avadi,Bihar,India,nuppal@gmail.com,,2024-06-30,Tablet,5482,True
+CUST00208,Hiran Jha,Other,24.0,Bihar Sharif,Tamil Nadu,India,isolanki@bhakta-uppal.biz,1255550645,2025-12-11,Desktop,9874,True
+CUST00209,Tiya Cheema,Other,23.0,Belgaum,Assam,India,kumaramira@iyer.com,+913506830981,2023-01-30,Desktop,5082,False
+CUST00210,Vivaan Venkataraman,Female,56.0,Kanpur,Meghalaya,India,tusharkhare@gmail.com,07173615792,2024-09-18,Tablet,6171,False
+CUST00211,Heer Garde,Female,60.0,Jamshedpur,Bihar,India,eshanideep@deshmukh.net,5903445005,2025-02-01,Tablet,8624,True
+CUST00212,Farhan Balay,,50.0,Jodhpur,Tripura,India,dasguptagatik@grewal.info,1996781951,2024-08-03,Mobile,3509,False
+CUST00213,Kanav Salvi,,30.0,Amritsar,Madhya Pradesh,India,vanyabarad@dutt.com,00856110808,2022-10-30,Mobile,4846,True
+CUST00214,Fateh Jaggi,Male,60.0,Dibrugarh,Odisha,India,shamik87@bajwa.net,02421689237,2023-08-28,Mobile,9785,False
+CUST00215,Neelofar Barman,Female,28.0,Kolkata,Bihar,India,cdhaliwal@wali.org,06982883065,2025-09-04,Tablet,2712,False
+CUST00216,Ehsaan Gupta,Male,44.0,Ongole,Goa,India,kulkarnianiruddh@chander.com,+911575886555,2025-11-19,Desktop,4668,False
+CUST00217,Tiya Sehgal,Female,52.0,Serampore,Uttar Pradesh,India,indrajit49@yahoo.com,+918573891474,2022-09-20,Desktop,3178,False
+CUST00218,Ela Sathe,,47.0,Anantapuram,Maharashtra,India,zarachowdhury@gmail.com,0594891677,2026-03-10,Tablet,8641,False
+CUST00219,Fateh Banerjee,Female,30.0,Tadepalligudem,Andhra Pradesh,India,yakshitsuresh@wagle.info,+911564998167,2023-04-06,Desktop,854,False
+CUST00220,Yashvi Bansal,Other,53.0,Patiala,Sikkim,India,tankkimaya@yahoo.com,9214632302,2024-12-07,Tablet,2042,False
+CUST00221,Shaan Bassi,Male,28.0,Kottayam,Chhattisgarh,India,tushargara@gmail.com,5663972748,2023-01-03,Mobile,7167,True
+CUST00222,Tanya Raman,Female,46.0,Sasaram,Himachal Pradesh,India,karnikdamini@varma-boase.com,+914773355429,2024-10-01,Desktop,872,False
+CUST00223,Adah Vasa,Other,33.0,Berhampur,Rajasthan,India,kashvi13@chakrabarti.net,9517313077,2022-08-07,Mobile,461,False
+CUST00224,Sahil Kapoor,Male,63.0,Tezpur,Arunachal Pradesh,India,nakuldugar@dara.com,+911472650958,2023-12-18,Mobile,627,False
+CUST00225,Eva Khurana,,62.0,Kozhikode,Manipur,India,daveshaan@gmail.com,8867606978,2025-05-08,Desktop,7349,True
+CUST00226,Gokul Chokshi,Male,19.0,Suryapet,Maharashtra,India,samarth99@gmail.com,+914581695998,2023-09-07,Tablet,9975,False
+CUST00227,Shamik Bhagat,Male,36.0,Ichalkaranji,Karnataka,India,alishadutt@gmail.com,+915324869150,2023-04-11,Mobile,6878,False
+CUST00228,Romil Chada,Male,25.0,Jamshedpur,Andhra Pradesh,India,riaankunda@yahoo.com,01438685231,2024-06-24,Tablet,269,True
+CUST00229,Purab Chhabra,Female,36.0,Hajipur,Arunachal Pradesh,India,bdubey@contractor.biz,01736962706,2023-04-03,Mobile,9349,False
+CUST00230,Ivan Soni,Female,60.0,Jehanabad,Goa,India,sdin@hotmail.com,+918921587175,2024-06-13,Desktop,1108,True
+CUST00231,Himmat Chanda,,48.0,Ongole,Odisha,India,,01567417680,2024-07-01,Desktop,4155,True
+CUST00232,Divyansh Boase,Other,22.0,Bhusawal,Assam,India,faiyaz04@din-vasa.com,+914730139154,2024-07-19,Tablet,1698,False
+CUST00233,Heer Sachdeva,Female,20.0,Panvel,Himachal Pradesh,India,zbarman@bath.com,6868722357,2024-11-30,Tablet,2868,False
+CUST00234,Renee Taneja,,58.0,Raichur,Himachal Pradesh,India,samarth56@ramesh-gandhi.org,+916853325010,2024-05-20,Tablet,7498,True
+CUST00235,Nehmat Goswami,Other,30.0,Panvel,Kerala,India,,05060845086,2025-12-24,Mobile,5170,False
+CUST00236,Adah Johal,,52.0,Naihati,Jharkhand,India,malhotrapurab@yahoo.com,,2026-04-14,Tablet,3131,False
+CUST00237,Dhanuk Malhotra,Other,21.0,Kochi,Karnataka,India,xdhar@jayaraman-batra.com,+913033242711,2025-12-04,Mobile,6029,False
+CUST00238,Madhav Char,,,Jodhpur,West Bengal,India,yashvisolanki@dalal-dyal.com,+911827918716,2024-02-19,Desktop,3060,False
+CUST00239,Tushar Shroff,,41.0,Anand,Maharashtra,India,khushi87@cheema.info,+914243659105,2023-01-06,Mobile,6955,True
+CUST00240,Aayush Ahluwalia,,56.0,Bongaigaon,Jharkhand,India,lataaarush@gmail.com,6471753709,2024-03-07,Desktop,5262,True
+CUST00241,Kismat Sachdev,Male,38.0,Visakhapatnam,Rajasthan,India,hsibal@talwar.info,7533382657,2023-10-24,Tablet,6981,True
+CUST00242,Shray Contractor,,40.0,Madurai,Maharashtra,India,azadchandran@hotmail.com,1785137181,2026-04-28,Desktop,7126,False
+CUST00243,Aarna Singh,Male,22.0,Ahmednagar,Tamil Nadu,India,sodhiaarna@yahoo.com,03482949959,2025-12-07,Tablet,2621,True
+CUST00244,Vardaniya Rattan,Female,56.0,Warangal,Andhra Pradesh,India,myramandal@mangal-bir.com,+917751320712,2023-10-28,Mobile,1101,True
+CUST00245,Miraan Grover,Other,41.0,Guna,Arunachal Pradesh,India,faiyaz08@sangha-solanki.org,03921354066,2024-09-02,Tablet,2513,False
+CUST00246,Tara Sehgal,Other,41.0,Loni,Arunachal Pradesh,India,fkale@yahoo.com,,2024-12-07,Mobile,8674,False
+CUST00247,Eshani Varty,,38.0,Ballia,Andhra Pradesh,India,dharmajanvarkey@dey.com,7054552378,2025-08-17,Mobile,424,True
+CUST00248,Madhup Kalla,,51.0,Navi Mumbai,Maharashtra,India,sbadami@gmail.com,8398810322,2024-01-09,Desktop,4264,False
+CUST00249,Ryan Kar,Female,57.0,Chandrapur,Karnataka,India,chauhanzara@brahmbhatt.com,00253372081,2022-05-26,Desktop,3279,True
+CUST00250,Ivana Ravi,Female,22.0,Guwahati,Odisha,India,aainadeo@vora.com,5021801034,2026-01-13,Desktop,1438,False
+CUST00251,Vanya Ramachandran,Other,63.0,Baranagar,West Bengal,India,saira50@rao.org,+915218231406,2022-08-17,Desktop,2580,True
+CUST00252,Tanya Chaudhari,Other,50.0,Erode,Arunachal Pradesh,India,lakshit18@goda-sule.com,+912407462720,2022-09-03,Mobile,3878,False
+CUST00253,Kiara Kumar,Male,41.0,Gudivada,Haryana,India,krishurvi@yahoo.com,2485570610,2023-02-22,Tablet,2126,True
+CUST00254,Hunar Sinha,Male,37.0,Kochi,Kerala,India,godalagan@hotmail.com,+914670245670,2025-04-18,Desktop,8612,False
+CUST00255,Aarna Kala,,54.0,Korba,Odisha,India,grewalyasmin@magar.info,4530921256,2024-03-25,Tablet,1215,False
+CUST00256,Devansh Kuruvilla,,61.0,Hyderabad,Nagaland,India,yhayer@gmail.com,09129044577,2024-08-19,Tablet,9630,True
+CUST00257,Aaryahi Sharaf,Female,45.0,Guntakal,Nagaland,India,tkaran@hotmail.com,+915469027087,2024-06-29,Mobile,8488,True
+CUST00258,Anvi Suri,Other,28.0,Nagaon,Tamil Nadu,India,eshanideol@balasubramanian.com,+911751872003,2025-11-04,Mobile,5669,False
+CUST00259,Vardaniya Luthra,Male,34.0,Sambhal,Goa,India,cuppal@yahoo.com,+914624086140,2023-11-08,Desktop,2050,False
+CUST00260,Raunak Borah,Male,50.0,Aurangabad,Andhra Pradesh,India,myra01@srivastava.biz,+916710753451,2025-02-22,Tablet,2526,True
+CUST00261,Lakshay Batra,Other,54.0,Agartala,Odisha,India,,4180497930,2023-11-01,Mobile,744,False
+CUST00262,Aniruddh Gola,Female,54.0,Moradabad,Mizoram,India,erama@gmail.com,01499546759,2025-12-01,Desktop,8938,False
+CUST00263,Amani Kapoor,Other,48.0,Hospet,Gujarat,India,dugartara@gmail.com,03508724910,2026-01-09,Desktop,4873,False
+CUST00264,Prisha Luthra,Male,62.0,South Dumdum,Arunachal Pradesh,India,goswamisaksham@karpe-chana.com,+915495151972,2025-02-27,Desktop,7609,True
+CUST00265,Shaan Bassi,Other,56.0,Baranagar,Nagaland,India,mehul03@kala.com,5861568328,2025-07-07,Desktop,5658,False
+CUST00266,Pihu Dasgupta,Female,41.0,Kottayam,Odisha,India,hansriaan@bhargava-keer.com,1958297394,2022-10-05,Mobile,7642,True
+CUST00267,Ryan Master,Other,46.0,Gulbarga,Uttar Pradesh,India,arnavdeo@hotmail.com,+917354867420,2022-06-21,Desktop,6293,False
+CUST00268,Pranay Jani,Female,28.0,Karaikudi,Rajasthan,India,cheemapranay@bala.info,04661934436,2025-12-25,Tablet,5123,True
+CUST00269,Shalv Kurian,Female,49.0,Panvel,Chhattisgarh,India,hansh31@gmail.com,06405704242,2024-01-23,Desktop,8148,True
+CUST00270,Jayant Datta,Male,43.0,Jehanabad,West Bengal,India,cbaral@buch.biz,0243140033,2022-10-13,Mobile,9557,False
+CUST00271,Veer Dani,Male,21.0,Jalna,Telangana,India,kairaagate@gmail.com,05129277133,2022-08-07,Tablet,7710,False
+CUST00272,Pranay Dara,Male,24.0,Bhavnagar,Rajasthan,India,yakshit65@mallick.com,+912634137474,2023-09-26,Tablet,5992,False
+CUST00273,Anahi Tak,Other,20.0,Dharmavaram,Odisha,India,rattandiya@gola.com,+916477449506,2025-02-11,Mobile,5939,False
+CUST00274,Purab Raj,Male,42.0,Jehanabad,Nagaland,India,talwarlakshit@srivastava-raja.com,5598533596,2023-02-14,Desktop,1946,True
+CUST00275,Aaina Kadakia,Male,43.0,Dindigul,Maharashtra,India,dhanushbumb@hotmail.com,5604067718,2023-01-13,Tablet,5990,True
+CUST00276,Vaibhav Din,Female,56.0,Rourkela,Himachal Pradesh,India,vanya79@hotmail.com,+917698136423,2023-12-15,Mobile,637,True
+CUST00277,Drishya Gade,Other,48.0,Alappuzha,Uttarakhand,India,adah86@hotmail.com,7893653968,2023-08-01,Tablet,2290,False
+CUST00278,Aarav Ganguly,Other,28.0,Vellore,Meghalaya,India,osangha@vyas-bath.com,03400010434,2023-07-08,Desktop,9727,False
+CUST00279,Ehsaan Chhabra,,63.0,Phagwara,Jharkhand,India,gkuruvilla@gmail.com,05246738301,2023-09-06,Mobile,6035,False
+CUST00280,Saksham Ganguly,Male,44.0,Baranagar,Odisha,India,tdewan@aggarwal.net,+910510729110,2023-03-12,Tablet,436,False
+CUST00281,Urvi Bora,Other,59.0,Mirzapur,Himachal Pradesh,India,xkapadia@yahoo.com,06761502734,2023-05-28,Tablet,3728,True
+CUST00282,Faiyaz Samra,,28.0,Latur,Nagaland,India,mirayachaudhari@gmail.com,04800222854,2025-01-14,Desktop,2421,True
+CUST00283,Divyansh Edwin,Male,54.0,Amaravati,West Bengal,India,taran23@hotmail.com,08458999117,2024-08-01,Mobile,7225,False
+CUST00284,Tiya Bala,,27.0,Dharmavaram,Punjab,India,siya32@madan.com,7428480321,2022-09-08,Tablet,7726,True
+CUST00285,Vedika Bhattacharyya,Female,51.0,Noida,Andhra Pradesh,India,emiryohannan@ben-jani.com,9630430680,2022-10-22,Tablet,7837,False
+CUST00286,Dhruv Buch,Other,29.0,Mathura,Maharashtra,India,ykhalsa@tripathi-balakrishnan.com,+912807667752,2025-07-21,Tablet,5804,False
+CUST00287,Stuvan Ratti,,30.0,Bhubaneswar,Maharashtra,India,uppalazad@yahoo.com,+919003765936,2024-08-13,Desktop,3684,False
+CUST00288,Taran Bansal,Other,63.0,Orai,Madhya Pradesh,India,dattashayak@tata-kalita.net,5916426815,2023-01-03,Desktop,7861,False
+CUST00289,Hiran Bawa,Other,36.0,Tenali,Arunachal Pradesh,India,anikalal@behl-majumdar.net,0824852300,2025-03-29,Desktop,6464,False
+CUST00290,Faiyaz Gandhi,Female,36.0,Thiruvananthapuram,Himachal Pradesh,India,,6791952708,2025-07-08,Mobile,5674,False
+CUST00291,Miraan Badal,Other,,Bhind,Arunachal Pradesh,India,wasonjayant@shan.com,+918317117976,2024-09-12,Tablet,4442,False
+CUST00292,Mahika Ahluwalia,Female,24.0,Motihari,Rajasthan,India,faiyazvenkatesh@yahoo.com,09622314620,2023-01-05,Mobile,831,True
+CUST00293,Jayesh Cheema,Female,21.0,Hazaribagh,Uttarakhand,India,tarakeya@gmail.com,+910026283967,2024-07-22,Desktop,1647,True
+CUST00294,Damini Ganesh,Male,53.0,Sikar,Arunachal Pradesh,India,kadebaiju@yahoo.com,04408143233,2022-10-08,Tablet,7793,False
+CUST00295,Ayesha Gaba,Female,36.0,Gaya,Meghalaya,India,vdewan@chaudhary.org,3703532617,2022-09-23,Mobile,9406,True
+CUST00296,Kashvi Varghese,Male,29.0,Darbhanga,Gujarat,India,mannatjain@agarwal-chandra.com,02867392062,2024-01-31,Mobile,6504,False
+CUST00297,Alisha Gola,Female,,Amravati,Haryana,India,kimayasinha@sethi.org,3881258848,2023-02-21,Mobile,151,False
+CUST00298,Anaya Dube,Male,39.0,Tenali,Chhattisgarh,India,advika83@shan.com,+912008355181,2025-10-15,Tablet,8590,False
+CUST00299,Vritika Chaudhry,Female,50.0,Rourkela,Arunachal Pradesh,India,umang13@yahoo.com,+911200217232,2024-01-05,Mobile,5417,True
+CUST00300,Indrans Grover,,59.0,Nagercoil,Nagaland,India,sodhiaarav@gmail.com,+911280063124,2025-10-10,Tablet,5523,False
+CUST00301,Hazel Gill,Female,29.0,Jammu,Sikkim,India,chhabrarasha@karpe.com,04425781295,2023-05-31,Desktop,7007,False
+CUST00302,Vritika Bath,Male,43.0,Sambalpur,Maharashtra,India,vidurdubey@ben.biz,03870330840,2022-06-15,Mobile,7822,False
+CUST00303,Anika Devi,Female,18.0,Thiruvananthapuram,Rajasthan,India,rdey@behl-sem.org,+910972415855,2025-02-11,Desktop,5400,False
+CUST00304,Nakul Kade,Male,34.0,Phusro,Manipur,India,xedwin@gmail.com,03627009157,2026-04-16,Mobile,1936,False
+CUST00305,Ivana Bali,Other,28.0,Rajpur Sonarpur,Odisha,India,kartiksarkar@gmail.com,2103572480,2023-10-24,Tablet,5095,True
+CUST00306,Dhanush D’Alia,Other,41.0,Patiala,Tamil Nadu,India,farhan61@gmail.com,+919757650214,2022-09-05,Mobile,7834,True
+CUST00307,Anahi Gour,,,Guwahati,Sikkim,India,gulatiadvik@chander-dhaliwal.com,1337478705,2025-07-09,Tablet,8998,False
+CUST00308,Anaya Manda,Female,33.0,Kochi,Sikkim,India,regerati@hotmail.com,+917383808448,2024-03-26,Mobile,8609,False
+CUST00309,Aarna Dhawan,Other,22.0,Haridwar,Bihar,India,groverkrish@yahoo.com,07017299859,2025-05-05,Tablet,8281,True
+CUST00310,Zeeshan Chahal,Female,28.0,Muzaffarpur,Mizoram,India,vedika28@dyal.info,08952123157,2025-11-26,Mobile,3365,False
+CUST00311,Sahil Shanker,Male,50.0,Junagadh,Sikkim,India,samihabawa@hotmail.com,,2022-07-07,Mobile,8409,False
+CUST00312,Hridaan Datta,,54.0,Kota,Punjab,India,yuvraj-balan@kapoor.com,7314085776,2022-08-27,Desktop,356,False
+CUST00313,Hansh Biswas,Other,18.0,Mira-Bhayandar,Uttarakhand,India,kumerrati@hotmail.com,00132607753,2026-05-02,Mobile,6941,False
+CUST00314,Riya Sen,Male,52.0,Anand,Odisha,India,aradhya68@kumar-sur.net,+917911433282,2026-04-27,Mobile,7734,True
+CUST00315,Reyansh Thaman,Other,44.0,Medininagar,Sikkim,India,ulad@kumar-batta.com,6814720140,2025-05-21,Tablet,6887,False
+CUST00316,Mahika Varty,,46.0,Bhubaneswar,Himachal Pradesh,India,kimaya91@gmail.com,+916327878968,2024-06-29,Desktop,1314,True
+CUST00317,Kanav Iyengar,Other,25.0,Raiganj,Chhattisgarh,India,nehmatkadakia@vohra.net,01006459523,2022-08-11,Tablet,2086,True
+CUST00318,Aayush Hora,Male,19.0,Proddatur,Jharkhand,India,chaudharytrisha@yahoo.com,3785201955,2023-06-02,Tablet,8920,False
+CUST00319,Mehul Yadav,,32.0,Raichur,Meghalaya,India,mamootykhurana@hotmail.com,02932127577,2023-06-08,Desktop,3088,True
+CUST00320,Mamooty Tara,Male,60.0,Thiruvananthapuram,Tamil Nadu,India,nirvichahal@hotmail.com,+914523807447,2024-10-14,Mobile,3943,True
+CUST00321,Samaira Bath,Male,24.0,Nagaon,Haryana,India,alisha89@gmail.com,+915194552841,2022-11-22,Tablet,797,True
+CUST00322,Shayak Sarin,Male,43.0,Ongole,Madhya Pradesh,India,msamra@seth.com,+914957838993,2023-01-26,Mobile,2295,False
+CUST00323,Samar Garg,Female,64.0,Purnia,Maharashtra,India,anaybuch@keer.com,+911709604723,2025-02-07,Tablet,5253,True
+CUST00324,Tanya Chadha,Other,27.0,Kolhapur,Tamil Nadu,India,abram42@yahoo.com,4235176357,2024-09-07,Desktop,4923,False
+CUST00325,Raunak Tailor,Male,53.0,Ballia,Andhra Pradesh,India,vdube@mahajan-dada.com,7474281044,2022-10-08,Mobile,6999,False
+CUST00326,Vidur Vyas,Male,40.0,Kishanganj,Karnataka,India,bhargavaanahita@bumb-krish.com,03227883007,2025-08-14,Tablet,5222,False
+CUST00327,Divit Saini,,27.0,Cuttack,Tamil Nadu,India,mishti48@yahoo.com,04450808387,2025-03-28,Tablet,7758,True
+CUST00328,Kabir Chaudhari,Female,37.0,Allahabad,Jharkhand,India,goyalvardaniya@ghosh.com,04789463005,2023-01-09,Desktop,944,False
+CUST00329,Sumer Kale,,53.0,Bahraich,Tamil Nadu,India,bariavardaniya@chandra.com,+912275402762,2024-05-31,Desktop,3331,False
+CUST00330,Neysa Chandran,Male,46.0,Rourkela,Odisha,India,ojasuppal@lad-soman.com,0827676310,2023-04-08,Tablet,3120,True
+CUST00331,Nitara Rau,Other,42.0,Darbhanga,Odisha,India,evatara@krishnamurthy.com,0223021410,2025-09-20,Mobile,3082,True
+CUST00332,Shlok Kumer,,31.0,Panvel,Goa,India,amanimangat@varkey.info,03158378963,2023-11-05,Mobile,3470,True
+CUST00333,Charvi Mandal,Male,,Ozhukarai,Kerala,India,siyabajaj@soman-din.com,01993449842,2026-02-06,Mobile,9902,True
+CUST00334,Yakshit Dutta,,33.0,Jabalpur,Mizoram,India,ojasluthra@gmail.com,+910135896482,2023-04-19,Desktop,7639,False
+CUST00335,Ivana Srinivasan,Other,34.0,Bally,Sikkim,India,divit96@rajagopal.info,5609819565,2023-11-01,Desktop,1615,False
+CUST00336,Suhana Mall,Other,31.0,Haridwar,Odisha,India,ykrishnan@sankaran.com,08070124339,2023-12-27,Tablet,3625,True
+CUST00337,Tara Golla,Male,34.0,Kishanganj,Goa,India,dsolanki@dixit.net,1373506688,2024-02-22,Tablet,6841,False
+CUST00338,Riaan Sama,Female,30.0,Kota,Meghalaya,India,ksavant@gmail.com,00380626012,2022-12-01,Mobile,8180,False
+CUST00339,Romil Upadhyay,Other,49.0,Bhubaneswar,Andhra Pradesh,India,aniruddhbiswas@hotmail.com,+914227440127,2024-08-08,Desktop,7550,True
+CUST00340,Jayesh Rau,Other,28.0,Sikar,Uttar Pradesh,India,virknishith@acharya.com,1132819601,2026-02-25,Mobile,8882,True
+CUST00341,Zara Dube,Male,22.0,Nizamabad,Telangana,India,heer94@hotmail.com,0344337557,2022-07-09,Mobile,6756,True
+CUST00342,Ishita Bajwa,Female,22.0,Davanagere,West Bengal,India,ritvik30@yahoo.com,,2026-01-06,Tablet,7471,False
+CUST00343,Tejas Gokhale,Male,57.0,Bhagalpur,Punjab,India,ivana57@gmail.com,0720751116,2024-10-18,Desktop,7993,True
+CUST00344,Madhav Sarraf,Male,52.0,Tiruvottiyur,Himachal Pradesh,India,adirasetty@madan.info,,2025-02-25,Tablet,4501,False
+CUST00345,Samiha Mannan,Male,50.0,Machilipatnam,Mizoram,India,fchar@gmail.com,02304010894,2022-08-26,Mobile,1753,True
+CUST00346,Sana Shan,Female,33.0,New Delhi,Odisha,India,jgoda@toor-acharya.com,+917816501964,2024-07-11,Desktop,4379,False
+CUST00347,Hunar Cheema,Male,41.0,Berhampur,Haryana,India,sanghaaniruddh@venkataraman.com,1824917514,2023-01-17,Mobile,3700,False
+CUST00348,Tiya Chand,Male,59.0,Kharagpur,Manipur,India,ibuch@varkey.biz,09486450678,2022-12-24,Mobile,1531,False
+CUST00349,Aaryahi Barad,,42.0,Kolkata,Tripura,India,pdate@dhar.com,,2023-03-08,Mobile,2807,True
+CUST00350,Ivan Kakar,,45.0,Ramagundam,Kerala,India,qwagle@hotmail.com,09874112799,2025-10-07,Mobile,8653,True
+CUST00351,Jivika Mallick,Female,31.0,Satna,Jharkhand,India,anahiluthra@shetty.com,8898655970,2022-08-19,Tablet,7790,False
+CUST00352,Shalv Bhat,Male,22.0,Danapur,Odisha,India,kismatkeer@yahoo.com,+913149885066,2023-03-15,Tablet,9232,True
+CUST00353,Shamik Dara,Female,38.0,Hyderabad,West Bengal,India,,5909663843,2024-09-30,Mobile,6525,True
+CUST00354,Sara Gandhi,Other,28.0,Aizawl,Uttar Pradesh,India,bhaktatushar@yahoo.com,06532882638,2025-10-03,Desktop,8856,False
+CUST00355,Nayantara Sankaran,,,Kadapa,Mizoram,India,xvarkey@balasubramanian.biz,05979720006,2023-10-05,Tablet,1284,False
+CUST00356,Jivin Rana,Male,24.0,Pondicherry,Arunachal Pradesh,India,himmatanne@yahoo.com,02951106966,2022-06-05,Desktop,9915,False
+CUST00357,Anahi Behl,Other,19.0,Secunderabad,Jharkhand,India,usaha@ramesh.biz,9576901290,2026-02-20,Desktop,8038,True
+CUST00358,Kabir Bawa,Other,53.0,Jehanabad,Sikkim,India,wghose@gmail.com,+915473661478,2023-12-16,Tablet,9598,False
+CUST00359,Ryan Chana,Male,57.0,Morena,Odisha,India,settyfarhan@shan-desai.org,+914039053973,2023-03-21,Mobile,1344,False
+CUST00360,Kavya Issac,Female,42.0,Buxar,Bihar,India,nityakara@yahoo.com,08676838001,2023-04-11,Tablet,6383,False
+CUST00361,Shaan Swamy,Other,24.0,Katni,Himachal Pradesh,India,renee08@edwin-vyas.info,06792020946,2023-07-02,Desktop,5896,False
+CUST00362,Elakshi Sura,Male,26.0,Sangli-Miraj & Kupwad,Uttarakhand,India,sarnaarhaan@shanker.info,5160556627,2025-04-10,Tablet,9088,False
+CUST00363,Zara Tata,Male,19.0,Madhyamgram,Goa,India,shayak27@joshi.biz,7777655585,2023-01-17,Tablet,9798,False
+CUST00364,Ehsaan Malhotra,,18.0,Madurai,Goa,India,jivin85@dayal.com,05731670040,2022-11-27,Mobile,9167,True
+CUST00365,Neysa Swaminathan,Female,61.0,Unnao,Mizoram,India,dharmajanbedi@yahoo.com,0014481618,2023-04-21,Desktop,4397,False
+CUST00366,Alisha Iyengar,Female,22.0,Navi Mumbai,Gujarat,India,tushargandhi@yahoo.com,0718470936,2022-09-02,Desktop,7933,True
+CUST00367,Kavya Seshadri,Other,34.0,Danapur,Arunachal Pradesh,India,samihadate@gmail.com,5450787475,2023-10-15,Desktop,9728,True
+CUST00368,Myra Sampath,,24.0,Hindupur,Rajasthan,India,dassvihaan@gmail.com,,2025-01-15,Desktop,5443,False
+CUST00369,Rhea Dutta,Other,46.0,Rampur,West Bengal,India,neysa20@hotmail.com,6918032869,2025-12-03,Tablet,9738,True
+CUST00370,Advika Banik,Other,38.0,Arrah,Tripura,India,pbahl@jain.biz,06502572238,2025-07-06,Desktop,5147,True
+CUST00371,Diya Choudhary,,38.0,Purnia,Kerala,India,lchanda@yahoo.com,1368177270,2024-08-23,Desktop,9435,True
+CUST00372,Ayesha Balasubramanian,Other,42.0,Yamunanagar,Kerala,India,seher36@ramachandran.com,0740436579,2024-11-21,Desktop,1865,True
+CUST00373,Keya Thakur,Female,61.0,Gorakhpur,Goa,India,kairamagar@master.com,,2025-01-23,Tablet,7563,True
+CUST00374,Reyansh Raman,,36.0,Sri Ganganagar,Punjab,India,qraval@hotmail.com,,2024-06-28,Desktop,8180,True
+CUST00375,Nayantara Ratta,Other,33.0,Munger,Haryana,India,takkismat@chandra.com,+917267079317,2023-04-17,Desktop,6176,True
+CUST00376,Kabir Setty,,56.0,Kolkata,Nagaland,India,aaryahi09@konda.net,09511952344,2025-12-22,Tablet,6853,True
+CUST00377,Riaan Bansal,Other,62.0,Thane,Assam,India,rattandivij@hotmail.com,07361914768,2023-07-03,Tablet,1392,True
+CUST00378,Mahika Doctor,Female,60.0,Kishanganj,Himachal Pradesh,India,aradhyasastry@gmail.com,+917971389681,2022-10-25,Tablet,725,False
+CUST00379,Akarsh Chanda,Other,45.0,Proddatur,Nagaland,India,yuvaanmangal@khalsa.net,+919887663436,2023-11-19,Mobile,8366,True
+CUST00380,Vardaniya Kamdar,,41.0,Naihati,Madhya Pradesh,India,lokepari@raval.com,+917668778885,2023-03-12,Tablet,8199,True
+CUST00381,Aaryahi Agrawal,Other,19.0,Malda,Andhra Pradesh,India,dubeshayak@yahoo.com,4586079444,2023-01-05,Mobile,1901,True
+CUST00382,Reyansh Jhaveri,Other,37.0,Thrissur,Odisha,India,tsinha@yahoo.com,4621348668,2025-09-07,Tablet,7912,False
+CUST00383,Damini Kakar,,24.0,Unnao,Kerala,India,kissac@yahoo.com,07601779155,2024-05-09,Desktop,1100,False
+CUST00384,Miraya Ram,Male,63.0,Latur,Manipur,India,wabledrishya@hotmail.com,+910809832878,2025-05-02,Tablet,1791,True
+CUST00385,Nitara Deo,Female,51.0,Deoghar,Uttar Pradesh,India,mbanerjee@hotmail.com,07226477381,2025-10-03,Tablet,6985,False
+CUST00386,Ishaan Saini,Female,43.0,Bijapur,West Bengal,India,qkanda@comar.biz,+916060863874,2024-11-12,Tablet,7080,False
+CUST00387,Adah Talwar,Male,,Panvel,Chhattisgarh,India,manjari93@dhillon.com,8913974140,2022-12-14,Tablet,7037,False
+CUST00388,Nitya Babu,Male,63.0,Dhule,Punjab,India,lsem@biswas-devan.com,+915109544267,2024-04-23,Tablet,1025,True
+CUST00389,Kaira Mani,Female,41.0,Ahmednagar,West Bengal,India,msamra@hotmail.com,7384288854,2022-11-13,Desktop,8019,False
+CUST00390,Hansh Ghose,,57.0,Jodhpur,Uttarakhand,India,bhargavaela@yahoo.com,3674996715,2022-06-27,Desktop,7501,True
+CUST00391,Pihu Dani,Other,57.0,Dehradun,Himachal Pradesh,India,veermand@bhakta.biz,+914273694931,2023-03-03,Desktop,1931,True
+CUST00392,Tarini De,Other,25.0,Shimla,Kerala,India,lavanya78@bhatti.net,+910482136456,2026-04-01,Tablet,6364,False
+CUST00393,Hazel Sunder,Female,54.0,Jaipur,Jharkhand,India,amani38@basak.com,8370878527,2023-01-02,Tablet,8804,True
+CUST00394,Tiya Ratta,Female,49.0,Guna,Gujarat,India,jayanbajaj@gmail.com,09104079015,2025-04-29,Desktop,878,False
+CUST00395,Baiju Ahluwalia,Male,49.0,Malda,Manipur,India,amira04@sastry-bhardwaj.com,+917146724197,2023-02-21,Tablet,8281,False
+CUST00396,Divij Gade,,61.0,Raurkela Industrial Township,Punjab,India,trishabarad@hotmail.com,+912932978567,2023-09-01,Desktop,8006,True
+CUST00397,Shayak Varghese,Male,54.0,Mango,Arunachal Pradesh,India,,02872611886,2023-03-21,Desktop,535,False
+CUST00398,Divij Dewan,Female,52.0,Phusro,Andhra Pradesh,India,chirag33@yahoo.com,08785751693,2022-12-16,Tablet,8115,True
+CUST00399,Alisha Contractor,Male,35.0,Mumbai,Odisha,India,dixitjhanvi@yahoo.com,8923702718,2023-02-27,Desktop,8880,True
+CUST00400,Hunar Cheema,,52.0,Noida,Himachal Pradesh,India,damini19@walia-ravi.com,8813516403,2024-08-03,Tablet,4055,False
+CUST00401,Shanaya Magar,Male,46.0,Arrah,Andhra Pradesh,India,kismatshroff@chowdhury.org,+914361460960,2024-07-06,Mobile,7193,True
+CUST00402,Manikya Kanda,Female,31.0,Etawah,Karnataka,India,xgala@walia-shenoy.org,+911301681387,2026-02-21,Desktop,9998,False
+CUST00403,Alia Choudhry,Female,57.0,Nizamabad,Gujarat,India,facharya@goyal-agarwal.net,00277653121,2023-06-05,Mobile,972,False
+CUST00404,Stuvan Ganesh,Other,56.0,Raiganj,Uttar Pradesh,India,abramdin@soman-guha.com,+914578903487,2024-04-21,Tablet,4794,False
+CUST00405,Urvi Desai,Other,50.0,Loni,Goa,India,mirayabhasin@hotmail.com,3383525154,2025-11-09,Mobile,2221,False
+CUST00406,Rohan Gade,Male,35.0,Hapur,Chhattisgarh,India,ahana-majumdar@seth-barad.org,00113977698,2022-08-20,Mobile,4090,True
+CUST00407,Urvi Mangat,Other,33.0,Bokaro,Karnataka,India,siyamane@yahoo.com,+912700588027,2025-05-30,Desktop,2329,False
+CUST00408,Armaan Andra,,42.0,Agartala,Haryana,India,keyajani@dixit.org,+919055723191,2023-08-18,Mobile,6600,False
+CUST00409,Tara Malhotra,Other,47.0,Kamarhati,Odisha,India,amira39@gmail.com,05308525520,2025-02-14,Mobile,1526,False
+CUST00410,Ivana Barman,Other,22.0,Nangloi Jat,Nagaland,India,nkhare@yahoo.com,+916746333302,2025-04-09,Desktop,3470,False
+CUST00411,Advik Tiwari,Other,38.0,Bareilly,Uttar Pradesh,India,ishaan09@gmail.com,01757197642,2024-04-09,Tablet,2139,False
+CUST00412,Lakshit Chaudhary,Other,61.0,Aligarh,Mizoram,India,kkapoor@ratta.com,,2025-10-31,Tablet,7529,True
+CUST00413,Charvi Borde,Male,28.0,Madanapalle,Tamil Nadu,India,divyansh67@arora-divan.info,,2026-01-30,Desktop,3314,True
+CUST00414,Riya Bobal,Other,28.0,Kavali,Bihar,India,aniruddhzacharia@hotmail.com,5924926196,2025-07-16,Mobile,5905,False
+CUST00415,Nirvaan Jayaraman,Male,41.0,Morbi,Punjab,India,kashvichakraborty@kant-karan.com,9328441758,2025-10-27,Mobile,6493,False
+CUST00416,Divit Choudhury,Female,45.0,Kottayam,Punjab,India,kuriansuhana@shan.net,4929091736,2026-02-19,Mobile,3496,False
+CUST00417,Pranay Chander,Male,26.0,Jalandhar,Punjab,India,daranitya@gmail.com,09902656743,2024-10-14,Desktop,152,True
+CUST00418,Ayesha Mann,Other,25.0,Aligarh,Tamil Nadu,India,sara95@bera.com,2141678118,2023-05-10,Mobile,7826,True
+CUST00419,Kavya Kothari,Female,42.0,Shimla,Karnataka,India,venkataramanriya@gmail.com,5707984525,2023-07-25,Mobile,5133,False
+CUST00420,Madhup Ratta,Other,26.0,Madanapalle,Uttar Pradesh,India,xsinghal@bobal-deo.org,+917080001707,2023-04-16,Mobile,2340,True
+CUST00421,Faiyaz Mall,Male,57.0,Rajpur Sonarpur,Nagaland,India,mgera@gmail.com,+911038236694,2024-01-31,Tablet,3490,True
+CUST00422,Prisha Jain,,57.0,Bangalore,Arunachal Pradesh,India,sharmatanya@hotmail.com,6121820176,2026-03-23,Mobile,1646,True
+CUST00423,Siya Ganesh,Male,55.0,Srinagar,Andhra Pradesh,India,banerjeeamani@khurana.net,+912285792155,2023-10-12,Desktop,5152,True
+CUST00424,Saksham Biswas,Female,35.0,Karaikudi,Haryana,India,walinirvi@hotmail.com,09265435214,2025-11-25,Tablet,9830,False
+CUST00425,Eva Setty,Male,60.0,Rampur,Maharashtra,India,nakul03@samra.com,3824376931,2022-11-24,Tablet,8348,True
+CUST00426,Mohanlal Walia,,36.0,Ahmednagar,Assam,India,tiya53@kapur.com,2303425902,2024-09-17,Mobile,8108,False
+CUST00427,Badal Kar,Male,33.0,Machilipatnam,Odisha,India,charvi62@hotmail.com,+912520429562,2023-03-07,Tablet,197,False
+CUST00428,Nehmat Dutta,Other,26.0,Nagercoil,Goa,India,devanbhavin@chaudhuri-gour.com,+911269756892,2022-09-27,Desktop,5986,True
+CUST00429,Eva Rao,,22.0,Tiruchirappalli,West Bengal,India,,,2023-06-11,Desktop,3534,True
+CUST00430,Mamooty Kothari,Male,43.0,Bathinda,Nagaland,India,edua@kalla-lall.com,+918022081804,2022-09-07,Tablet,6806,False
+CUST00431,Shray Acharya,,23.0,Giridih,Haryana,India,sairalata@khalsa-sachar.net,07287866953,2022-07-11,Mobile,4546,True
+CUST00432,Nitya Bhatt,Other,23.0,Kochi,Haryana,India,jiyasood@borah-suri.com,01951228787,2023-03-01,Mobile,8788,False
+CUST00433,Nehmat Gopal,,55.0,Madurai,Uttar Pradesh,India,xdoshi@hotmail.com,3714009885,2025-01-27,Tablet,1083,False
+CUST00434,Navya Keer,,64.0,Bellary,Rajasthan,India,zainkaur@hotmail.com,00864392617,2026-04-20,Mobile,1412,False
+CUST00435,Sumer Chanda,Male,47.0,Serampore,Punjab,India,kabirgour@khurana.com,,2026-04-16,Tablet,2877,True
+CUST00436,Kismat Baral,Male,63.0,Bharatpur,Uttarakhand,India,sunderpranay@gmail.com,,2023-09-12,Desktop,5680,False
+CUST00437,Gatik Kaul,Female,41.0,Kolhapur,Odisha,India,nitya70@hans.com,+911443219076,2023-11-12,Desktop,1934,True
+CUST00438,Saanvi Kara,Other,45.0,Sonipat,Tripura,India,yakshitsom@dhingra-rattan.org,,2025-09-04,Tablet,9447,True
+CUST00439,Rasha Thaker,,47.0,Bahraich,Rajasthan,India,nirvaan20@hotmail.com,,2024-10-20,Tablet,2734,False
+CUST00440,Keya Kannan,Female,34.0,Farrukhabad,Himachal Pradesh,India,anvireddy@bora.com,0456320422,2024-12-09,Tablet,1889,True
+CUST00441,Yakshit Dugar,Male,20.0,Varanasi,Bihar,India,parinaaz05@hotmail.com,,2022-08-22,Mobile,7729,False
+CUST00442,Mehul Bansal,,27.0,Aurangabad,Manipur,India,chahalvedika@chaudhuri.com,00496804794,2026-03-29,Mobile,9058,False
+CUST00443,Lakshit Shah,Female,38.0,Raichur,Odisha,India,zain65@brahmbhatt.com,00209908736,2025-11-05,Desktop,4444,True
+CUST00444,Dhanuk Chaudry,Other,25.0,Kirari Suleman Nagar,Manipur,India,faiyaz39@barad-saran.com,+911432744830,2024-05-10,Mobile,3656,True
+CUST00445,Aayush Batra,,22.0,Fatehpur,Haryana,India,aayushlanka@srinivasan.com,+916327321917,2024-03-04,Desktop,5362,True
+CUST00446,Tanya Upadhyay,,18.0,Imphal,Uttarakhand,India,mwali@bhardwaj.info,00759262462,2025-07-19,Desktop,3974,False
+CUST00447,Kiaan Deep,Other,55.0,Parbhani,Telangana,India,advika20@hotmail.com,+919632423177,2023-03-03,Mobile,8954,True
+CUST00448,Mishti Bhargava,Female,18.0,Gulbarga,Odisha,India,mishadubey@vora-rastogi.org,,2025-01-12,Tablet,5675,True
+CUST00449,Jivin Bir,Other,18.0,Bhilai,Chhattisgarh,India,yuvraj-44@gmail.com,+910297495237,2022-10-01,Tablet,5038,True
+CUST00450,Anya Kade,Female,51.0,Jhansi,Meghalaya,India,zara51@gmail.com,02685630655,2024-05-29,Mobile,2332,False
+CUST00451,Ritvik Chad,Male,20.0,Tezpur,Arunachal Pradesh,India,qgala@gmail.com,8892406624,2023-02-19,Tablet,6767,False
+CUST00452,Alisha Soni,,,Jalna,Odisha,India,hridaanjha@yahoo.com,05230901812,2025-01-04,Mobile,6461,True
+CUST00453,Badal Gola,Male,45.0,Bihar Sharif,Goa,India,khoslayuvraj@gmail.com,04550995046,2025-10-13,Desktop,4276,False
+CUST00454,Nakul Varma,,62.0,Durg,Gujarat,India,buchparinaaz@yahoo.com,6641850056,2024-08-28,Desktop,4455,True
+CUST00455,Rhea Rana,Male,30.0,Indore,West Bengal,India,alia56@kapur-wali.com,+911126294923,2023-12-25,Mobile,2546,True
+CUST00456,Anvi Shankar,Female,46.0,Srikakulam,Bihar,India,sridharanay@gmail.com,0107200023,2022-08-14,Tablet,5870,True
+CUST00457,Mohanlal Cheema,,37.0,Dehradun,Mizoram,India,akarsh33@gola-banik.com,+914232104738,2026-02-05,Mobile,2582,False
+CUST00458,Inaaya  Dhillon,Male,31.0,Gulbarga,Telangana,India,shandivij@gara.com,04973390661,2025-05-09,Mobile,4066,False
+CUST00459,Ayesha Sur,,50.0,Tirunelveli,Jharkhand,India,,8806888598,2024-06-03,Mobile,509,False
+CUST00460,Anahita Master,,53.0,Ludhiana,Meghalaya,India,suleprerak@apte.com,09826619482,2023-01-29,Desktop,1669,True
+CUST00461,Mehul Ghosh,Male,18.0,Hazaribagh,Manipur,India,lgarde@kanda.com,+910808499173,2025-05-13,Mobile,2141,True
+CUST00462,Miraya Comar,,41.0,Allahabad,Kerala,India,dashdharmajan@gole.net,03525773999,2023-10-20,Mobile,9540,False
+CUST00463,Bhamini Hegde,Male,19.0,Shimoga,Jharkhand,India,tganesh@das-goswami.com,3782627987,2024-02-18,Tablet,7265,True
+CUST00464,Vardaniya Bath,Male,39.0,Jaipur,Andhra Pradesh,India,hunarkothari@hotmail.com,4242612550,2025-10-02,Mobile,2752,False
+CUST00465,Anaya Bhardwaj,,49.0,Jaunpur,Uttarakhand,India,,4275686812,2024-06-17,Mobile,5799,True
+CUST00466,Jayan Swamy,Female,35.0,Kishanganj,Sikkim,India,ndalal@hotmail.com,+911876389109,2025-03-10,Mobile,4026,False
+CUST00467,Pari Mahajan,,44.0,Gandhinagar,Arunachal Pradesh,India,cbalan@hotmail.com,04657928968,2022-10-23,Mobile,4583,False
+CUST00468,Samaira Kapoor,Female,44.0,Farrukhabad,Uttar Pradesh,India,krishsethi@tara.info,08481138433,2022-07-01,Tablet,4082,True
+CUST00469,Kaira Seshadri,,63.0,Gorakhpur,Mizoram,India,manikya94@gmail.com,1212778825,2025-06-29,Desktop,5636,False
+CUST00470,Ehsaan Jani,,35.0,Coimbatore,Haryana,India,aarush33@grover.com,+914971472253,2024-07-12,Mobile,480,False
+CUST00471,Prisha Singh,Male,48.0,Bhavnagar,Nagaland,India,zjain@gmail.com,6960383690,2026-01-13,Mobile,2615,True
+CUST00472,Tara Dhingra,Female,60.0,Nanded,Mizoram,India,kararomil@krishnan.com,+917563935968,2023-11-30,Tablet,916,True
+CUST00473,Dharmajan Dhar,,40.0,Jehanabad,Madhya Pradesh,India,vsrivastava@gandhi.info,09803410597,2022-08-17,Mobile,2885,True
+CUST00474,Amani Ganesh,Other,,Khandwa,West Bengal,India,mchand@seth-wali.com,0892303372,2024-02-10,Mobile,5761,True
+CUST00475,Aniruddh Samra,Female,49.0,Fatehpur,Odisha,India,alishakalita@wagle-dixit.com,0483118591,2023-05-17,Mobile,1478,True
+CUST00476,Badal Divan,Female,56.0,Sonipat,Mizoram,India,krishverma@gmail.com,00516370588,2023-12-18,Mobile,5435,True
+CUST00477,Kashvi Sastry,Female,39.0,Machilipatnam,Nagaland,India,tarinibatra@hotmail.com,+910345804332,2023-01-27,Desktop,975,True
+CUST00478,Dhruv Kanda,Female,55.0,Chandrapur,Sikkim,India,samarthdar@sachar.com,+913460425133,2023-12-21,Mobile,8622,False
+CUST00479,Trisha Char,Male,41.0,Jehanabad,Chhattisgarh,India,ekannan@gmail.com,7458221664,2024-09-20,Tablet,1655,False
+CUST00480,Manjari Dhillon,Other,38.0,Nanded,Telangana,India,jhanvisangha@hotmail.com,+918597263205,2022-10-22,Desktop,7982,False
+CUST00481,Tiya Mann,Female,63.0,Shimla,Jharkhand,India,amanichoudhury@yahoo.com,05197489901,2023-02-05,Tablet,5846,True
+CUST00482,Yuvraj  Das,Female,42.0,Sambhal,Maharashtra,India,skhalsa@goswami-tara.info,+915316398700,2024-01-29,Mobile,2911,True
+CUST00483,Badal Batra,,54.0,Tadipatri,Mizoram,India,,+918977613030,2026-03-02,Tablet,3619,True
+CUST00484,Akarsh Dixit,,27.0,Gandhinagar,Karnataka,India,ranganathannayantara@gmail.com,,2023-03-29,Desktop,5234,True
+CUST00485,Siya Shetty,Male,63.0,Chennai,Manipur,India,jayantmandal@yahoo.com,08455814966,2023-05-23,Desktop,7317,True
+CUST00486,Stuvan Devan,Other,31.0,Rourkela,Assam,India,xsharma@yahoo.com,,2022-05-31,Desktop,1770,True
+CUST00487,Lagan Varughese,Male,42.0,Bongaigaon,Uttarakhand,India,inaaya-07@yahoo.com,7111231982,2024-08-21,Mobile,6783,False
+CUST00488,Vritika Dave,,40.0,Ludhiana,Chhattisgarh,India,shray74@gmail.com,07879637453,2022-10-06,Desktop,9470,True
+CUST00489,Nirvaan Mammen,Female,46.0,Shimla,Mizoram,India,rheabala@yahoo.com,5892201182,2025-04-27,Desktop,328,False
+CUST00490,Samar Dayal,Other,24.0,Srikakulam,Mizoram,India,grajagopalan@goswami.net,6127529396,2024-10-04,Desktop,2636,True
+CUST00491,Sara Verma,Male,39.0,Madurai,Uttar Pradesh,India,mgaba@hotmail.com,05442462812,2025-07-29,Desktop,507,False
+CUST00492,Anika Apte,Female,56.0,Patna,Rajasthan,India,neysa53@yahoo.com,2161590817,2024-02-10,Mobile,5424,True
+CUST00493,Ela Suresh,Female,44.0,Bally,Nagaland,India,kuruvillakeya@yahoo.com,01944788816,2023-12-24,Tablet,8849,False
+CUST00494,Akarsh Rana,Other,37.0,Dewas,Andhra Pradesh,India,nirvaanshenoy@edwin.com,,2024-08-17,Tablet,9005,False
+CUST00495,Miraya Chadha,Female,21.0,Kollam,Andhra Pradesh,India,pari76@gmail.com,04098754269,2026-03-12,Desktop,9833,False
+CUST00496,Divit Uppal,Female,24.0,Buxar,Andhra Pradesh,India,,05074836865,2022-10-08,Desktop,1342,False
+CUST00497,Dharmajan Mammen,Male,37.0,Guwahati,Uttar Pradesh,India,baurora@chawla-luthra.com,00547799460,2024-10-18,Tablet,4341,True
+CUST00498,Kabir Dani,,29.0,Buxar,Maharashtra,India,kaira54@hotmail.com,04662090799,2023-10-08,Mobile,7303,True
+CUST00499,Trisha Ramakrishnan,Other,46.0,Rajkot,Kerala,India,irabhagat@banik-konda.biz,03037987333,2022-08-23,Desktop,9244,True
+CUST00500,Kartik Agate,Female,62.0,Surendranagar Dudhrej,Tamil Nadu,India,pranayrattan@hotmail.com,03923332228,2022-07-26,Desktop,8871,False
+CUST00501,Navya Koshy,Female,53.0,Gandhinagar,Kerala,India,lokeaniruddh@bora-rattan.biz,5888475964,2025-06-17,Tablet,6858,False
+CUST00502,Vardaniya Bandi,Female,48.0,Ambattur,Haryana,India,seher55@sodhi-jani.com,05440458345,2025-06-27,Tablet,568,True
+CUST00503,Tiya Sarin,Male,46.0,Mathura,Uttarakhand,India,anaybarad@gmail.com,+915638607310,2023-03-21,Mobile,3157,True
+CUST00504,Rasha Kakar,Male,45.0,Tezpur,Haryana,India,rania69@gmail.com,2514814982,2024-01-17,Mobile,2422,False
+CUST00505,Aarna Bhargava,Other,64.0,Kanpur,Himachal Pradesh,India,nehmat33@hotmail.com,,2025-11-29,Desktop,9115,False
+CUST00506,Ivan Toor,Other,35.0,Bhusawal,Tripura,India,hiran95@bhardwaj.com,+910507422532,2024-08-20,Mobile,9626,False
+CUST00507,Priyansh Randhawa,Male,44.0,Bhilwara,Andhra Pradesh,India,bsethi@tara.biz,0251153315,2026-05-03,Tablet,1641,True
+CUST00508,Neelofar Gupta,Male,36.0,Muzaffarnagar,Goa,India,farhan48@jaggi.com,+911338431528,2026-03-25,Desktop,4327,False
+CUST00509,Mehul Kapadia,,54.0,Chandrapur,Chhattisgarh,India,aradhya21@kannan.info,,2024-08-16,Desktop,6602,True
+CUST00510,Taimur Chana,,20.0,Anand,Arunachal Pradesh,India,sonipurab@dhaliwal.com,6261280362,2024-06-04,Tablet,3892,True
+CUST00511,Pari Ahuja,,35.0,Loni,Meghalaya,India,yakshit76@hotmail.com,,2026-01-12,Desktop,5094,False
+CUST00512,Jhanvi Mandal,,62.0,Kurnool,Gujarat,India,ksrivastava@gmail.com,02259032415,2025-05-02,Mobile,2201,False
+CUST00513,Alia Lanka,,38.0,Karimnagar,Andhra Pradesh,India,tarini69@gmail.com,6823700392,2025-03-28,Tablet,1462,True
+CUST00514,Inaaya  Singhal,,31.0,Sultan Pur Majra,Odisha,India,edwinparinaaz@sood.org,07762002824,2026-03-16,Desktop,8462,False
+CUST00515,Arhaan Char,Male,50.0,Jalna,Odisha,India,anahitabhandari@gmail.com,,2024-07-09,Tablet,8303,False
+CUST00516,Arnav Thakur,Female,51.0,Pune,Madhya Pradesh,India,samarthtaneja@lad-barman.com,,2024-05-28,Mobile,3288,True
+CUST00517,Madhup Chokshi,Female,20.0,Nandyal,Sikkim,India,shanayadutta@hotmail.com,+919885249161,2026-04-14,Tablet,3262,False
+CUST00518,Mannat Ravel,Other,47.0,Hajipur,Punjab,India,suhanaborah@batta.org,0676519762,2025-12-24,Mobile,500,True
+CUST00519,Biju Mall,Other,49.0,Kharagpur,Andhra Pradesh,India,lbuch@gmail.com,07268832711,2023-10-11,Desktop,9615,False
+CUST00520,Saksham Khatri,Other,28.0,Gorakhpur,Maharashtra,India,janibadal@gmail.com,4401903637,2025-01-23,Tablet,1480,False
+CUST00521,Mannat Karpe,Male,42.0,Thrissur,Rajasthan,India,,+912750888595,2022-08-26,Mobile,3626,True
+CUST00522,Damini Thaman,Female,35.0,Sirsa,Goa,India,guptadivit@hotmail.com,5787462372,2023-12-02,Tablet,145,False
+CUST00523,Riaan Kohli,Female,59.0,Muzaffarnagar,Tripura,India,kabirsarkar@yahoo.com,05577039348,2023-01-08,Mobile,4135,False
+CUST00524,Yasmin Sarkar,Other,45.0,Rohtak,Rajasthan,India,sakshammanne@singhal-sharaf.org,+912157430710,2025-09-21,Desktop,4128,True
+CUST00525,Manjari Sharma,,37.0,Ozhukarai,Bihar,India,jiya57@mahal-golla.biz,9075211515,2024-10-20,Desktop,9576,True
+CUST00526,Aarav Dasgupta,Male,50.0,Kadapa,Maharashtra,India,ukalita@gmail.com,5215640116,2023-08-06,Desktop,9198,False
+CUST00527,Farhan Rastogi,Other,61.0,Gwalior,Kerala,India,solankimanjari@kadakia-verma.com,,2024-07-02,Desktop,5327,False
+CUST00528,Dhruv Chopra,Other,59.0,Ambattur,Telangana,India,fgaba@yahoo.com,05308898175,2026-04-20,Desktop,3086,True
+CUST00529,Hansh Tandon,Female,21.0,Avadi,Tamil Nadu,India,darashaan@hotmail.com,01628867804,2026-03-24,Tablet,6620,False
+CUST00530,Anahi Saraf,Female,64.0,Chinsurah,Bihar,India,,+919294755279,2026-01-04,Desktop,4250,False
+CUST00531,Ritvik Choudhury,,42.0,Akola,Haryana,India,lankaamani@gmail.com,01440702247,2023-10-03,Tablet,3111,False
+CUST00532,Mohanlal Reddy,Female,61.0,Muzaffarnagar,Haryana,India,eshani04@kohli.biz,02488116424,2025-03-29,Tablet,5873,False
+CUST00533,Tiya Bhagat,Female,60.0,Allahabad,West Bengal,India,edwinishita@hotmail.com,+913408765759,2022-09-27,Mobile,7713,True
+CUST00534,Shalv Kala,Other,64.0,Meerut,Meghalaya,India,aarushjohal@yahoo.com,08910877910,2025-09-03,Mobile,5499,True
+CUST00535,Sara Anand,Female,40.0,Salem,Goa,India,nirvisaini@gmail.com,+919357826546,2022-10-02,Desktop,5428,False
+CUST00536,Yasmin Vora,Other,55.0,Bangalore,Arunachal Pradesh,India,siyasaraf@buch.com,+912329720112,2022-05-27,Desktop,879,True
+CUST00537,Tejas Chaudry,,30.0,Akola,Chhattisgarh,India,ganesanaaina@hotmail.com,+915062742077,2023-07-31,Desktop,8680,False
+CUST00538,Shayak Choudhury,,21.0,Raiganj,Manipur,India,uppalhridaan@bassi.net,+914143571780,2023-03-31,Mobile,5614,False
+CUST00539,Tiya Cheema,,27.0,Jalna,Rajasthan,India,sarafakarsh@khurana-tailor.com,1316458341,2024-03-26,Mobile,7988,False
+CUST00540,Myra Dar,Female,38.0,Malegaon,Punjab,India,misha25@yahoo.com,,2025-08-25,Desktop,3430,True
+CUST00541,Shanaya Kuruvilla,Female,49.0,Ahmednagar,Gujarat,India,anahita44@gmail.com,+918708589776,2023-02-05,Mobile,7105,False
+CUST00542,Heer Desai,,45.0,Saharsa,Bihar,India,balabiju@hotmail.com,+913566942135,2023-07-21,Mobile,8745,True
+CUST00543,Pihu Solanki,Other,18.0,Amravati,Karnataka,India,hkhanna@yahoo.com,3082451593,2023-02-11,Tablet,3122,True
+CUST00544,Divij Walla,Male,58.0,Hajipur,Odisha,India,ishitakhurana@khurana.biz,+919855911152,2023-05-27,Desktop,5113,True
+CUST00545,Prisha Kibe,Male,42.0,Uluberia,West Bengal,India,divyansh98@gmail.com,+918284220694,2022-07-06,Mobile,749,False
+CUST00546,Lavanya Mann,Other,47.0,Kolkata,Tamil Nadu,India,rzachariah@yahoo.com,+916146182311,2023-11-21,Desktop,7105,True
+CUST00547,Adah Bath,Other,49.0,Nagercoil,Maharashtra,India,ayesha50@date-tak.net,09071573861,2025-09-04,Desktop,313,True
+CUST00548,Bhavin Wable,Female,64.0,Pudukkottai,Maharashtra,India,hridaankaur@hotmail.com,4660226559,2025-10-23,Mobile,9661,True
+CUST00549,Zeeshan Garg,Male,41.0,Nellore,Jharkhand,India,aarav15@gmail.com,2319619548,2023-12-20,Desktop,4190,True
+CUST00550,Shalv Shah,Male,60.0,Mango,Mizoram,India,badamishanaya@gmail.com,8454650736,2025-08-29,Mobile,1897,False
+CUST00551,Baiju Bhardwaj,,42.0,Shimoga,Meghalaya,India,suradrishya@yahoo.com,07329554666,2025-08-24,Tablet,2508,True
+CUST00552,Renee Garg,Male,37.0,Danapur,Nagaland,India,dharmajan36@yahoo.com,7569209721,2024-04-03,Tablet,4423,True
+CUST00553,Akarsh Koshy,,24.0,Purnia,Manipur,India,azad38@dube.com,07661715309,2024-02-17,Desktop,1867,True
+CUST00554,Diya Mangal,,30.0,Tiruppur,Nagaland,India,kaurvivaan@hotmail.com,9071343840,2023-01-28,Tablet,3304,False
+CUST00555,Dhanuk Walla,,36.0,Tiruchirappalli,Punjab,India,kgole@agate.biz,+919685800195,2024-11-22,Mobile,7875,False
+CUST00556,Zain Bal,Female,18.0,Gwalior,Telangana,India,,+916308305963,2025-01-26,Mobile,9406,False
+CUST00557,Samar Som,Female,23.0,Amroha,Chhattisgarh,India,kgala@salvi-bhavsar.com,,2025-05-08,Tablet,1659,False
+CUST00558,Veer Bala,Female,47.0,Erode,Kerala,India,dsachdeva@ganesan-bassi.info,02315995386,2024-08-25,Desktop,820,True
+CUST00559,Umang Banerjee,Female,20.0,Amritsar,Manipur,India,fchopra@bera.com,07862734191,2025-07-30,Tablet,5123,False
+CUST00560,Himmat Saran,Male,24.0,Ghaziabad,Manipur,India,mahikakumar@chanda-rana.com,6086462611,2022-07-30,Mobile,2267,True
+CUST00561,Hridaan Sampath,Other,40.0,Tadepalligudem,Kerala,India,sara14@hotmail.com,+910973608913,2023-08-09,Desktop,1522,False
+CUST00562,Kismat Garg,Other,29.0,Madhyamgram,Tamil Nadu,India,trivedionkar@hotmail.com,+917824552303,2025-12-06,Desktop,4453,False
+CUST00563,Dishani Shan,,44.0,Pallavaram,Andhra Pradesh,India,keya13@randhawa-koshy.net,6756181013,2026-02-05,Mobile,2171,True
+CUST00564,Tejas Bumb,Female,24.0,Tiruppur,Himachal Pradesh,India,alisha73@banik.net,01110352566,2024-01-17,Tablet,7178,True
+CUST00565,Shanaya Sehgal,,40.0,Siwan,Arunachal Pradesh,India,bijudhingra@gmail.com,03821613859,2024-07-24,Tablet,2140,False
+CUST00566,Romil Sarna,,25.0,Narasaraopet,Mizoram,India,kumarjivika@gmail.com,06132152355,2025-07-19,Mobile,4286,False
+CUST00567,Sana Bhat,Male,63.0,Baranagar,Tamil Nadu,India,ivanganesan@hotmail.com,0611636187,2023-05-23,Tablet,9447,True
+CUST00568,Taimur Sridhar,Other,51.0,Aurangabad,Himachal Pradesh,India,aradhya55@hotmail.com,+914392248848,2025-01-08,Mobile,7091,True
+CUST00569,Dhruv Babu,,40.0,Jodhpur,Uttarakhand,India,samarth82@sagar.com,8305666994,2024-01-26,Mobile,9147,True
+CUST00570,Gokul Khanna,Male,59.0,Ahmednagar,Nagaland,India,akata@kumer.com,05657622044,2026-02-07,Desktop,8123,True
+CUST00571,Taran Anand,Male,49.0,Karnal,Arunachal Pradesh,India,chaudhariheer@varughese.com,03403430803,2024-02-09,Desktop,824,True
+CUST00572,Raunak Chauhan,,43.0,Farrukhabad,Mizoram,India,keya79@yahoo.com,,2025-12-07,Desktop,9388,False
+CUST00573,Indrans Dhillon,Male,49.0,Nadiad,Jharkhand,India,randhawafateh@rege-chatterjee.net,7927704914,2022-09-16,Desktop,291,True
+CUST00574,Heer Raval,,44.0,Raurkela Industrial Township,Punjab,India,,5388054754,2024-03-04,Mobile,9899,False
+CUST00575,Shaan Behl,Female,59.0,Patna,West Bengal,India,edwinanvi@butala.com,3924725879,2023-10-15,Desktop,889,True
+CUST00576,Hridaan Suresh,,39.0,Loni,Kerala,India,nehmatbarad@hotmail.com,03639417598,2026-02-16,Desktop,5952,False
+CUST00577,Arhaan Wagle,Male,24.0,Rajpur Sonarpur,Uttarakhand,India,sethkashvi@hotmail.com,07289948389,2022-12-02,Desktop,5818,False
+CUST00578,Mannat Dash,Other,62.0,Madurai,Sikkim,India,mmagar@hotmail.com,+916234273638,2026-03-14,Desktop,2301,False
+CUST00579,Armaan Shan,Male,34.0,Sambalpur,Odisha,India,yashvibhat@yahoo.com,08222314709,2026-03-17,Desktop,3532,False
+CUST00580,Urvi Arora,Female,63.0,Bardhaman,Tripura,India,ajani@sha.com,1463626298,2022-12-05,Mobile,9647,True
+CUST00581,Indranil Kata,,47.0,Munger,Telangana,India,solankiyashvi@varty.net,08524423566,2025-09-12,Mobile,8172,True
+CUST00582,Divit Shukla,Male,53.0,Dehradun,Mizoram,India,zaina84@shenoy.info,05371827428,2023-04-26,Desktop,8328,True
+CUST00583,Zain Solanki,Female,64.0,Raurkela Industrial Township,Assam,India,kundadiya@srivastava-kalita.com,+917077082644,2025-09-27,Tablet,9839,False
+CUST00584,Adah Dash,,44.0,Chittoor,Assam,India,clata@gmail.com,03656352419,2023-02-05,Mobile,4482,False
+CUST00585,Jivin Dave,Other,36.0,Muzaffarpur,Himachal Pradesh,India,bijuvarma@gmail.com,5670757716,2023-05-19,Desktop,9871,False
+CUST00586,Jivin Gulati,Other,63.0,Anantapuram,Assam,India,borahaaryahi@sachdev-thakur.com,+915144876323,2022-07-03,Mobile,3291,True
+CUST00587,Farhan Lal,Other,61.0,Parbhani,Madhya Pradesh,India,divij66@yahoo.com,0841775972,2023-11-11,Tablet,2913,False
+CUST00588,Divij Sane,Male,40.0,Vijayawada,Maharashtra,India,karpearhaan@yahoo.com,01623680514,2024-01-01,Tablet,6839,False
+CUST00589,Riaan Upadhyay,,18.0,Farrukhabad,Gujarat,India,diyagarde@gmail.com,,2022-08-10,Mobile,869,True
+CUST00590,Aaina Subramaniam,Female,35.0,Dindigul,Tripura,India,nitya57@hotmail.com,6691489966,2026-02-28,Desktop,4105,True
+CUST00591,Mohanlal Savant,Male,62.0,Nagaon,Chhattisgarh,India,ranbirkashyap@yahoo.com,08364644478,2023-11-06,Tablet,529,False
+CUST00592,Advik Wagle,,24.0,Kottayam,Himachal Pradesh,India,anahita91@yahoo.com,3425119071,2026-01-07,Tablet,3675,False
+CUST00593,Nishith Handa,Female,50.0,Solapur,Himachal Pradesh,India,aptemishti@dara.com,+912028662338,2022-09-23,Desktop,769,False
+CUST00594,Shamik Raju,,44.0,Ujjain,Sikkim,India,dcheema@hotmail.com,+911651801251,2024-09-21,Desktop,9046,True
+CUST00595,Nirvi Sankar,Male,,Bilaspur,Bihar,India,shanayalanka@varty.com,01489861172,2025-10-29,Desktop,3695,False
+CUST00596,Darshit Aurora,Female,64.0,Kadapa,Sikkim,India,parinaaz18@gmail.com,06087481106,2025-06-16,Mobile,1220,True
+CUST00597,Pihu Bal,Female,,Tiruchirappalli,Nagaland,India,purabgade@kunda.info,0438400160,2024-06-06,Desktop,4572,False
+CUST00598,Navya Basu,Female,28.0,Gudivada,Karnataka,India,garatiya@contractor.com,00122193940,2022-12-01,Desktop,7640,True
+CUST00599,Kismat Swamy,Male,27.0,Haldia,Karnataka,India,choprasaanvi@hotmail.com,3516631674,2025-07-15,Tablet,4934,False
+CUST00600,Misha Issac,Other,22.0,Jamalpur,Telangana,India,obarman@hotmail.com,3785348280,2025-01-20,Mobile,3012,True
+CUST00601,Tara Kar,Female,44.0,Begusarai,Uttarakhand,India,kimaya98@gmail.com,+913123788351,2024-09-15,Desktop,3624,True
+CUST00602,Tara Sahni,Other,39.0,Begusarai,Assam,India,badamichirag@dora.net,+914069483946,2024-08-21,Tablet,8691,False
+CUST00603,Tiya Anand,Male,25.0,Kavali,Telangana,India,vasaarhaan@sharma.com,8964402139,2023-04-18,Tablet,3994,True
+CUST00604,Myra Ramakrishnan,Other,42.0,Bihar Sharif,Rajasthan,India,zthaman@hotmail.com,09566465636,2023-09-20,Desktop,4203,False
+CUST00605,Dharmajan Jaggi,Male,51.0,Belgaum,Jharkhand,India,bhamini62@gmail.com,7414743533,2024-02-24,Tablet,7300,False
+CUST00606,Kavya Lal,Male,36.0,Sri Ganganagar,Punjab,India,aayushmaster@varkey.com,3386876098,2023-11-11,Tablet,1349,True
+CUST00607,Heer Raj,Female,52.0,Noida,Uttar Pradesh,India,vargheseromil@batta.org,+911718475629,2023-02-10,Mobile,3492,False
+CUST00608,Arhaan Hayre,Male,31.0,Sambalpur,Odisha,India,navya84@verma.com,+915436293890,2024-03-13,Tablet,7130,True
+CUST00609,Adah Srinivas,Female,19.0,Begusarai,Assam,India,pbhandari@balan-konda.info,+917467321301,2023-12-26,Mobile,1200,True
+CUST00610,Kaira Lad,Female,34.0,Delhi,Madhya Pradesh,India,okeer@varughese.org,+914218923819,2023-08-15,Mobile,4237,False
+CUST00611,Akarsh Goswami,,46.0,Tirupati,Tripura,India,ysama@hotmail.com,+918842275923,2025-09-28,Mobile,6381,True
+CUST00612,Tejas Arya,Male,59.0,Tiruppur,Gujarat,India,dugalparinaaz@hotmail.com,,2026-01-01,Tablet,9594,True
+CUST00613,Keya Sharaf,Male,40.0,Muzaffarpur,Assam,India,bkashyap@yahoo.com,+917500017820,2025-12-01,Tablet,4937,True
+CUST00614,Kismat Mahajan,Other,46.0,Bangalore,Gujarat,India,pchad@bhagat-chopra.com,5121355273,2025-10-03,Mobile,7765,True
+CUST00615,Rasha Borde,Female,26.0,Madhyamgram,Mizoram,India,samairamahajan@deo.com,02475022767,2023-12-27,Tablet,4832,True
+CUST00616,Nirvaan Sandal,Other,61.0,Bulandshahr,Uttarakhand,India,mehulbhatti@gmail.com,+914853518266,2024-10-18,Tablet,6113,True
+CUST00617,Shaan Chaudry,Female,25.0,Firozabad,Odisha,India,,+911063163901,2026-02-15,Desktop,8800,True
+CUST00618,Riaan Bir,Other,31.0,Noida,Jharkhand,India,otara@anne.org,+911185356303,2025-05-02,Desktop,3469,False
+CUST00619,Anay Bhattacharyya,Female,28.0,Anantapur,Telangana,India,ctank@hotmail.com,2053545606,2023-05-24,Desktop,3183,True
+CUST00620,Ryan Dua,Female,60.0,Thrissur,Gujarat,India,ratimander@dhillon.org,+911645968084,2026-01-06,Tablet,7557,True
+CUST00621,Aniruddh Mani,Other,60.0,Guna,Mizoram,India,neysa34@chahal.com,08176735908,2024-07-27,Tablet,9512,False
+CUST00622,Miraya Barad,Other,40.0,Panihati,Uttarakhand,India,bmannan@balakrishnan-arya.info,6239484411,2025-09-02,Mobile,4671,True
+CUST00623,Inaaya  Brahmbhatt,Female,38.0,Indore,Uttarakhand,India,destuvan@gmail.com,09436247604,2025-10-08,Tablet,5008,True
+CUST00624,Jivin Balasubramanian,Other,38.0,Medininagar,Meghalaya,India,zgara@hotmail.com,03148541924,2024-10-24,Desktop,4033,True
+CUST00625,Zoya Chander,,35.0,Guna,Mizoram,India,raunak16@hotmail.com,+918900414696,2024-05-03,Tablet,5432,False
+CUST00626,Shayak Bajaj,,46.0,Ongole,Tripura,India,piyamagar@mangal.com,+917818937052,2024-06-02,Tablet,1783,True
+CUST00627,Tara Setty,Male,35.0,Jehanabad,Assam,India,tailorsamarth@hari-jha.org,5466064198,2026-01-28,Tablet,3218,False
+CUST00628,Seher Hans,Male,64.0,Nagaon,Rajasthan,India,madhup10@hotmail.com,,2023-09-27,Tablet,511,False
+CUST00629,Mannat Varkey,Female,20.0,Kolkata,Arunachal Pradesh,India,pranaymammen@subramanian.biz,00239010454,2025-11-20,Tablet,7734,True
+CUST00630,Shalv Dube,Other,43.0,Bhiwani,West Bengal,India,nakulbala@yahoo.com,01024088928,2025-02-02,Tablet,4767,True
+CUST00631,Samaira Hayre,,50.0,Haridwar,Uttarakhand,India,hbalay@yahoo.com,09054848438,2024-06-23,Tablet,173,True
+CUST00632,Chirag Kapadia,Female,50.0,Bhind,Madhya Pradesh,India,saira45@yahoo.com,7099677951,2024-01-15,Tablet,9270,True
+CUST00633,Mamooty Ghosh,,40.0,Nashik,Nagaland,India,,+912610053393,2025-05-27,Mobile,1029,False
+CUST00634,Divit Rout,Other,32.0,Khora ,Mizoram,India,,+910576070990,2024-04-30,Desktop,6358,False
+CUST00635,Keya Bhatt,,20.0,Silchar,Odisha,India,,1301378953,2026-04-27,Mobile,8542,False
+CUST00636,Shray Agarwal,Other,55.0,Aligarh,Mizoram,India,nishithhegde@sabharwal.org,+919636785426,2023-12-18,Tablet,6201,False
+CUST00637,Mamooty Tailor,Male,51.0,Shivpuri,Telangana,India,mramachandran@shroff.com,4932995675,2025-04-12,Mobile,8460,False
+CUST00638,Raghav Barad,Other,40.0,Jamnagar,Tripura,India,kibeela@yahoo.com,+913915247539,2023-03-24,Tablet,108,True
+CUST00639,Arnav Bora,,28.0,Hapur,Assam,India,ritvik74@hotmail.com,+914055151842,2024-10-11,Desktop,3465,True
+CUST00640,Samaira Samra,Female,28.0,Sasaram,Andhra Pradesh,India,myrakuruvilla@edwin.com,+919604739468,2025-12-21,Mobile,3773,False
+CUST00641,Shaan Varkey,Other,64.0,Bangalore,Bihar,India,gokulsethi@yahoo.com,2291569047,2023-05-26,Desktop,3452,True
+CUST00642,Jhanvi Cheema,,19.0,Bhimavaram,Uttarakhand,India,anika02@hotmail.com,02857763702,2023-08-28,Tablet,2639,True
+CUST00643,Diya Edwin,Male,54.0,Amritsar,Odisha,India,samakavya@bath-sarin.info,0084035589,2026-04-22,Mobile,8464,False
+CUST00644,Sana Bobal,Male,64.0,Thrissur,Sikkim,India,galatiya@srinivasan.com,9145462995,2023-01-23,Mobile,3548,False
+CUST00645,Nakul Reddy,,48.0,Guntur,Tripura,India,alia10@divan.net,09126413311,2023-06-05,Tablet,2338,True
+CUST00646,Dhanush Aggarwal,Other,28.0,Siwan,Manipur,India,inaaya-gour@saran.com,2061879241,2023-04-30,Desktop,9773,True
+CUST00647,Jiya Arya,Female,42.0,Tumkur,Assam,India,zainchoudhry@yahoo.com,+918161449889,2025-01-19,Mobile,8564,False
+CUST00648,Pihu Banerjee,Female,56.0,Kurnool,Chhattisgarh,India,wdoshi@yahoo.com,6901011185,2023-02-23,Tablet,9827,True
+CUST00649,Ela Dutt,Male,23.0,Singrauli,Maharashtra,India,rhea31@venkataraman-iyengar.org,1946325910,2024-04-27,Tablet,8835,True
+CUST00650,Aarna Ramakrishnan,,51.0,South Dumdum,Rajasthan,India,mhari@yahoo.com,+914256510549,2025-12-21,Tablet,8680,False
+CUST00651,Baiju Goel,Female,48.0,Phusro,Manipur,India,suhanathakkar@hotmail.com,0980216457,2022-09-10,Tablet,9439,True
+CUST00652,Nishith Wable,,26.0,Fatehpur,Nagaland,India,gsura@gmail.com,+912326622913,2024-07-17,Mobile,4641,False
+CUST00653,Ahana  Goswami,Other,30.0,Hubli–Dharwad,Tamil Nadu,India,,05373962934,2024-01-11,Mobile,9469,True
+CUST00654,Dhanuk Dhillon,Male,42.0,Shivpuri,Sikkim,India,seher87@dugal.info,3906684488,2023-01-23,Desktop,6698,False
+CUST00655,Adira Ramaswamy,Male,27.0,Bhimavaram,Meghalaya,India,jayant78@saraf.info,8295866451,2024-09-28,Desktop,8783,False
+CUST00656,Navya Srinivasan,Other,57.0,Chandrapur,Mizoram,India,krishdevi@sehgal.com,2294592038,2026-02-06,Mobile,6770,False
+CUST00657,Aaryahi Bose,Female,41.0,Ajmer,Uttarakhand,India,nsura@varma.com,04975150760,2024-11-03,Desktop,9464,False
+CUST00658,Oorja Doshi,,,Alwar,Tripura,India,sabharwalneysa@hotmail.com,2739623362,2023-04-29,Mobile,3764,False
+CUST00659,Gatik Dara,Female,24.0,Ramgarh,Uttarakhand,India,hazelchaudhari@vala.net,01163881735,2025-12-26,Desktop,9020,True
+CUST00660,Kartik Karnik,Female,42.0,Kharagpur,Rajasthan,India,odhillon@sheth.com,,2024-12-20,Mobile,2381,False
+CUST00661,Onkar Kannan,,23.0,Muzaffarnagar,Assam,India,vedikavarkey@hegde-handa.com,04251348596,2026-02-19,Mobile,9978,True
+CUST00662,Suhana Kakar,,43.0,Siwan,Mizoram,India,ubhatt@varma-bahl.info,4060387443,2026-02-23,Tablet,9788,True
+CUST00663,Aradhya Dhingra,Female,58.0,Fatehpur,Goa,India,stuvanhans@gmail.com,,2025-03-23,Tablet,8489,False
+CUST00664,Umang Sankar,Female,20.0,Shimoga,Nagaland,India,saanviswamy@randhawa-bhakta.com,04297232074,2024-09-28,Tablet,3795,True
+CUST00665,Mohanlal Karnik,Male,41.0,Ulhasnagar,Rajasthan,India,shamikgoyal@yahoo.com,,2024-04-13,Mobile,1422,False
+CUST00666,Riaan Sandal,,40.0,Ballia,Nagaland,India,fvohra@ray-bandi.com,+916197619093,2025-03-20,Mobile,8482,True
+CUST00667,Yuvaan Virk,Male,23.0,Kulti,Jharkhand,India,zara12@gmail.com,02337901069,2023-08-18,Tablet,9550,False
+CUST00668,Manjari Mahajan,Other,35.0,Hosur,Nagaland,India,yakshit64@lad-dalia.net,+914186075218,2023-02-13,Desktop,6618,True
+CUST00669,Indranil Lall,Other,29.0,Pune,Gujarat,India,prisha85@hotmail.com,1635576179,2026-05-03,Mobile,8243,False
+CUST00670,Rohan Issac,Other,25.0,Ozhukarai,Manipur,India,nehmatgokhale@yahoo.com,+910135380085,2023-10-22,Tablet,9419,False
+CUST00671,Nishith Datta,,42.0,Mathura,Manipur,India,ttaneja@madan.com,05656152879,2024-03-22,Desktop,7517,False
+CUST00672,Ahana  Shenoy,Male,48.0,Chinsurah,Jharkhand,India,dashfarhan@gmail.com,,2024-10-09,Tablet,3610,True
+CUST00673,Aarush Anne,Other,44.0,Sambalpur,Madhya Pradesh,India,farhanrajan@gola.com,+919873051080,2024-02-07,Mobile,4314,True
+CUST00674,Ritvik Badami,Other,23.0,Rohtak,Karnataka,India,zainasankar@iyer-chaudhari.net,09455337102,2024-06-26,Desktop,1245,True
+CUST00675,Ivan Tank,,38.0,Ghaziabad,Kerala,India,raghav46@hotmail.com,+916898899502,2024-03-28,Desktop,2994,True
+CUST00676,Shalv Kala,,,Unnao,Manipur,India,anvi00@ahluwalia-gola.com,6163856451,2022-06-02,Desktop,3387,True
+CUST00677,Bhamini Sant,Female,33.0,Naihati,Uttarakhand,India,krishnamurthyyuvaan@hotmail.com,5679758458,2025-09-10,Mobile,1964,True
+CUST00678,Myra Chauhan,,57.0,Nadiad,Kerala,India,,09724230678,2023-09-04,Mobile,7901,False
+CUST00679,Tanya Sethi,Other,49.0,Bokaro,Sikkim,India,zjha@yahoo.com,+918517228909,2025-04-19,Tablet,4501,False
+CUST00680,Saksham Balay,Female,50.0,Mahbubnagar,Manipur,India,gokulmallick@mann.net,02921478516,2025-10-06,Tablet,2101,True
+CUST00681,Stuvan Kant,,48.0,Dharmavaram,Nagaland,India,kartikshenoy@yahoo.com,,2024-12-18,Desktop,6450,True
+CUST00682,Zoya Jain,,25.0,Jammu,Maharashtra,India,raunak64@yahoo.com,5900354510,2025-07-26,Tablet,137,True
+CUST00683,Umang Chaudhary,Female,42.0,Nadiad,Uttar Pradesh,India,vihaanchaudhuri@gmail.com,4424460526,2024-04-14,Tablet,4254,True
+CUST00684,Prerak Bhagat,Other,33.0,Bhiwandi,Bihar,India,loketaran@reddy.info,+916749509801,2023-01-27,Desktop,5995,True
+CUST00685,Samaira Sabharwal,,45.0,Jamalpur,Jharkhand,India,chandafaiyaz@ranganathan.com,8355236704,2025-07-07,Desktop,5981,False
+CUST00686,Akarsh Borra,Other,46.0,Nagercoil,Odisha,India,ahluwaliamadhup@yahoo.com,05508649247,2024-12-17,Tablet,3744,True
+CUST00687,Shlok Hari,Other,33.0,Madanapalle,Punjab,India,pvohra@yahoo.com,+912515114229,2025-06-02,Mobile,2389,True
+CUST00688,Jayan Salvi,,18.0,Shivpuri,Gujarat,India,dharmajan77@seth.info,06092544613,2023-10-04,Tablet,8470,False
+CUST00689,Adira Ram,,37.0,Gaya,Rajasthan,India,kuruvillabhavin@bakshi.com,09850863167,2024-11-11,Mobile,6527,True
+CUST00690,Misha Kapoor,Female,21.0,Kanpur,Jharkhand,India,lthaman@malhotra-raja.com,3101035011,2023-11-18,Tablet,1577,False
+CUST00691,Jiya Kota,Other,34.0,Bihar Sharif,Karnataka,India,bbalakrishnan@boase-sastry.biz,6448031178,2026-01-08,Desktop,5638,True
+CUST00692,Raghav Mann,,25.0,Varanasi,Chhattisgarh,India,lakshit64@mandal.org,00331462981,2023-02-18,Tablet,3259,True
+CUST00693,Eshani Bhatt,Other,40.0,Bokaro,Andhra Pradesh,India,samiharamakrishnan@gmail.com,05095285985,2025-09-15,Tablet,7322,True
+CUST00694,Vaibhav Badal,,57.0,Thane,Karnataka,India,qluthra@bath-dugar.com,00263732487,2025-02-02,Mobile,2745,False
+CUST00695,Abram Kara,,58.0,Guwahati,Manipur,India,rashamagar@chaudhary.com,+910183172645,2026-02-14,Mobile,1296,True
+CUST00696,Nayantara Khalsa,Other,32.0,Purnia,Tripura,India,xrana@gmail.com,+911822215934,2026-03-27,Tablet,4382,False
+CUST00697,Anay Bhagat,Other,46.0,Bijapur,Rajasthan,India,bandipiya@kalla.com,3527752772,2023-11-17,Tablet,9616,False
+CUST00698,Hridaan Acharya,,28.0,Hubli–Dharwad,Haryana,India,neelofarkata@yahoo.com,,2022-10-29,Tablet,3844,False
+CUST00699,Alia Singh,Male,31.0,Raurkela Industrial Township,Andhra Pradesh,India,sachdevyuvraj@hotmail.com,09024164360,2024-07-18,Mobile,7752,True
+CUST00700,Uthkarsh Saxena,Male,43.0,Shimoga,Telangana,India,preraksant@sheth.com,05740389879,2025-11-05,Mobile,4300,True
+CUST00701,Shayak Sarma,Male,59.0,Panchkula,Maharashtra,India,purabroy@gmail.com,01308816956,2023-03-31,Mobile,4053,False
+CUST00702,Samar Mandal,,58.0,Khora ,Meghalaya,India,aradhya52@dhawan-walla.org,01021234240,2024-11-03,Mobile,468,True
+CUST00703,Vivaan Lalla,Other,38.0,Pondicherry,Tripura,India,ivanramanathan@basak.com,0980900665,2024-05-12,Tablet,4463,False
+CUST00704,Veer Chahal,Female,62.0,Tirunelveli,Arunachal Pradesh,India,dchakrabarti@gmail.com,0997501966,2024-12-30,Desktop,9240,False
+CUST00705,Alisha Balakrishnan,Other,40.0,Gorakhpur,Assam,India,tanejabhavin@gmail.com,05227751145,2025-06-23,Mobile,7239,False
+CUST00706,Shayak Dada,Other,44.0,Mathura,Nagaland,India,zainshan@butala.org,05814267224,2025-11-11,Mobile,8574,True
+CUST00707,Saira Chahal,Other,36.0,Ballia,Madhya Pradesh,India,himmat97@halder.biz,,2025-10-19,Desktop,7816,False
+CUST00708,Tiya Lanka,Male,45.0,Jaipur,Goa,India,dharakarsh@gmail.com,05300253100,2024-01-21,Mobile,8981,False
+CUST00709,Suhana Rastogi,Female,44.0,Saharanpur,Gujarat,India,nvyas@dube.com,2994922258,2025-03-12,Mobile,2675,False
+CUST00710,Anika Kale,,32.0,Silchar,Tripura,India,jayantak@gmail.com,02512468878,2023-04-10,Mobile,8464,False
+CUST00711,Dhanush Yadav,Other,59.0,Chinsurah,Karnataka,India,bhardwajtarini@talwar.com,02159888950,2025-04-21,Desktop,3080,True
+CUST00712,Shalv Bhargava,Female,26.0,Panipat,Nagaland,India,tara23@hotmail.com,+910642125615,2023-05-17,Tablet,7418,False
+CUST00713,Mehul Goswami,,30.0,Khandwa,Sikkim,India,fbhagat@dora-dasgupta.org,05596737276,2024-09-22,Tablet,362,True
+CUST00714,Arnav Ahluwalia,Male,36.0,Ajmer,Bihar,India,maniriya@gmail.com,09457252057,2022-10-05,Tablet,134,True
+CUST00715,Lagan Keer,Male,27.0,Chinsurah,Haryana,India,,03482056782,2023-04-12,Desktop,5104,False
+CUST00716,Uthkarsh Issac,Other,47.0,Bilaspur,Sikkim,India,wbatra@gmail.com,,2022-07-24,Mobile,2393,True
+CUST00717,Rhea Rau,Other,43.0,Bhilwara,Sikkim,India,rati83@hotmail.com,+915747032118,2023-04-08,Mobile,4097,False
+CUST00718,Ivana Ravel,Male,25.0,Munger,Uttarakhand,India,sana87@hotmail.com,9616980972,2025-10-01,Desktop,7257,True
+CUST00719,Himmat Ganguly,Male,30.0,Shivpuri,Telangana,India,shanzain@gmail.com,00435779951,2024-12-18,Tablet,3415,False
+CUST00720,Ishaan Chakraborty,,61.0,Sonipat,Rajasthan,India,gokulaurora@goel.biz,08869969859,2025-05-27,Mobile,691,True
+CUST00721,Mannat Sidhu,Other,48.0,Dibrugarh,Bihar,India,shlok65@setty-sen.com,6239750580,2024-03-08,Mobile,3568,True
+CUST00722,Kartik Bains,Female,58.0,Gaya,Maharashtra,India,kalitaindrans@varkey.com,,2023-05-17,Desktop,9579,True
+CUST00723,Aarna Anand,,33.0,Hazaribagh,Himachal Pradesh,India,,,2023-06-04,Tablet,7786,True
+CUST00724,Shayak Bhandari,Other,23.0,Ongole,Madhya Pradesh,India,idua@sampath.net,07573876772,2024-09-29,Tablet,5544,True
+CUST00725,Anya Comar,Male,40.0,Raurkela Industrial Township,Chhattisgarh,India,kannananika@hotmail.com,4447882570,2024-12-10,Mobile,2061,False
+CUST00726,Tejas Char,Female,38.0,Kirari Suleman Nagar,Haryana,India,mannatanne@sura.net,4876734605,2025-05-16,Desktop,7187,True
+CUST00727,Vaibhav Tailor,Male,62.0,Alwar,Madhya Pradesh,India,bhavin40@deshpande.info,+917021238603,2022-10-09,Desktop,646,False
+CUST00728,Samiha Issac,,53.0,Rampur,Sikkim,India,kimaya73@ramachandran.info,2437556429,2022-12-18,Mobile,9284,True
+CUST00729,Tushar Deol,Other,38.0,Pali,Gujarat,India,qtara@char.biz,05190128910,2025-05-28,Tablet,9085,True
+CUST00730,Aaryahi Shetty,Male,51.0,Karnal,Meghalaya,India,suhana91@gmail.com,+918443181826,2026-03-27,Desktop,8873,False
+CUST00731,Raghav Bhattacharyya,,18.0,Durg,Goa,India,gbaria@yahoo.com,+917879387689,2023-08-21,Tablet,3039,True
+CUST00732,Nitya Shanker,Other,57.0,Ozhukarai,Manipur,India,kalafaiyaz@ratti.com,+916466684907,2023-02-11,Tablet,8830,False
+CUST00733,Khushi Varughese,Female,51.0,Nanded,Rajasthan,India,rchand@hotmail.com,04849871703,2022-06-02,Mobile,4638,False
+CUST00734,Diya Krishnan,,59.0,Asansol,Tripura,India,ishaanganguly@hotmail.com,8159036076,2023-05-07,Tablet,1092,True
+CUST00735,Indrajit Mand,Female,29.0,Kavali,Maharashtra,India,mannatkrishnamurthy@gmail.com,00088844020,2022-12-22,Desktop,3139,True
+CUST00736,Anahi Sane,Male,54.0,Davanagere,Manipur,India,aarnabuch@hotmail.com,02067945403,2023-04-11,Desktop,8615,False
+CUST00737,Shayak Shere,Male,41.0,Tinsukia,Goa,India,dkari@hotmail.com,+910056058213,2022-07-24,Mobile,3419,False
+CUST00738,Shalv Gour,Male,47.0,Mango,Karnataka,India,wdhar@raju-mangal.com,,2022-08-11,Tablet,6814,False
+CUST00739,Bhamini Rama,Male,57.0,Unnao,Kerala,India,hsridhar@buch.com,,2023-06-13,Mobile,4979,True
+CUST00740,Kaira Setty,Female,51.0,Kolhapur,Chhattisgarh,India,vaibhavrastogi@balakrishnan.com,01120803924,2025-09-13,Tablet,6313,True
+CUST00741,Veer Sunder,Female,51.0,Ramgarh,Gujarat,India,qkalita@gmail.com,04057767818,2024-11-19,Mobile,9149,False
+CUST00742,Advika Ghose,Male,58.0,Tiruppur,Rajasthan,India,vbabu@sani.com,+917146246239,2024-05-29,Tablet,6997,True
+CUST00743,Lakshay Khurana,Female,29.0,Thane,Kerala,India,kkonda@bala-sankar.com,+912712553974,2023-07-04,Tablet,2591,False
+CUST00744,Anaya Kashyap,Other,38.0,Jorhat,Maharashtra,India,borahanika@gala.com,08156930732,2025-05-06,Desktop,6755,False
+CUST00745,Hunar Seth,Other,56.0,Gandhinagar,Bihar,India,ibatra@gmail.com,7171062691,2024-01-12,Desktop,9015,False
+CUST00746,Taimur Basak,Other,46.0,Rajahmundry,Tamil Nadu,India,aarush92@hotmail.com,+918357668350,2025-02-22,Tablet,567,False
+CUST00747,Samar Karpe,Male,51.0,Alappuzha,Sikkim,India,manderonkar@malhotra-kala.com,1872973827,2023-08-19,Mobile,4920,True
+CUST00748,Aarush Swaminathan,Female,38.0,Mahbubnagar,Punjab,India,,2740975768,2024-09-25,Tablet,4521,True
+CUST00749,Abram Khosla,Male,20.0,Sambhal,Madhya Pradesh,India,ukurian@hotmail.com,08618021912,2023-04-06,Desktop,6014,True
+CUST00750,Lavanya Agate,Female,34.0,Sirsa,Karnataka,India,shamik79@yahoo.com,+912130943815,2024-06-24,Desktop,9323,True
+CUST00751,Fateh Ratta,Male,64.0,Hyderabad,Assam,India,nirvi54@yahoo.com,+914034665676,2023-04-22,Desktop,9440,True
+CUST00752,Mamooty Choudhry,Other,20.0,Mahbubnagar,Manipur,India,vedika92@sood.com,+913155272691,2024-12-21,Mobile,916,False
+CUST00753,Jhanvi Iyengar,Other,45.0,Nizamabad,Jharkhand,India,samarth24@gmail.com,+911817538491,2024-07-03,Mobile,9868,True
+CUST00754,Kismat Sridhar,,21.0,Mumbai,Odisha,India,solankikiaan@gmail.com,,2024-12-10,Tablet,9255,True
+CUST00755,Hrishita Sur,Other,50.0,Saharsa,Arunachal Pradesh,India,gloke@kaul.com,09791295698,2026-04-11,Tablet,6436,False
+CUST00756,Seher Sane,Male,32.0,Bhagalpur,Goa,India,zain44@hotmail.com,+916931129913,2026-02-08,Mobile,2165,False
+CUST00757,Adira Deol,Male,48.0,Barasat,Manipur,India,ivana44@boase.com,,2024-12-09,Desktop,4301,True
+CUST00758,Ishita Sachdeva,,50.0,Bellary,Haryana,India,samraela@sem-khalsa.com,02422590701,2023-02-17,Mobile,7879,True
+CUST00759,Lakshay Toor,,43.0,Avadi,Himachal Pradesh,India,aliavarughese@yahoo.com,06914689042,2026-03-18,Tablet,8589,True
+CUST00760,Charvi Ratta,Female,22.0,Gudivada,Andhra Pradesh,India,shanaya13@gmail.com,+914478629810,2024-03-26,Tablet,9437,True
+CUST00761,Anay Khanna,Male,60.0,Warangal,West Bengal,India,krishmammen@gmail.com,09327822211,2026-02-11,Mobile,5254,False
+CUST00762,Siya Venkataraman,Male,37.0,Guntakal,Haryana,India,aayush82@gmail.com,+915521913911,2025-09-09,Desktop,2389,False
+CUST00763,Nishith Chhabra,Male,32.0,Kalyan-Dombivli,Tripura,India,manikya20@hotmail.com,01113940622,2024-05-31,Tablet,1405,True
+CUST00764,Saira Sathe,Male,33.0,Hospet,Uttarakhand,India,parinaazdalal@hotmail.com,+916003585085,2025-05-12,Desktop,225,False
+CUST00765,Arnav Bansal,Male,37.0,Fatehpur,Tamil Nadu,India,drajan@dhawan.biz,,2025-06-13,Mobile,8814,True
+CUST00766,Kaira Krishnan,Female,52.0,Jaunpur,Andhra Pradesh,India,yasmin60@rama-som.info,04237089476,2023-02-25,Desktop,2315,True
+CUST00767,Baiju Mangat,,55.0,Satna,Sikkim,India,nishithdate@yahoo.com,01546427631,2023-03-15,Desktop,2790,True
+CUST00768,Zain Bhagat,Other,30.0,Bardhaman,Assam,India,vartyrania@hotmail.com,2025430785,2024-04-17,Mobile,7617,True
+CUST00769,Hazel Mahajan,Male,42.0,Avadi,Telangana,India,hansh86@gmail.com,06571087854,2025-09-30,Tablet,5901,True
+CUST00770,Seher Randhawa,Male,36.0,Alwar,West Bengal,India,shamikdalia@gmail.com,03600115166,2025-05-18,Mobile,6237,True
+CUST00771,Taimur Dutt,Other,49.0,Amravati,Tripura,India,ewali@ramanathan.com,01619402438,2024-06-29,Mobile,3258,False
+CUST00772,Ishita Kumar,Male,20.0,Naihati,Nagaland,India,samarthbalakrishnan@zacharia.info,+915374023871,2022-11-16,Desktop,8027,False
+CUST00773,Kashvi Barad,Female,19.0,Katni,Himachal Pradesh,India,gabanayantara@gmail.com,04079832994,2024-02-02,Tablet,4953,True
+CUST00774,Miraya Lala,Other,21.0,Ramgarh,Nagaland,India,psem@yahoo.com,+918908718514,2025-10-08,Mobile,9092,False
+CUST00775,Badal Bhatt,Female,27.0,Malegaon,Uttarakhand,India,raniabedi@gmail.com,+917409175554,2022-06-24,Mobile,1438,False
+CUST00776,Anahita Chana,Female,44.0,Narasaraopet,Odisha,India,anya88@varma.com,+912120801695,2022-06-20,Desktop,9918,False
+CUST00777,Emir Chopra,,52.0,Proddatur,Gujarat,India,ivaidya@kala.com,+916901915075,2024-06-19,Tablet,8869,True
+CUST00778,Farhan Choudhary,Female,37.0,Madurai,Goa,India,cgokhale@shere.com,+918839211225,2024-04-17,Mobile,7046,True
+CUST00779,Bhamini Maharaj,Female,38.0,Raiganj,Karnataka,India,emiragrawal@gmail.com,+919994668077,2025-09-17,Tablet,1939,True
+CUST00780,Baiju Din,Other,27.0,Ulhasnagar,Meghalaya,India,dhruvatwal@gmail.com,+911381339780,2024-01-16,Desktop,6737,False
+CUST00781,Charvi Handa,,,Siwan,Tripura,India,hdubey@yahoo.com,03980468651,2025-10-01,Tablet,4485,True
+CUST00782,Pari Char,Female,24.0,Nagercoil,Karnataka,India,samarth78@bose-sarraf.com,,2023-11-21,Tablet,4372,True
+CUST00783,Jhanvi Badal,Female,32.0,Anantapuram,Sikkim,India,wabledamini@hotmail.com,2565175133,2025-04-11,Tablet,7808,True
+CUST00784,Indrajit Ramanathan,,63.0,Gopalpur,Bihar,India,desaikismat@apte.com,08486870564,2025-07-25,Desktop,8051,False
+CUST00785,Yuvraj  Hora,Female,28.0,Tiruchirappalli,Chhattisgarh,India,zoyalall@chauhan.com,,2022-12-12,Mobile,4421,False
+CUST00786,Emir Char,Female,,Siliguri,Jharkhand,India,elakshilall@yahoo.com,04361884851,2025-12-05,Mobile,1083,True
+CUST00787,Kabir Bhasin,,57.0,Sri Ganganagar,Uttar Pradesh,India,sairaahluwalia@batta-sagar.com,00001463332,2024-02-24,Desktop,4043,False
+CUST00788,Zaina Gour,,20.0,Amritsar,Odisha,India,ebhatti@gmail.com,02514573461,2024-08-23,Tablet,5126,False
+CUST00789,Divit Tailor,Male,51.0,Hosur,West Bengal,India,ksarraf@buch.com,3715239480,2024-10-23,Mobile,4025,False
+CUST00790,Nitya Subramaniam,Male,53.0,Pune,Bihar,India,cdevi@gmail.com,8062272889,2023-09-16,Mobile,3110,False
+CUST00791,Ishita Agate,,43.0,Sambhal,Assam,India,ptailor@gmail.com,+913211041728,2023-11-18,Desktop,7558,True
+CUST00792,Samaira Chokshi,,36.0,Guntur,Madhya Pradesh,India,vyasyashvi@yahoo.com,,2024-07-16,Tablet,2330,False
+CUST00793,Kiara Gill,,23.0,Allahabad,Kerala,India,ela21@sridhar-dhaliwal.com,08973347683,2024-07-07,Tablet,8952,True
+CUST00794,Madhav Mandal,,44.0,Nagpur,Tamil Nadu,India,shalvgokhale@handa.org,,2025-06-30,Desktop,9671,True
+CUST00795,Nitya Mammen,,23.0,Rourkela,Kerala,India,dugalvidur@gmail.com,3748920187,2025-07-09,Tablet,2686,True
+CUST00796,Dhanush Sami,Male,25.0,Dhanbad,Telangana,India,kiara01@gmail.com,4782784634,2026-04-06,Mobile,8582,False
+CUST00797,Rhea Khalsa,Female,42.0,Ahmedabad,Madhya Pradesh,India,jaggiprisha@gmail.com,,2025-03-15,Mobile,5491,True
+CUST00798,Kaira Bumb,Female,27.0,Kozhikode,Tripura,India,ivanabuch@bera-sarkar.net,+913226153658,2026-05-09,Desktop,5047,False
+CUST00799,Chirag Reddy,,36.0,Bally,Telangana,India,xdara@gmail.com,1532925961,2023-09-14,Mobile,3323,True
+CUST00800,Aniruddh Luthra,Other,18.0,Gandhidham,Punjab,India,dharaaina@yahoo.com,05226387640,2026-04-28,Tablet,94,False
+CUST00801,Ivana Garde,Female,31.0,Singrauli,Bihar,India,aarya@desai.biz,5192661643,2022-11-19,Desktop,7239,True
+CUST00802,Inaaya  Dara,Male,33.0,Visakhapatnam,West Bengal,India,faiyaz04@tailor-srinivasan.com,+916428479394,2026-02-22,Tablet,9134,True
+CUST00803,Mehul Banik,Male,29.0,Belgaum,Odisha,India,dadanishith@gmail.com,1936107617,2023-11-25,Mobile,2381,True
+CUST00804,Shanaya Bhat,Other,39.0,Bhimavaram,Manipur,India,adirahanda@hotmail.com,,2026-02-24,Desktop,2920,True
+CUST00805,Dhruv Mani,Other,57.0,Ambarnath,Assam,India,ykhatri@gmail.com,6312078208,2026-05-01,Tablet,9210,True
+CUST00806,Adira Mallick,,,Bidar,Assam,India,zupadhyay@yahoo.com,02479324467,2026-03-15,Mobile,4903,False
+CUST00807,Zoya Sachdev,Other,42.0,Anantapuram,Jharkhand,India,groveryuvaan@yahoo.com,+917188092517,2026-04-16,Tablet,1063,False
+CUST00808,Ahana  Boase,,26.0,Aurangabad,Maharashtra,India,dsur@hotmail.com,07612773672,2023-03-31,Desktop,8635,False
+CUST00809,Mannat Dhar,Female,62.0,Dewas,Haryana,India,zain81@gmail.com,,2025-06-02,Tablet,8666,True
+CUST00810,Pihu Balay,,64.0,Bhubaneswar,Odisha,India,lagandugar@hotmail.com,6162893256,2023-08-03,Tablet,4705,False
+CUST00811,Dhanush Dasgupta,Other,34.0,Malegaon,Bihar,India,varkeydivit@sridhar.info,6493585221,2024-11-19,Desktop,2125,False
+CUST00812,Ela Kalla,,49.0,Etawah,Tamil Nadu,India,samarth63@gmail.com,00083632386,2023-05-12,Mobile,4759,True
+CUST00813,Arnav Sastry,Male,25.0,Durgapur,Odisha,India,,04505063600,2024-10-28,Mobile,3396,False
+CUST00814,Aarush Saran,,20.0,Jamshedpur,Kerala,India,armaan29@desai.com,03841006691,2025-07-07,Tablet,3478,True
+CUST00815,Ivan Sangha,Female,62.0,Rohtak,Chhattisgarh,India,ayesha64@seshadri.com,08146406161,2025-09-02,Desktop,4919,False
+CUST00816,Lakshit Bhat,Male,25.0,Agartala,Odisha,India,kamdarsana@chaudhuri.com,+910535426749,2023-09-24,Tablet,9321,True
+CUST00817,Samar Bhakta,Female,30.0,Ratlam,Gujarat,India,tanyakaran@gola-loyal.com,09783729684,2025-04-24,Tablet,7849,False
+CUST00818,Tarini Varty,Male,59.0,Moradabad,West Bengal,India,shlok00@swamy-boase.com,+915370772580,2022-12-10,Desktop,8797,False
+CUST00819,Indranil Aurora,,44.0,Guntakal,Arunachal Pradesh,India,laddhanuk@hotmail.com,,2026-01-22,Tablet,4904,False
+CUST00820,Rania Chakraborty,Male,31.0,Warangal,Jharkhand,India,desainitara@sibal.com,08566660202,2022-11-26,Desktop,1084,True
+CUST00821,Elakshi Dutt,Other,19.0,Madhyamgram,Punjab,India,urvi27@sarraf.com,6998344402,2023-05-31,Tablet,2719,False
+CUST00822,Anahita Sarraf,Female,56.0,Kavali,Goa,India,wasondrishya@dua-koshy.com,+915626100145,2024-09-21,Desktop,5152,True
+CUST00823,Shray Thakkar,Other,44.0,Muzaffarnagar,Goa,India,kanttarini@basak-kunda.com,+916099251127,2025-02-22,Desktop,7404,False
+CUST00824,Gokul Lad,Female,51.0,Ludhiana,Sikkim,India,raushlok@thakur.com,04072681439,2022-12-18,Mobile,3311,True
+CUST00825,Miraan Wali,,50.0,Gurgaon,Rajasthan,India,,+914693343897,2026-01-28,Tablet,2524,True
+CUST00826,Anaya Mangal,Other,48.0,Visakhapatnam,Uttarakhand,India,urana@gmail.com,05926416508,2026-03-13,Desktop,2347,True
+CUST00827,Aaina Shenoy,Female,31.0,Phagwara,Uttar Pradesh,India,divijchatterjee@divan-savant.info,7479182441,2024-10-26,Tablet,8558,True
+CUST00828,Hunar Sinha,Male,37.0,Asansol,Odisha,India,mohanlal59@randhawa.net,+914823006531,2022-11-04,Tablet,1426,False
+CUST00829,Heer Rajagopal,,20.0,Belgaum,Bihar,India,ryan52@yahoo.com,9519081233,2024-07-06,Tablet,5119,True
+CUST00830,Divit Bora,Other,58.0,Indore,Goa,India,zdara@lala.com,08525847020,2023-08-16,Mobile,4695,False
+CUST00831,Farhan Thaman,Other,46.0,Imphal,Chhattisgarh,India,karpeanay@gmail.com,7813900778,2023-05-22,Mobile,4483,True
+CUST00832,Darshit Master,Male,57.0,Arrah,Odisha,India,gokulsalvi@hotmail.com,09593982850,2024-05-07,Tablet,5739,False
+CUST00833,Nishith Sangha,Other,27.0,Jodhpur,Manipur,India,advik05@bandi.com,3771865498,2026-05-04,Tablet,4011,True
+CUST00834,Sahil Das,Male,37.0,Aurangabad,Telangana,India,borahriya@hotmail.com,01741975230,2025-07-08,Desktop,831,True
+CUST00835,Baiju Dass,Male,48.0,Baranagar,Haryana,India,ehsaan42@dutta.com,,2023-10-07,Desktop,881,True
+CUST00836,Fateh Gade,,43.0,Haridwar,Haryana,India,keernavya@batta-seth.com,+912351447603,2023-08-21,Tablet,7304,False
+CUST00837,Nayantara Wason,Other,39.0,Mumbai,Meghalaya,India,cgarde@gmail.com,08310902835,2024-12-15,Tablet,8740,True
+CUST00838,Dhruv Zachariah,,54.0,Panchkula,Telangana,India,aaravtank@gulati-tara.com,08547033093,2024-06-07,Tablet,7672,True
+CUST00839,Anahita Badal,,37.0,Rajpur Sonarpur,Tripura,India,gdhar@gmail.com,05134003057,2022-06-08,Desktop,7709,True
+CUST00840,Baiju Agrawal,Female,27.0,Bhagalpur,Maharashtra,India,rsant@raval.biz,5492610779,2025-12-04,Desktop,6423,True
+CUST00841,Divij Keer,Other,38.0,Hazaribagh,Haryana,India,shlokchaudhuri@hotmail.com,,2022-11-16,Desktop,1849,False
+CUST00842,Anahi Kalita,,47.0,Jaunpur,Kerala,India,oloyal@agarwal-iyer.com,+914519593790,2023-02-16,Desktop,9903,True
+CUST00843,Hridaan Kurian,Male,43.0,Navi Mumbai,Tamil Nadu,India,alia31@yahoo.com,+918842136397,2023-11-15,Desktop,9111,True
+CUST00844,Divij Chandra,Other,52.0,Bidar,Kerala,India,bahlkiara@joshi-gara.org,2711629961,2025-09-10,Mobile,3992,True
+CUST00845,Devansh Ahuja,,42.0,Malegaon,Mizoram,India,parinaazbehl@chawla-borra.com,01111015759,2025-04-09,Tablet,9682,False
+CUST00846,Biju Randhawa,,54.0,Kanpur,Nagaland,India,jaggikrish@gmail.com,03497480019,2024-08-03,Mobile,2835,True
+CUST00847,Vardaniya Chander,,25.0,Tiruppur,Andhra Pradesh,India,inaaya-bir@badami-babu.com,09646944031,2024-10-27,Tablet,1599,False
+CUST00848,Aniruddh Chaudry,Female,37.0,Chandrapur,Rajasthan,India,dassishita@sastry-mall.info,,2023-02-12,Mobile,9771,False
+CUST00849,Kiaan Tella,Other,49.0,Gurgaon,Andhra Pradesh,India,ibatra@gmail.com,,2023-11-06,Mobile,2276,True
+CUST00850,Misha Chokshi,Female,60.0,Srinagar,Kerala,India,renee68@gmail.com,+919240682415,2025-02-06,Desktop,9468,False
+CUST00851,Vedika Sarna,Female,31.0,Ahmednagar,Madhya Pradesh,India,dharmajanramanathan@sanghvi.org,0341764941,2025-07-28,Tablet,4989,False
+CUST00852,Pranay Sami,Other,23.0,Berhampur,Uttar Pradesh,India,saira91@singhal-salvi.com,6340778150,2022-09-28,Tablet,6622,True
+CUST00853,Piya Thaman,Other,21.0,Haldia,Goa,India,ibansal@kohli.biz,09424803133,2024-09-30,Mobile,13,False
+CUST00854,Trisha Badami,Male,36.0,Nashik,Gujarat,India,badalstuvan@bora.com,4103898863,2023-10-14,Tablet,9669,False
+CUST00855,Samaira Sant,Other,63.0,Bathinda,Sikkim,India,manikyachahal@banik.com,6993037812,2023-04-16,Tablet,3460,True
+CUST00856,Trisha Ratti,,26.0,Jamnagar,Odisha,India,sanghvihridaan@goswami.com,3033513186,2024-07-01,Desktop,6835,True
+CUST00857,Mehul Thaker,Other,60.0,Ghaziabad,Uttarakhand,India,boaseyasmin@hotmail.com,,2025-09-22,Tablet,257,True
+CUST00858,Sana Bassi,,60.0,Firozabad,Goa,India,acherian@atwal.com,01368266368,2024-02-19,Mobile,2248,False
+CUST00859,Anahita Baria,,62.0,Tinsukia,Uttarakhand,India,ksrinivas@hotmail.com,+917652873582,2023-04-25,Mobile,7444,False
+CUST00860,Aaina Varughese,,42.0,Mira-Bhayandar,Rajasthan,India,indranskeer@hotmail.com,03697385068,2024-02-16,Tablet,121,False
+CUST00861,Veer Dhawan,Female,63.0,Meerut,Goa,India,jivikalad@yahoo.com,02453719748,2025-09-04,Tablet,9442,False
+CUST00862,Tara Rout,Male,20.0,Mahbubnagar,Karnataka,India,sdyal@majumdar-banerjee.net,+917252046668,2023-08-24,Mobile,9507,False
+CUST00863,Advik Vora,Male,27.0,Panvel,Assam,India,samaira92@gour-kannan.org,9653446171,2022-09-14,Desktop,7617,True
+CUST00864,Sahil Sekhon,Male,33.0,Udupi,Chhattisgarh,India,ramaswamysana@vig.com,3192264188,2024-11-08,Tablet,1279,False
+CUST00865,Parinaaz Arya,Male,39.0,Bathinda,Uttar Pradesh,India,myrakarpe@talwar-raju.com,,2025-06-14,Desktop,8399,False
+CUST00866,Tiya Dada,Other,44.0,Mysore,Rajasthan,India,hrishita43@yahoo.com,3179168827,2025-03-18,Desktop,4738,True
+CUST00867,Bhavin Deol,Male,62.0,Latur,Kerala,India,battaalisha@dave-dara.net,+912028842365,2025-10-11,Tablet,9235,False
+CUST00868,Diya Anand,Male,58.0,Karawal Nagar,Punjab,India,inaaya-bose@yahoo.com,2005061680,2023-08-03,Mobile,4780,True
+CUST00869,Shalv Som,Other,49.0,Haridwar,Meghalaya,India,misha14@yahoo.com,+910060130413,2025-10-26,Desktop,4129,True
+CUST00870,Ivan Bhardwaj,Other,35.0,Ambarnath,West Bengal,India,zachariaheer@magar.com,,2024-11-10,Mobile,9893,True
+CUST00871,Sumer Contractor,Female,60.0,Bihar Sharif,Madhya Pradesh,India,xupadhyay@yahoo.com,+918921480264,2024-05-13,Desktop,3869,False
+CUST00872,Jivika Deshmukh,Female,51.0,Nadiad,Telangana,India,urvi57@datta.biz,+915654261066,2023-06-22,Mobile,2376,True
+CUST00873,Armaan Sinha,,44.0,Tenali,Uttar Pradesh,India,hazeltandon@viswanathan-kamdar.info,6217573976,2022-08-17,Desktop,2740,True
+CUST00874,Dhanuk Sachdev,Other,21.0,Ahmednagar,Himachal Pradesh,India,jivin07@yahoo.com,7136240684,2024-11-22,Mobile,860,True
+CUST00875,Dhanuk Mallick,,43.0,Sagar,Madhya Pradesh,India,dchhabra@korpal.com,0378672995,2024-11-27,Tablet,3828,False
+CUST00876,Hunar Bala,,48.0,Durg,Bihar,India,taran09@yahoo.com,04319842398,2023-05-08,Desktop,194,False
+CUST00877,Diya Amble,,42.0,Unnao,Mizoram,India,balaydiya@butala-sha.com,03210059668,2024-08-13,Tablet,672,True
+CUST00878,Vivaan Doctor,Other,45.0,Patiala,West Bengal,India,xbrar@gmail.com,+916268445767,2023-02-23,Desktop,5488,False
+CUST00879,Lagan Choudhary,Other,24.0,Durgapur,Tamil Nadu,India,bhavinvala@yahoo.com,0728513347,2022-09-14,Desktop,3961,True
+CUST00880,Divij Mann,Other,61.0,Durgapur,Meghalaya,India,raviriya@gmail.com,+919255931017,2022-07-01,Tablet,173,True
+CUST00881,Abram Basu,Male,18.0,Srinagar,Haryana,India,ldey@luthra.com,09869134743,2025-09-06,Tablet,7306,False
+CUST00882,Siya Rajan,Female,64.0,Medininagar,Tamil Nadu,India,bhaktaraghav@khurana.org,09272838195,2022-06-21,Mobile,1506,True
+CUST00883,Armaan Dasgupta,Female,56.0,Jalgaon,Andhra Pradesh,India,tara77@gmail.com,1693647694,2024-01-01,Mobile,1415,True
+CUST00884,Arhaan Loyal,,60.0,Warangal,Haryana,India,aradhyadeo@baria.net,+913936782817,2023-09-07,Mobile,1816,True
+CUST00885,Drishya Sheth,Other,36.0,Navi Mumbai,Assam,India,priyansh57@taneja-madan.biz,1550815706,2025-06-18,Tablet,7429,False
+CUST00886,Divit Kothari,,62.0,Mehsana,Maharashtra,India,ogoel@hotmail.com,0940842216,2024-02-21,Desktop,4216,True
+CUST00887,Bhamini Sharma,Male,35.0,Shivpuri,Mizoram,India,vsridhar@solanki.net,+913438062024,2024-08-16,Desktop,984,False
+CUST00888,Romil Grewal,Other,29.0,Hapur,Karnataka,India,arnav51@yahoo.com,0346651366,2025-10-05,Mobile,9999,False
+CUST00889,Vanya Kohli,Female,59.0,Pimpri-Chinchwad,Telangana,India,pkade@lall-datta.biz,01259022060,2024-11-22,Desktop,3578,True
+CUST00890,Mahika Sur,,63.0,Aurangabad,Punjab,India,vritika80@joshi.com,,2023-12-19,Mobile,9360,False
+CUST00891,Myra Borra,,19.0,Eluru,Rajasthan,India,vidurwalia@gmail.com,+911680312633,2025-02-08,Tablet,14,True
+CUST00892,Ivana Jani,,35.0,Jaipur,Telangana,India,rohan61@gera.com,6034108449,2024-10-23,Desktop,9414,True
+CUST00893,Alisha Comar,,48.0,Kozhikode,Telangana,India,santpihu@hotmail.com,9549496566,2026-03-25,Mobile,8849,True
+CUST00894,Zain Kota,Male,42.0,Morbi,Jharkhand,India,golelavanya@hotmail.com,5344936769,2023-04-28,Desktop,1985,False
+CUST00895,Zaina Mand,Other,61.0,Dewas,Madhya Pradesh,India,hbhalla@gmail.com,,2024-05-28,Tablet,1485,False
+CUST00896,Fateh Bedi,Other,23.0,Durg,Meghalaya,India,aaravkari@hotmail.com,+919607100541,2024-11-18,Desktop,3327,True
+CUST00897,Aarush Saini,Male,42.0,Bettiah,West Bengal,India,zaintara@hotmail.com,3035404001,2025-02-17,Desktop,1749,False
+CUST00898,Dishani Kari,,23.0,Sirsa,Sikkim,India,nirvivarty@hotmail.com,01149623811,2022-10-01,Mobile,2292,True
+CUST00899,Siya Bhatia,Female,19.0,Satara,Bihar,India,balakrishnanarmaan@hotmail.com,0466446927,2025-09-08,Desktop,6369,True
+CUST00900,Rania Sha,Other,49.0,Alappuzha,Mizoram,India,azaddixit@balan.com,5565477548,2023-06-07,Desktop,268,True
+CUST00901,Lagan Yadav,Other,21.0,Muzaffarnagar,Tripura,India,vchaudhry@hotmail.com,+912775173852,2024-02-15,Desktop,1936,True
+CUST00902,Aarav Mangal,,61.0,Kozhikode,Andhra Pradesh,India,bkant@gmail.com,03749679367,2022-12-04,Tablet,9492,True
+CUST00903,Aaina Iyengar,Male,20.0,Narasaraopet,Punjab,India,srajan@dass-kunda.com,00440702677,2024-03-06,Mobile,7720,True
+CUST00904,Drishya Wadhwa,Female,62.0,Jhansi,Haryana,India,vihaan66@yahoo.com,,2024-06-07,Tablet,818,False
+CUST00905,Saira Dave,Male,47.0,Rampur,Madhya Pradesh,India,jhanvi59@hotmail.com,+913147922374,2022-09-02,Mobile,1742,True
+CUST00906,Zara Chawla,,56.0,Pondicherry,Uttarakhand,India,kibekavya@gmail.com,9719628751,2023-07-07,Mobile,6983,False
+CUST00907,Kismat Buch,,38.0,Bhiwani,Nagaland,India,nkashyap@gmail.com,5816579136,2023-01-05,Tablet,2250,False
+CUST00908,Anya Viswanathan,Female,20.0,Gorakhpur,Chhattisgarh,India,andramiraya@hotmail.com,04212711019,2025-03-14,Mobile,4487,True
+CUST00909,Aarav Karnik,,28.0,Panipat,Punjab,India,diya52@bhatnagar.info,+916623885727,2025-09-06,Desktop,3991,True
+CUST00910,Navya Chanda,Female,24.0,Silchar,Uttarakhand,India,edayal@tandon.info,8079927193,2023-09-23,Desktop,2584,True
+CUST00911,Kiara Baral,,23.0,Pune,Kerala,India,,07978634536,2024-05-13,Mobile,9727,False
+CUST00912,Shaan Kohli,,62.0,Ratlam,Andhra Pradesh,India,cchana@yahoo.com,+916729094942,2023-07-11,Tablet,2079,True
+CUST00913,Lakshay Kale,Female,58.0,Kakinada,Gujarat,India,diya41@dass.com,03358949728,2023-02-02,Mobile,2859,True
+CUST00914,Reyansh De,Female,63.0,Kakinada,Himachal Pradesh,India,anvi75@yahoo.com,1708485497,2023-05-19,Tablet,4934,False
+CUST00915,Tarini Mani,,18.0,Firozabad,Tamil Nadu,India,bariaindranil@yahoo.com,+917771836776,2023-02-03,Tablet,1567,False
+CUST00916,Piya Gole,Female,47.0,Mira-Bhayandar,Odisha,India,esaraf@halder.com,00025171479,2024-09-26,Desktop,869,True
+CUST00917,Veer Roy,Male,27.0,Moradabad,Mizoram,India,aainadeep@hotmail.com,+911111502573,2024-12-03,Desktop,8151,True
+CUST00918,Shalv Thakur,Female,60.0,Guntur,Maharashtra,India,xjain@hotmail.com,,2023-03-31,Desktop,4670,True
+CUST00919,Ishaan Bera,,34.0,Cuttack,Tripura,India,adahbiswas@dhaliwal.info,+910645700426,2024-12-17,Desktop,709,True
+CUST00920,Arhaan Dhar,Male,52.0,Srinagar,Madhya Pradesh,India,urvikala@khatri.info,5232088802,2025-07-11,Desktop,8436,True
+CUST00921,Advika Sandal,Male,33.0,Jalgaon,Telangana,India,tarini67@bajwa.com,05227579448,2023-06-14,Desktop,6865,True
+CUST00922,Dharmajan Borah,Other,32.0,Pudukkottai,Uttar Pradesh,India,xvora@hotmail.com,+914729471746,2022-12-06,Mobile,3884,False
+CUST00923,Ivan Kunda,Female,42.0,Jamalpur,Uttarakhand,India,nbrahmbhatt@gokhale.com,,2024-08-16,Tablet,7936,True
+CUST00924,Reyansh Hans,,27.0,Suryapet,Tamil Nadu,India,swaminathanchirag@jaggi-kibe.com,0620517054,2023-05-24,Mobile,6346,False
+CUST00925,Hazel Kari,Female,47.0,Vasai-Virar,Uttarakhand,India,vkale@ravel-agrawal.com,06060471670,2025-09-10,Desktop,3313,False
+CUST00926,Ishita Bawa,Female,20.0,Faridabad,Chhattisgarh,India,jde@mani.com,,2025-04-12,Mobile,1820,False
+CUST00927,Aaryahi Bose,,44.0,Deoghar,Assam,India,sabharwalsaira@yahoo.com,+917648046683,2025-02-12,Desktop,9889,True
+CUST00928,Bhamini Sanghvi,Female,54.0,Bongaigaon,Karnataka,India,pbava@gmail.com,+911753990193,2024-10-13,Mobile,6745,False
+CUST00929,Renee Hora,Female,55.0,Varanasi,Maharashtra,India,ykhatri@sidhu-banik.com,01831068247,2026-04-14,Mobile,7014,True
+CUST00930,Ehsaan Malhotra,Female,38.0,Bettiah,Punjab,India,priyansh43@bumb.biz,4355470733,2024-08-20,Tablet,2440,True
+CUST00931,Nirvaan Chakraborty,,20.0,Kirari Suleman Nagar,West Bengal,India,,00138100472,2024-11-13,Tablet,550,False
+CUST00932,Neelofar Rout,,48.0,Bokaro,Madhya Pradesh,India,balamehul@karpe.net,+917332217270,2023-11-11,Mobile,7412,False
+CUST00933,Ishaan Kala,Female,23.0,Dharmavaram,Sikkim,India,jaurora@hotmail.com,,2023-02-09,Tablet,6662,True
+CUST00934,Neelofar Gandhi,Female,40.0,Bellary,Chhattisgarh,India,mandalraghav@gmail.com,9072412706,2026-02-19,Mobile,260,False
+CUST00935,Sara Taneja,Other,28.0,Mango,Kerala,India,ssalvi@dar.com,+911287897613,2025-11-08,Tablet,9562,True
+CUST00936,Azad Kakar,,47.0,Sikar,Haryana,India,heeriyer@gmail.com,+919123257926,2022-07-02,Desktop,3030,False
+CUST00937,Ivana Saini,,63.0,Chapra,Andhra Pradesh,India,keyagarde@gmail.com,+911673407658,2022-06-19,Mobile,6305,False
+CUST00938,Amira Khanna,Male,36.0,Tadepalligudem,Chhattisgarh,India,tankpari@bhalla.com,09809714681,2024-12-06,Tablet,8887,True
+CUST00939,Hansh Krishnan,Male,57.0,Udupi,Arunachal Pradesh,India,iyengaryuvraj@yahoo.com,07556785659,2023-04-09,Mobile,8433,False
+CUST00940,Vaibhav Ray,Male,25.0,Indore,Punjab,India,sdar@sandhu.com,4431698487,2023-04-30,Mobile,5989,False
+CUST00941,Heer Ganesh,Female,59.0,Khandwa,Himachal Pradesh,India,shalv21@hotmail.com,,2023-08-12,Tablet,3354,True
+CUST00942,Raunak Bedi,Other,33.0,Guntakal,Meghalaya,India,umangdevi@hotmail.com,+911841501645,2025-06-13,Tablet,9504,True
+CUST00943,Ishaan De,Female,38.0,Pali,Chhattisgarh,India,zainagoda@gmail.com,08441822048,2023-03-24,Tablet,6929,False
+CUST00944,Mahika Swaminathan,Male,22.0,Indore,Goa,India,gokul36@dugar.com,9471491952,2023-01-09,Tablet,8629,True
+CUST00945,Yashvi Sundaram,,63.0,Anantapuram,Tripura,India,ojas36@kata.com,2321862352,2023-09-01,Desktop,7405,False
+CUST00946,Anaya Dayal,Male,30.0,Bhagalpur,Punjab,India,fcherian@randhawa.biz,2515210499,2025-03-24,Mobile,6400,True
+CUST00947,Vihaan Khurana,Other,22.0,Aurangabad,Manipur,India,ryandube@hotmail.com,01006745478,2023-08-07,Tablet,2424,False
+CUST00948,Dhanush Korpal,Female,31.0,Nadiad,Bihar,India,csom@srinivasan-chaudhuri.com,+918741569240,2024-06-04,Desktop,6824,True
+CUST00949,Aarna Sampath,,40.0,Mirzapur,Assam,India,kavyagandhi@gmail.com,+917965255869,2024-02-25,Mobile,4776,True
+CUST00950,Vardaniya Bava,Male,19.0,Pondicherry,Tripura,India,sreddy@gmail.com,+917311846230,2024-10-17,Tablet,5503,False
+CUST00951,Alisha Baral,Other,59.0,Dindigul,West Bengal,India,bhatiaanay@chaudhary.com,04784405175,2022-12-28,Tablet,8686,False
+CUST00952,Indranil Kumer,,37.0,Bihar Sharif,Meghalaya,India,raghavkurian@hotmail.com,+918337048805,2025-10-17,Desktop,2813,False
+CUST00953,Armaan Shroff,Female,48.0,Jamalpur,Kerala,India,suridarshit@gmail.com,+918046679508,2024-12-24,Mobile,2430,False
+CUST00954,Kartik Guha,Other,47.0,Nizamabad,Tamil Nadu,India,lsarna@gmail.com,+919315446376,2025-10-19,Mobile,8770,False
+CUST00955,Anahita Bhandari,Female,29.0,Mehsana,Gujarat,India,divij16@chana-chatterjee.com,+918549365111,2026-04-17,Tablet,2514,True
+CUST00956,Advika Khalsa,Female,25.0,Pondicherry,Mizoram,India,,+910789681637,2026-01-17,Mobile,7223,False
+CUST00957,Shaan Buch,Other,29.0,Ranchi,Tamil Nadu,India,dhanuk44@yahoo.com,03472643205,2022-08-28,Tablet,5192,False
+CUST00958,Ishita Sekhon,Female,41.0,Tinsukia,Arunachal Pradesh,India,duttelakshi@sen.com,1216997629,2025-04-16,Tablet,4940,True
+CUST00959,Farhan Bajwa,Male,43.0,Bokaro,Gujarat,India,renee75@yahoo.com,00798205084,2024-11-27,Desktop,5246,True
+CUST00960,Kanav Goyal,Male,,Sikar,Andhra Pradesh,India,nirvaanmanda@bawa.biz,3934582142,2024-08-29,Tablet,4842,False
+CUST00961,Aarav Gandhi,Other,54.0,Jamalpur,Odisha,India,vidur60@bajaj.biz,+919201155121,2026-01-22,Tablet,7243,False
+CUST00962,Vedika Halder,Male,64.0,Amroha,Mizoram,India,daraanahi@yahoo.com,,2026-02-21,Tablet,9026,True
+CUST00963,Farhan Kapur,Other,19.0,Barasat,Bihar,India,tandonryan@hotmail.com,1914175033,2026-01-15,Desktop,5855,True
+CUST00964,Shaan Bassi,Other,21.0,Yamunanagar,Punjab,India,jivinvenkataraman@gmail.com,+918406270468,2025-04-21,Tablet,3639,False
+CUST00965,Mamooty Seshadri,Female,19.0,Berhampore,Assam,India,bhaminiratti@yahoo.com,6793614814,2026-01-03,Tablet,1431,False
+CUST00966,Kiaan Sandhu,Female,49.0,Narasaraopet,West Bengal,India,comardhanuk@behl-ramaswamy.com,+918478025633,2024-04-13,Mobile,5915,False
+CUST00967,Elakshi Sood,Female,63.0,Chapra,Madhya Pradesh,India,ytailor@gmail.com,2788717481,2023-09-08,Desktop,199,False
+CUST00968,Vardaniya Handa,Other,40.0,Kota,Maharashtra,India,suleumang@gmail.com,03016225241,2023-11-15,Tablet,1435,True
+CUST00969,Dharmajan Kala,,,Kurnool,Haryana,India,qsarkar@samra.com,02200812545,2024-03-29,Desktop,2683,False
+CUST00970,Farhan Ramaswamy,,26.0,Katihar,Manipur,India,vihaangara@ben-chaudhuri.com,4425925181,2025-12-20,Mobile,3404,False
+CUST00971,Keya Kale,,51.0,Vasai-Virar,Uttarakhand,India,yohannannehmat@dass-bail.info,,2023-01-28,Tablet,6156,True
+CUST00972,Shayak Sane,Male,44.0,Saharanpur,Karnataka,India,mangalzaina@sharaf.biz,08242209268,2024-06-13,Mobile,9106,False
+CUST00973,Purab Brar,Female,30.0,Nashik,Himachal Pradesh,India,ldua@hotmail.com,+915405322779,2022-11-30,Tablet,8037,True
+CUST00974,Mamooty Mani,Other,55.0,Mangalore,Haryana,India,himmattandon@yahoo.com,+914349525822,2025-02-01,Desktop,3678,True
+CUST00975,Inaaya  Balakrishnan,Male,27.0,Uluberia,Assam,India,advika35@gmail.com,07411234620,2026-01-10,Tablet,7742,True
+CUST00976,Indrajit Gopal,Other,44.0,Orai,Kerala,India,shalv03@yahoo.com,04657585983,2024-11-11,Tablet,4009,True
+CUST00977,Zaina Soman,Male,35.0,Nangloi Jat,Mizoram,India,skarpe@gmail.com,2590358121,2024-05-29,Tablet,5927,False
+CUST00978,Ivana Anand,,34.0,Rajahmundry,Tripura,India,nchoudhry@hotmail.com,06443642517,2025-10-09,Tablet,1959,False
+CUST00979,Sana Bhagat,Male,34.0,Kumbakonam,Uttar Pradesh,India,gdevi@dua.com,,2026-03-17,Desktop,7553,True
+CUST00980,Shayak Chad,Other,28.0,Jhansi,Nagaland,India,tushar06@goswami-shere.info,00513057605,2024-03-27,Tablet,5832,True
+CUST00981,Biju Kunda,Other,36.0,Anantapuram,Telangana,India,gatikgrewal@sangha.com,09917434214,2023-12-08,Tablet,3175,True
+CUST00982,Gokul Gupta,Male,56.0,Pimpri-Chinchwad,Punjab,India,krishnanishith@zachariah.com,09774405265,2026-03-28,Desktop,4932,False
+CUST00983,Abram Bhatti,Other,24.0,Avadi,Karnataka,India,dvyas@shetty-vasa.com,+912653986366,2025-06-02,Mobile,211,True
+CUST00984,Nayantara Andra,Other,41.0,Guntur,West Bengal,India,jgokhale@magar.org,01364240737,2022-09-07,Mobile,1678,True
+CUST00985,Badal Trivedi,Female,50.0,Aizawl,Haryana,India,ryan09@ravi.com,03082676656,2022-08-05,Tablet,8612,True
+CUST00986,Alisha Sarin,,47.0,Aurangabad,Karnataka,India,jhanvishetty@yahoo.com,+918106363249,2024-11-10,Mobile,284,False
+CUST00987,Samaira Chakrabarti,Other,37.0,Bareilly,Tripura,India,salvikeya@bhasin.com,+910434386726,2026-01-12,Desktop,9791,False
+CUST00988,Jhanvi Suresh,Female,63.0,Aligarh,Maharashtra,India,qbath@shroff-anand.com,08264810508,2026-03-28,Mobile,3643,True
+CUST00989,Misha Agate,Female,62.0,Khandwa,Nagaland,India,raghav00@gmail.com,8887201210,2026-03-01,Mobile,1287,False
+CUST00990,Akarsh Chatterjee,Male,22.0,Nashik,Karnataka,India,,05957634685,2025-07-20,Desktop,696,True
+CUST00991,Alisha Bala,Male,20.0,Muzaffarnagar,Madhya Pradesh,India,alia65@lal.info,01347456079,2024-09-06,Mobile,7685,True
+CUST00992,Misha Jani,Other,20.0,Pudukkottai,Himachal Pradesh,India,ubiswas@gera-sridhar.com,9789015246,2023-11-19,Mobile,2028,True
+CUST00993,Indrajit Tank,Female,29.0,Anantapur,Karnataka,India,dayalmyra@gera-uppal.com,,2024-07-12,Mobile,4544,False
+CUST00994,Yashvi Sawhney,Other,28.0,Ghaziabad,Nagaland,India,mravi@bajaj.com,9709348300,2025-05-11,Tablet,3962,True
+CUST00995,Shray Sur,Male,55.0,New Delhi,Telangana,India,samiha73@shukla.com,07665148790,2022-09-09,Tablet,3138,False
+CUST00996,Taimur Bhalla,Female,52.0,Kirari Suleman Nagar,Kerala,India,,07880147606,2024-05-18,Mobile,8260,False
+CUST00997,Azad Chaudhry,Other,62.0,Nagpur,Rajasthan,India,jainuthkarsh@gmail.com,4716314286,2024-02-19,Mobile,2963,False
+CUST00998,Eshani Wable,,45.0,Chandigarh,Andhra Pradesh,India,indrajittailor@gmail.com,02596799244,2026-01-09,Mobile,5149,True
+CUST00999,Advik Jani,,25.0,Gorakhpur,Kerala,India,vtrivedi@yahoo.com,01060058851,2025-04-03,Desktop,4723,True
+CUST01000,Anahi Sarma,Male,38.0,Bangalore,Nagaland,India,dhruvbarman@ahluwalia.com,+910995181728,2025-04-11,Desktop,9836,False
+CUST01001,Jiya Mane,,32.0,Bhilai,Tamil Nadu,India,divijchhabra@gmail.com,08649059346,2025-08-18,Desktop,3093,True
+CUST01002,Mamooty Lad,,61.0,Madhyamgram,West Bengal,India,ldada@gmail.com,,2022-08-04,Tablet,8055,True
+CUST01003,Jivin Gera,,46.0,Khandwa,West Bengal,India,sakshambaral@manda-boase.com,+912342961075,2025-08-21,Mobile,2348,False
+CUST01004,Jhanvi Bir,,62.0,Bihar Sharif,Meghalaya,India,shamikkoshy@sem-raja.com,+912467495480,2023-09-17,Mobile,1060,False
+CUST01005,Fateh Garde,Female,39.0,Kochi,Tamil Nadu,India,xbose@gmail.com,2586830176,2023-10-21,Desktop,2011,True
+CUST01006,Jayesh Mani,,64.0,Thoothukudi,Meghalaya,India,tara05@gmail.com,+912903783560,2024-10-16,Tablet,9726,False
+CUST01007,Fateh Gokhale,,40.0,Aizawl,Tripura,India,ythakkar@arya.com,03690690593,2022-08-04,Desktop,7938,False
+CUST01008,Darshit Batta,Female,47.0,Khandwa,Andhra Pradesh,India,stuvansama@gmail.com,1469504824,2023-07-23,Desktop,3781,True
+CUST01009,Indrans Mahajan,Male,24.0,Giridih,Meghalaya,India,tusharwali@hotmail.com,0284054388,2026-02-22,Desktop,438,True
+CUST01010,Tushar Saini,,56.0,Thrissur,Gujarat,India,oorja20@gmail.com,+914599718124,2023-08-02,Tablet,1578,True
+CUST01011,Hiran Hayer,,47.0,Bhind,Telangana,India,ckari@aurora-lad.info,3783574896,2024-03-25,Desktop,8270,False
+CUST01012,Sumer Soman,Other,52.0,Ahmednagar,Karnataka,India,mehul33@hotmail.com,09104605931,2026-04-20,Mobile,7051,True
+CUST01013,Jayan Dash,,46.0,Maheshtala,West Bengal,India,regejayant@hayer.com,07316253063,2023-07-21,Desktop,589,True
+CUST01014,Kanav Verma,Female,53.0,Vasai-Virar,Uttar Pradesh,India,janirohan@badami.com,08308313896,2022-11-04,Tablet,2689,False
+CUST01015,Zeeshan Dash,,26.0,Khandwa,Arunachal Pradesh,India,hridaan80@gmail.com,2657094570,2025-03-22,Mobile,9320,False
+CUST01016,Vihaan Karpe,,48.0,Lucknow,Kerala,India,badalvardaniya@basu-bahri.com,+913112134979,2026-03-05,Mobile,6412,False
+CUST01017,Drishya Chowdhury,,55.0,Adoni,Punjab,India,eloke@hotmail.com,01870291922,2023-06-26,Desktop,4660,False
+CUST01018,Rati Sodhi,Male,19.0,Eluru,Uttar Pradesh,India,veer96@gmail.com,+912201801504,2026-04-12,Desktop,5715,True
+CUST01019,Siya Dalal,Other,42.0,Bongaigaon,Haryana,India,chaudhurikiara@hotmail.com,+915364219840,2024-03-10,Desktop,6749,False
+CUST01020,Pihu Uppal,Male,60.0,Lucknow,Nagaland,India,pshukla@gmail.com,4234566636,2024-05-18,Desktop,9708,True
+CUST01021,Yuvraj  Virk,Male,37.0,Mau,Maharashtra,India,bahripurab@bajaj.org,+912263322295,2023-08-04,Tablet,5343,True
+CUST01022,Tejas Acharya,,60.0,Tezpur,Arunachal Pradesh,India,gandra@yahoo.com,0259106752,2025-05-03,Desktop,4368,True
+CUST01023,Vardaniya Mann,,55.0,Tenali,Assam,India,,07534776507,2022-11-21,Tablet,6394,False
+CUST01024,Kismat Khanna,Male,49.0,Farrukhabad,Bihar,India,diya29@hotmail.com,03381399386,2023-05-31,Desktop,8138,False
+CUST01025,Inaaya  Maharaj,Female,57.0,Tadipatri,Bihar,India,ishitamammen@mann.com,02992256236,2023-03-14,Mobile,8142,True
+CUST01026,Manjari Banik,Female,36.0,Raiganj,Telangana,India,siya79@guha.com,+917853171638,2024-09-19,Tablet,6586,True
+CUST01027,Mohanlal Sinha,Male,63.0,Thanjavur,Madhya Pradesh,India,mannemanikya@gmail.com,07070160514,2024-08-04,Desktop,4478,True
+CUST01028,Ranbir Rama,,45.0,Dhule,Maharashtra,India,vkibe@dugal-chatterjee.biz,6943681809,2026-02-26,Tablet,4945,False
+CUST01029,Sara Thakkar,,60.0,Chennai,Uttarakhand,India,sankarmadhav@suri.net,01881671146,2026-03-30,Desktop,4116,False
+CUST01030,Chirag Solanki,Female,19.0,Satara,Jharkhand,India,anayashetty@gmail.com,08255455625,2023-09-15,Mobile,9451,False
+CUST01031,Anahi Venkataraman,Female,60.0,Hajipur,Gujarat,India,kaira12@dugar.com,08804039118,2024-05-17,Desktop,4389,False
+CUST01032,Zeeshan Dubey,Male,51.0,Eluru,Mizoram,India,sridharmanikya@gmail.com,5391656805,2022-11-07,Mobile,2465,False
+CUST01033,Sana Chawla,,44.0,Alwar,Manipur,India,rvig@hotmail.com,0727250266,2024-02-07,Mobile,3335,False
+CUST01034,Yashvi Arora,Other,36.0,Kolkata,Kerala,India,vasatrisha@agarwal-bhavsar.com,+917771297024,2022-08-17,Tablet,3868,False
+CUST01035,Miraan Gole,Female,25.0,Sonipat,Kerala,India,ramaswamysahil@wason-gole.com,,2025-05-11,Desktop,7604,False
+CUST01036,Nakul Ghosh,,45.0,Bhimavaram,Chhattisgarh,India,anvi47@yahoo.com,,2022-09-24,Mobile,4468,True
+CUST01037,Neelofar Sandhu,Male,34.0,Durgapur,Mizoram,India,pkeer@gmail.com,03825854677,2025-11-06,Tablet,2883,True
+CUST01038,Dishani Bora,,19.0,Durg,Tamil Nadu,India,nirvi65@gokhale-borde.com,+916504266212,2023-10-25,Desktop,9856,False
+CUST01039,Akarsh Vyas,Male,44.0,Warangal,Uttar Pradesh,India,akarsh71@kannan-ratta.org,+918719247797,2024-11-25,Mobile,6502,True
+CUST01040,Myra Chokshi,Female,25.0,Ahmednagar,West Bengal,India,saira69@balay.com,6696178214,2023-01-25,Mobile,8551,False
+CUST01041,Indrans Seshadri,,23.0,Chandrapur,Andhra Pradesh,India,bbhatnagar@hotmail.com,+912749870500,2023-04-01,Desktop,5395,False
+CUST01042,Navya Bhasin,Female,45.0,Lucknow,Punjab,India,sanagarg@randhawa.com,2943168679,2024-09-16,Mobile,4498,False
+CUST01043,Nitara Wali,,34.0,Barasat,Haryana,India,tanyarout@mall.com,,2026-02-01,Tablet,6139,True
+CUST01044,Jayesh Desai,Other,52.0,Thiruvananthapuram,West Bengal,India,aptecharvi@lad.com,0456869794,2026-01-08,Desktop,2374,False
+CUST01045,Kavya Bath,,63.0,Kumbakonam,Sikkim,India,evakanda@gmail.com,1314008329,2025-08-04,Tablet,9925,True
+CUST01046,Anahi Sunder,Male,62.0,Tirunelveli,Andhra Pradesh,India,ochadha@hotmail.com,08386715370,2023-10-20,Desktop,9055,False
+CUST01047,Mishti Ray,Other,58.0,Katihar,Uttar Pradesh,India,elakshi01@wason-dhawan.org,+912986942553,2024-06-06,Tablet,1999,True
+CUST01048,Jayan Khalsa,,42.0,Udupi,Goa,India,,03378243560,2023-10-31,Desktop,4929,True
+CUST01049,Hunar Kumar,Female,37.0,Pondicherry,Nagaland,India,bhaminikohli@gmail.com,2303198276,2023-11-17,Desktop,5196,False
+CUST01050,Pari Banerjee,Male,35.0,Kozhikode,Uttar Pradesh,India,vohradivyansh@hotmail.com,03980197210,2023-01-09,Desktop,7718,False
+CUST01051,Kaira Dash,Other,63.0,Hyderabad,Punjab,India,ybahl@hotmail.com,06682321479,2024-02-19,Mobile,2627,False
+CUST01052,Zeeshan Tripathi,Male,40.0,Bhavnagar,Himachal Pradesh,India,jgoel@bera.com,9588572759,2022-08-20,Tablet,5353,False
+CUST01053,Zoya Ratti,Male,21.0,Kulti,Andhra Pradesh,India,kadakiaraghav@gmail.com,9806003338,2022-11-23,Desktop,2229,True
+CUST01054,Kartik Varty,,30.0,Sikar,Odisha,India,nitya05@hayre.com,09174025373,2024-12-05,Mobile,1815,True
+CUST01055,Trisha Sharma,Female,51.0,Eluru,Uttarakhand,India,ywagle@dugar.com,1042776402,2022-06-11,Tablet,2131,False
+CUST01056,Amira Yogi,Other,46.0,Pondicherry,Uttarakhand,India,zoya62@shan.com,1720869234,2025-09-27,Desktop,2842,False
+CUST01057,Farhan Thaker,Other,30.0,Karawal Nagar,Kerala,India,kavyadasgupta@hotmail.com,7888135213,2024-04-08,Desktop,6182,True
+CUST01058,Raunak Taneja,Male,19.0,Belgaum,Haryana,India,lshan@gmail.com,2117144870,2024-09-23,Tablet,3747,True
+CUST01059,Bhavin Dhillon,,30.0,Chittoor,Chhattisgarh,India,alia64@gmail.com,+913976147891,2022-08-13,Mobile,6570,False
+CUST01060,Biju Sibal,Other,27.0,Dewas,Sikkim,India,farhan50@korpal.biz,+916415082126,2024-07-08,Tablet,1922,True
+CUST01061,Anahita Deol,,47.0,Khora ,Tamil Nadu,India,divyansh54@rout-rout.com,+918788464951,2023-10-24,Mobile,3328,True
+CUST01062,Kabir Mangal,Other,36.0,Satara,Haryana,India,yadavmiraan@gmail.com,08914793766,2023-10-20,Desktop,3385,True
+CUST01063,Mohanlal Loyal,Other,64.0,Meerut,Tripura,India,solankialia@wason-saha.info,07253531070,2024-07-06,Desktop,2391,True
+CUST01064,Rasha Sundaram,Other,34.0,Anand,Himachal Pradesh,India,amanibrahmbhatt@malhotra.org,5350314687,2023-12-26,Mobile,6056,False
+CUST01065,Chirag Thaman,Male,18.0,Panvel,Manipur,India,xsidhu@bora.info,7143145451,2023-12-31,Tablet,6513,True
+CUST01066,Farhan Singh,,63.0,Haridwar,Uttar Pradesh,India,adahatwal@hotmail.com,+916388470929,2024-08-09,Mobile,1561,True
+CUST01067,Dharmajan Thaman,Male,39.0,Nashik,Madhya Pradesh,India,jhanvisridhar@gmail.com,05189001242,2023-08-15,Desktop,9934,True
+CUST01068,Kanav Sankaran,Male,34.0,Hapur,Punjab,India,zainbail@yahoo.com,5293987502,2024-06-21,Desktop,6076,True
+CUST01069,Jiya Gade,Male,55.0,Rampur,Kerala,India,gokul90@yahoo.com,2518672097,2025-10-08,Desktop,5557,False
+CUST01070,Dhanuk Saha,Female,23.0,Orai,Uttar Pradesh,India,basujiya@hotmail.com,9884029496,2022-10-31,Mobile,4266,True
+CUST01071,Dhanuk Sodhi,Other,20.0,Bhagalpur,Arunachal Pradesh,India,onkarsridhar@hotmail.com,1442204411,2022-07-07,Desktop,5907,False
+CUST01072,Kabir Kapoor,Other,34.0,Shivpuri,Tamil Nadu,India,diyadivan@gmail.com,+916395884589,2023-10-03,Desktop,8470,False
+CUST01073,Anahi Khalsa,,28.0,Chapra,Tripura,India,kapoorkeya@yahoo.com,+910814270783,2023-04-07,Mobile,9104,False
+CUST01074,Tushar Banik,Male,30.0,Udaipur,Telangana,India,azaddatta@hotmail.com,+916028777324,2024-11-30,Mobile,7704,False
+CUST01075,Keya Sen,Female,63.0,Mau,Uttarakhand,India,dayaldhruv@gmail.com,02692150718,2023-06-16,Desktop,668,False
+CUST01076,Dhanush Sandhu,Other,63.0,Khora ,Madhya Pradesh,India,ishaanchand@hotmail.com,09859171777,2025-10-16,Mobile,2425,True
+CUST01077,Aarav Samra,Other,23.0,Tinsukia,Assam,India,sawhneyvaibhav@mangal.net,4968121504,2024-04-19,Mobile,8335,False
+CUST01078,Dhanuk Barman,Female,55.0,Nizamabad,Madhya Pradesh,India,jivikavarkey@gokhale.net,,2022-08-13,Tablet,2958,False
+CUST01079,Emir Kade,Male,33.0,Eluru,Jharkhand,India,drege@gmail.com,2679963407,2026-03-02,Desktop,425,False
+CUST01080,Armaan Bath,Male,43.0,Noida,Odisha,India,farhan50@yahoo.com,04794267370,2022-09-11,Mobile,5300,True
+CUST01081,Elakshi Sathe,Male,23.0,Sirsa,West Bengal,India,mamootysinghal@hotmail.com,+913563446998,2022-06-20,Desktop,7439,False
+CUST01082,Taran Kohli,Male,39.0,Sambhal,Rajasthan,India,manesaira@gmail.com,7587356146,2024-01-29,Desktop,5323,True
+CUST01083,Renee Ahuja,Female,21.0,Jorhat,Uttar Pradesh,India,anahita76@gmail.com,+914463439095,2024-10-31,Mobile,1158,False
+CUST01084,Myra Gara,Male,43.0,Ongole,Bihar,India,psarna@ghosh-bera.biz,1410397429,2026-05-12,Desktop,1461,True
+CUST01085,Mehul Sanghvi,Female,28.0,Ghaziabad,Andhra Pradesh,India,sgill@saha.com,9357808809,2025-12-22,Tablet,2525,True
+CUST01086,Mishti Konda,Other,49.0,Alwar,Arunachal Pradesh,India,gbarad@de-kashyap.com,+919121992988,2022-06-16,Desktop,9887,True
+CUST01087,Misha Gade,Other,60.0,Sangli-Miraj & Kupwad,Himachal Pradesh,India,prisha43@yahoo.com,+918693593548,2022-10-05,Mobile,8021,False
+CUST01088,Dishani Ranganathan,,48.0,Khora ,Telangana,India,sampathalisha@gmail.com,+913008758343,2025-07-03,Mobile,6922,False
+CUST01089,Aaina Kara,Female,45.0,Gopalpur,Goa,India,anahi58@yahoo.com,0287339436,2022-07-27,Tablet,5599,False
+CUST01090,Hazel Kamdar,Female,59.0,Raebareli,Maharashtra,India,doctorneysa@yahoo.com,+912093104839,2025-03-15,Desktop,8638,True
+CUST01091,Samar Dey,Other,47.0,Mangalore,Odisha,India,basunitara@yahoo.com,00914971449,2025-12-01,Desktop,4921,True
+CUST01092,Pihu Mandal,Female,61.0,Ulhasnagar,West Bengal,India,deshpandetanya@hotmail.com,8446814106,2023-12-16,Tablet,7007,False
+CUST01093,Stuvan Dhingra,Male,53.0,Nanded,Uttar Pradesh,India,tushar54@hotmail.com,,2025-08-01,Mobile,8366,False
+CUST01094,Zeeshan Manda,,24.0,Motihari,Punjab,India,manikyasharma@kothari.com,+913015193934,2023-08-02,Desktop,5823,False
+CUST01095,Anahi Babu,Male,50.0,Purnia,Assam,India,,+916183541717,2023-11-18,Desktop,2941,True
+CUST01096,Ritvik Magar,,20.0,Faridabad,Sikkim,India,advika80@bahri-kurian.com,3728274343,2024-08-30,Desktop,5143,False
+CUST01097,Kimaya Chandran,,57.0,Saharsa,Uttarakhand,India,shayakrandhawa@yahoo.com,+912727110430,2026-01-06,Mobile,3458,True
+CUST01098,Indrajit Dave,Male,,Sambhal,Punjab,India,jaggiaradhya@hotmail.com,7195636488,2025-07-23,Tablet,1742,False
+CUST01099,Myra Saraf,Male,18.0,Kalyan-Dombivli,West Bengal,India,elakshi49@yahoo.com,,2024-09-02,Tablet,7817,False
+CUST01100,Umang Gopal,,60.0,Etawah,Punjab,India,rameshyakshit@cherian-mani.com,01600033094,2023-08-29,Desktop,4961,False
+CUST01101,Azad Ramanathan,,37.0,Moradabad,Nagaland,India,dugallagan@butala.com,08240075160,2024-01-13,Mobile,1833,True
+CUST01102,Myra Devi,Female,19.0,Baranagar,Haryana,India,cgour@yahoo.com,+914897431543,2022-10-19,Tablet,3961,False
+CUST01103,Drishya Jani,Female,23.0,Hospet,Andhra Pradesh,India,zghose@som.com,+918158883787,2024-12-10,Desktop,6912,True
+CUST01104,Kimaya Aurora,Male,28.0,Shahjahanpur,Rajasthan,India,kandatejas@yahoo.com,6386504695,2025-03-08,Desktop,7947,False
+CUST01105,Yasmin Ahuja,Male,46.0,Jodhpur,Rajasthan,India,nkant@gmail.com,+910766535388,2022-11-19,Tablet,6418,True
+CUST01106,Arhaan Kumer,Other,18.0,Dewas,Manipur,India,dhanukgrewal@hotmail.com,0454692423,2025-09-19,Desktop,6810,False
+CUST01107,Elakshi Sharaf,Other,20.0,Patna,Nagaland,India,fatehkadakia@hotmail.com,+914932116836,2024-08-13,Tablet,7993,True
+CUST01108,Pihu Gulati,Male,51.0,New Delhi,Goa,India,,02086952023,2023-08-11,Tablet,1040,False
+CUST01109,Adira Krishna,,48.0,Saharsa,Bihar,India,manjari69@kaur-agarwal.org,+911660486687,2024-08-23,Tablet,5681,False
+CUST01110,Keya Raj,,19.0,Gulbarga,Haryana,India,vedika41@gmail.com,3803927281,2023-03-17,Desktop,5633,False
+CUST01111,Ahana  De,Female,50.0,Jalandhar,Maharashtra,India,hegdenirvi@gmail.com,7699224336,2022-08-11,Desktop,9864,False
+CUST01112,Kimaya Dhingra,Female,36.0,Bhilai,Mizoram,India,baijubalasubramanian@sanghvi.com,1510844637,2024-12-15,Desktop,5902,False
+CUST01113,Manikya Varty,Female,57.0,Amritsar,Kerala,India,samihavarty@batta-devi.com,7723808227,2025-03-05,Mobile,7911,True
+CUST01114,Yakshit Chanda,Female,30.0,Tirunelveli,Manipur,India,xbera@varkey-doshi.com,1829131376,2022-08-25,Desktop,8089,False
+CUST01115,Fateh Goda,Female,31.0,Bhind,Telangana,India,sankaranurvi@yadav-jaggi.com,04963860818,2023-01-29,Desktop,4273,False
+CUST01116,Vanya Khanna,Female,29.0,Mathura,Nagaland,India,umall@kaul.biz,02390341928,2026-03-14,Mobile,1043,False
+CUST01117,Madhav Sachdeva,,25.0,Agra,Assam,India,msingh@deshpande.org,+914525955861,2023-06-20,Mobile,7968,False
+CUST01118,Raunak Rajagopalan,Other,40.0,Ozhukarai,Rajasthan,India,badalbal@yahoo.com,+912802546730,2022-10-14,Tablet,4382,True
+CUST01119,Uthkarsh Rattan,Male,63.0,Yamunanagar,Assam,India,vaibhav52@hotmail.com,1004296462,2023-12-09,Desktop,1817,True
+CUST01120,Yashvi Mani,Male,53.0,Suryapet,Himachal Pradesh,India,,+914823855025,2023-03-17,Tablet,1934,True
+CUST01121,Zara Wason,Other,28.0,Kottayam,Madhya Pradesh,India,ganesantara@bava.net,2266685663,2025-07-19,Tablet,8165,True
+CUST01122,Ishaan Ramaswamy,Female,59.0,Giridih,Mizoram,India,ivana77@seth-chanda.com,6242682249,2025-05-21,Mobile,3307,False
+CUST01123,Kiara Gera,,18.0,Fatehpur,West Bengal,India,zdevan@warrior-garg.com,6324647420,2023-11-08,Desktop,4698,True
+CUST01124,Lakshay Chaudry,Male,35.0,Patna,Jharkhand,India,upadhyaynayantara@gmail.com,02097322661,2025-09-04,Desktop,4021,True
+CUST01125,Kaira Saran,,32.0,Hosur,Himachal Pradesh,India,kartik18@yahoo.com,8812148918,2024-11-05,Desktop,7516,False
+CUST01126,Urvi Kade,Male,46.0,Agra,Uttarakhand,India,baijukhalsa@sarkar-taneja.com,,2022-08-30,Tablet,1140,True
+CUST01127,Nirvi D’Alia,Other,38.0,Sasaram,Assam,India,eshanisharma@bala-behl.com,+917651547996,2023-12-24,Desktop,1007,False
+CUST01128,Oorja Khosla,Male,60.0,Ajmer,Karnataka,India,arnavshroff@sampath.com,6356699247,2025-11-09,Tablet,947,False
+CUST01129,Zain Dewan,,43.0,Nanded,Haryana,India,vidursubramanian@bhargava-gole.com,07338849282,2025-09-23,Desktop,5139,False
+CUST01130,Saira Doctor,Male,35.0,Karawal Nagar,Tripura,India,nkurian@kata-dugar.info,7664979516,2024-12-09,Mobile,6618,False
+CUST01131,Jivika Mammen,Female,52.0,Kumbakonam,Jharkhand,India,lbhandari@gmail.com,+913314007607,2023-01-31,Desktop,5656,False
+CUST01132,Rania Dutta,Female,37.0,Faridabad,Himachal Pradesh,India,aaryahidasgupta@gmail.com,09797324104,2025-03-05,Desktop,2064,False
+CUST01133,Prisha Saxena,Female,23.0,Bhalswa Jahangir Pur,Haryana,India,luthrahimmat@gmail.com,3413040031,2023-11-20,Desktop,2621,True
+CUST01134,Renee Balay,Male,52.0,Darbhanga,Tamil Nadu,India,adira20@bhasin.com,00916121773,2025-02-19,Desktop,6926,True
+CUST01135,Hazel Hora,Male,41.0,Dharmavaram,Telangana,India,charvidhar@hotmail.com,04574757206,2023-02-19,Mobile,782,True
+CUST01136,Kimaya Shan,,37.0,Chapra,Sikkim,India,sbakshi@gmail.com,,2024-04-23,Desktop,3868,True
+CUST01137,Veer Dhingra,Other,37.0,Sri Ganganagar,Kerala,India,reyansh14@deshpande-garde.info,01216774233,2023-07-15,Tablet,9384,True
+CUST01138,Nayantara Dhar,,51.0,Kolkata,Odisha,India,bsangha@hotmail.com,07586737117,2024-11-14,Tablet,9541,True
+CUST01139,Yashvi Soni,Other,47.0,Chennai,Karnataka,India,lkhalsa@hotmail.com,+916665641814,2025-11-27,Desktop,1342,True
+CUST01140,Suhana Dara,Male,45.0,Amroha,Mizoram,India,pranaykade@yahoo.com,2794323866,2025-12-10,Desktop,1279,False
+CUST01141,Riaan Halder,,55.0,Bidhannagar,Nagaland,India,frastogi@hotmail.com,02884193259,2023-04-09,Desktop,9573,False
+CUST01142,Arhaan Raval,,46.0,Bijapur,Maharashtra,India,suhanaverma@gmail.com,+917366355565,2022-06-07,Tablet,6830,True
+CUST01143,Heer Choudhary,Female,50.0,Narasaraopet,Maharashtra,India,wvarkey@kulkarni.com,+916393697590,2024-08-28,Mobile,8408,True
+CUST01144,Rania Sen,Female,47.0,Jamshedpur,Odisha,India,dhingraadvika@gmail.com,1672277806,2024-07-18,Tablet,6051,True
+CUST01145,Tushar Khosla,,25.0,Solapur,Tripura,India,raniasen@hotmail.com,+914861314429,2024-07-28,Mobile,8565,True
+CUST01146,Ehsaan Maharaj,Male,41.0,Coimbatore,Punjab,India,lallsumer@hotmail.com,8817258096,2026-05-07,Desktop,7961,True
+CUST01147,Pari Sant,Female,27.0,Darbhanga,Uttar Pradesh,India,farhanthaker@vaidya.com,+919610479804,2022-12-26,Desktop,4644,True
+CUST01148,Pari Dar,Female,,Sangli-Miraj & Kupwad,Andhra Pradesh,India,yhanda@dhar.net,2095679981,2023-11-09,Desktop,1106,True
+CUST01149,Badal Chaudhry,,48.0,Eluru,Bihar,India,vihaankashyap@sawhney.info,8027292953,2022-09-16,Desktop,6181,False
+CUST01150,Adira Sha,Female,26.0,Serampore,Tripura,India,nitya39@tiwari.com,+919751501477,2025-09-11,Desktop,7357,True
+CUST01151,Shalv Walia,Other,23.0,Bhiwani,Manipur,India,priyansh36@iyengar.com,9391579591,2025-05-28,Desktop,6344,True
+CUST01152,Zara Comar,,39.0,Jorhat,Kerala,India,anvi75@venkataraman-thakur.net,+911455168229,2025-06-08,Desktop,4544,True
+CUST01153,Kavya Kata,Female,63.0,Siliguri,Kerala,India,,+916152854926,2024-09-06,Tablet,5060,True
+CUST01154,Samaira Gulati,Male,30.0,Bettiah,Maharashtra,India,shamikhanda@gmail.com,01983435066,2025-02-07,Mobile,9342,True
+CUST01155,Ishaan Shere,,50.0,Vasai-Virar,Madhya Pradesh,India,sinhaaarush@chauhan.com,+911413311435,2024-08-16,Tablet,2944,True
+CUST01156,Indrajit Baral,Other,31.0,Nagpur,Bihar,India,samar17@hotmail.com,1741299812,2024-01-13,Tablet,7278,True
+CUST01157,Umang Ramachandran,Other,43.0,Jaunpur,Jharkhand,India,zissac@sarna-seshadri.info,01753565326,2023-06-13,Mobile,5569,False
+CUST01158,Rhea Bhargava,Female,44.0,Sri Ganganagar,Karnataka,India,,+914274773127,2026-04-20,Desktop,4213,True
+CUST01159,Tanya Mangat,Male,24.0,Ratlam,Himachal Pradesh,India,neelofar26@gmail.com,+916525967313,2024-11-02,Mobile,4187,True
+CUST01160,Tarini Bose,Female,37.0,Guwahati,Uttarakhand,India,chirag95@gmail.com,+916104238140,2024-12-11,Mobile,5329,True
+CUST01161,Kartik Shankar,Male,63.0,Katni,Tripura,India,psuri@sagar-lala.com,2072896383,2023-08-08,Desktop,2334,False
+CUST01162,Aaryahi Sengupta,Other,34.0,Navi Mumbai,Madhya Pradesh,India,ukorpal@sur.com,+913139773687,2025-05-02,Mobile,849,True
+CUST01163,Onkar Bobal,Female,56.0,Kharagpur,Kerala,India,divyanshgoswami@gmail.com,+913921088167,2025-06-15,Tablet,6308,True
+CUST01164,Reyansh Dara,Other,21.0,Rajpur Sonarpur,Haryana,India,ahana-94@seth.com,1605935672,2023-08-11,Mobile,7932,True
+CUST01165,Amira Balay,,58.0,Vasai-Virar,Mizoram,India,karalakshit@gmail.com,+911674442848,2025-09-14,Desktop,9077,True
+CUST01166,Advik Comar,Female,53.0,Raipur,Gujarat,India,sharafritvik@hotmail.com,+913895784316,2022-07-19,Tablet,6664,False
+CUST01167,Mohanlal De,Male,58.0,Tenali,Maharashtra,India,stuvan28@hotmail.com,2368074100,2023-04-27,Mobile,6116,True
+CUST01168,Vedika Borde,Female,52.0,Bahraich,Uttarakhand,India,siya93@golla-khurana.net,+916754658320,2025-12-28,Tablet,7401,True
+CUST01169,Purab Toor,Male,47.0,Silchar,Haryana,India,hmaharaj@kapoor-handa.biz,7809726117,2025-01-05,Tablet,2742,True
+CUST01170,Indrans Devan,Male,48.0,Tiruchirappalli,Rajasthan,India,sairathakkar@hotmail.com,1524898085,2023-10-31,Tablet,6228,False
+CUST01171,Mehul Keer,Female,55.0,Parbhani,Andhra Pradesh,India,karniksahil@yahoo.com,03955565616,2022-11-23,Mobile,8750,True
+CUST01172,Tushar Shanker,Other,23.0,Dhanbad,Kerala,India,kuruvillayuvaan@gmail.com,06622710741,2023-10-18,Mobile,9117,False
+CUST01173,Prerak Iyer,,31.0,Sri Ganganagar,Karnataka,India,kabir50@yahoo.com,06874070531,2022-05-31,Desktop,5613,False
+CUST01174,Mahika Iyengar,,35.0,Kalyan-Dombivli,Goa,India,divij97@sibal.net,3559703053,2024-10-08,Desktop,3450,False
+CUST01175,Vanya Varghese,Other,19.0,Deoghar,Jharkhand,India,prishabalakrishnan@khare-chandran.net,04491138403,2023-11-09,Mobile,9974,False
+CUST01176,Yashvi Kala,Male,18.0,Sultan Pur Majra,Andhra Pradesh,India,saranraghav@sankaran.com,+919354295162,2025-08-16,Tablet,8011,False
+CUST01177,Darshit Basu,Male,59.0,Chandigarh,Manipur,India,hazel21@gmail.com,01815383451,2026-03-12,Tablet,7293,True
+CUST01178,Piya Chowdhury,Other,42.0,Nangloi Jat,Meghalaya,India,tiyadugar@dora-khosla.com,+911081573747,2023-05-06,Mobile,138,True
+CUST01179,Adira Mani,,41.0,Shimla,Andhra Pradesh,India,saanvi89@savant-dyal.net,8977327619,2025-12-04,Mobile,324,False
+CUST01180,Arhaan Bawa,Other,30.0,Belgaum,Uttar Pradesh,India,siya89@saran.com,+914404556157,2024-10-04,Desktop,3623,True
+CUST01181,Kanav Apte,,41.0,Hosur,Karnataka,India,,09620636461,2026-04-30,Tablet,9929,True
+CUST01182,Kismat Ram,Male,30.0,Dharmavaram,Jharkhand,India,mishalall@gmail.com,+919937275923,2024-04-17,Mobile,4544,False
+CUST01183,Aarna Sathe,Female,53.0,Karawal Nagar,Odisha,India,dgarg@sandhu.biz,+916750712304,2023-11-07,Tablet,9879,True
+CUST01184,Ivan Dass,Male,55.0,Durgapur,Haryana,India,nirvaankari@hotmail.com,,2023-11-25,Desktop,9337,True
+CUST01185,Mannat Sawhney,Other,30.0,Tiruvottiyur,Kerala,India,hridaan38@bir.org,,2023-10-13,Tablet,8731,False
+CUST01186,Anahi Bhatia,,18.0,Mirzapur,Chhattisgarh,India,bhallamahika@hotmail.com,+910462199191,2022-06-07,Tablet,849,False
+CUST01187,Trisha Saha,,44.0,Bathinda,Assam,India,tsani@hotmail.com,+915089578856,2025-07-08,Desktop,8119,False
+CUST01188,Vardaniya Singh,Male,64.0,Thanjavur,Rajasthan,India,drishya53@buch.info,09353669812,2024-03-21,Desktop,8723,False
+CUST01189,Miraya Mandal,Other,18.0,Kirari Suleman Nagar,Kerala,India,dharmajan80@baria.org,+915506129533,2024-09-21,Tablet,415,True
+CUST01190,Jayant Ramesh,,22.0,Meerut,Punjab,India,vanya34@gmail.com,+917712348041,2026-04-01,Desktop,5092,True
+CUST01191,Zoya Jayaraman,Male,19.0,Mahbubnagar,Bihar,India,piya05@suri.com,+917984852722,2025-05-22,Tablet,5477,False
+CUST01192,Ryan Choudhary,Female,24.0,Kota,Maharashtra,India,shaan59@hotmail.com,03754990185,2025-03-07,Mobile,5465,True
+CUST01193,Mehul Dasgupta,Male,56.0,Udupi,Assam,India,zdate@bahri.com,+917621501439,2022-12-03,Tablet,7314,True
+CUST01194,Vardaniya Srivastava,Male,21.0,Kochi,Kerala,India,samarthbail@sem.com,03354087023,2023-06-19,Tablet,1065,True
+CUST01195,Shlok Gera,Male,46.0,Buxar,Madhya Pradesh,India,vedika44@sarkar.com,04753999333,2024-11-20,Desktop,1077,True
+CUST01196,Onkar Kashyap,Male,53.0,Narasaraopet,Tripura,India,zahluwalia@srinivasan.com,1897198259,2024-10-10,Desktop,1570,False
+CUST01197,Nirvi Sarkar,Female,56.0,Secunderabad,Chhattisgarh,India,kantyasmin@brar.net,+915274086906,2024-12-08,Desktop,6290,False
+CUST01198,Kaira Balakrishnan,,57.0,Eluru,Andhra Pradesh,India,yasminsant@tara-kale.com,+917624746433,2024-08-15,Tablet,425,False
+CUST01199,Arhaan Sule,Other,55.0,Durgapur,Uttar Pradesh,India,vaibhav73@balakrishnan.com,09010058610,2022-11-25,Tablet,1106,True
+CUST01200,Ojas Bains,Female,58.0,Kochi,Odisha,India,jkota@yahoo.com,4829023111,2025-05-04,Desktop,7284,True
+CUST01179,Adira Mani,,41.0,Shimla,Andhra Pradesh,India,saanvi89@savant-dyal.net,8977327619,2025-12-04,Mobile,324,False
+CUST00866,Tiya Dada,Other,44.0,Mysore,Rajasthan,India,hrishita43@yahoo.com,3179168827,2025-03-18,Desktop,4738,True
+CUST00102,Navya Verma,Male,30.0,Katihar,Bihar,India,balionkar@deshpande-shere.com,2904985396,2024-11-07,Desktop,231,True
+CUST00440,Keya Kannan,Female,34.0,Farrukhabad,Himachal Pradesh,India,anvireddy@bora.com,0456320422,2024-12-09,Tablet,1889,True
+CUST00059,Aayush Cheema,,54.0,Davanagere,Assam,India,kiaande@yahoo.com,,2023-11-27,Desktop,27,True
+CUST01121,Zara Wason,Other,28.0,Kottayam,Madhya Pradesh,India,ganesantara@bava.net,2266685663,2025-07-19,Tablet,8165,True
+CUST00324,Tanya Chadha,Other,27.0,Kolhapur,Tamil Nadu,India,abram42@yahoo.com,4235176357,2024-09-07,Desktop,4923,False
+CUST00975,Inaaya  Balakrishnan,Male,27.0,Uluberia,Assam,India,advika35@gmail.com,07411234620,2026-01-10,Tablet,7742,True
+CUST00412,Lakshit Chaudhary,Other,61.0,Aligarh,Mizoram,India,kkapoor@ratta.com,,2025-10-31,Tablet,7529,True
+CUST00856,Trisha Ratti,,26.0,Jamnagar,Odisha,India,sanghvihridaan@goswami.com,3033513186,2024-07-01,Desktop,6835,True
+CUST00821,Elakshi Dutt,Other,19.0,Madhyamgram,Punjab,India,urvi27@sarraf.com,6998344402,2023-05-31,Tablet,2719,False
+CUST00045,Vihaan Bera,Other,60.0,Jammu,Mizoram,India,jhanvi02@yahoo.com,+912170385503,2026-04-23,Desktop,1891,True
+CUST00050,Aaryahi Basak,Other,55.0,Delhi,Haryana,India,barora@gmail.com,08456329734,2025-09-14,Mobile,5050,False
+CUST00850,Misha Chokshi,Female,60.0,Srinagar,Kerala,India,renee68@gmail.com,+919240682415,2025-02-06,Desktop,9468,False
+CUST00241,Kismat Sachdev,Male,38.0,Visakhapatnam,Rajasthan,India,hsibal@talwar.info,7533382657,2023-10-24,Tablet,6981,True
+CUST00171,Neelofar Subramanian,,22.0,Rewa,Gujarat,India,heer68@raman.org,05081765279,2025-11-15,Mobile,1076,True
+CUST00524,Yasmin Sarkar,Other,45.0,Rohtak,Rajasthan,India,sakshammanne@singhal-sharaf.org,+912157430710,2025-09-21,Desktop,4128,True
+CUST00766,Kaira Krishnan,Female,52.0,Jaunpur,Andhra Pradesh,India,yasmin60@rama-som.info,04237089476,2023-02-25,Desktop,2315,True
+CUST00839,Anahita Badal,,37.0,Rajpur Sonarpur,Tripura,India,gdhar@gmail.com,05134003057,2022-06-08,Desktop,7709,True
+CUST00424,Saksham Biswas,Female,35.0,Karaikudi,Haryana,India,walinirvi@hotmail.com,09265435214,2025-11-25,Tablet,9830,False
